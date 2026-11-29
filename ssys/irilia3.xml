@@ -17,19 +17,19 @@
   <asset>Wahoujjim</asset>
  </assets>
  <jumps>
-  <jump target="Iri 0026">
+  <jump target="Alhia">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Iri 0029">
+  <jump target="Mou'gouj">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Iri 0031">
+  <jump target="Thiren">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Iri 0195">
+  <jump target="Tholin">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
