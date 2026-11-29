@@ -11,14 +11,26 @@
   <y>0.000000</y>
  </pos>
  <assets>
+  <asset>A'Tim'Kkat</asset>
   <asset>H'Rkann</asset>
   <asset>Ha'Aldil</asset>
+  <asset>Ha'Jor'Ka</asset>
+  <asset>Ha'Jor'Nilom</asset>
+  <asset>Ha'Kar</asset>
+  <asset>Ha'Karrad</asset>
+  <asset>Ha'Kirt</asset>
+  <asset>Ha'Rkann</asset>
+  <asset>Ha'Tin</asset>
   <asset>Hanil</asset>
   <asset>Jor'Ka</asset>
+  <asset>Jor'Ka T'Rilk</asset>
   <asset>Jor'Nilka</asset>
   <asset>Jor'Nilom</asset>
   <asset>K'H'An Station</asset>
   <asset>Kirt</asset>
+  <asset>Nit'Rilk</asset>
+  <asset>Ranil'Rilk</asset>
+  <asset>Rilk'Dar</asset>
   <asset>Virtual Independent Area 3 Jumps</asset>
  </assets>
  <jumps>
