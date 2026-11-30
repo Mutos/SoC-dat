@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<asset name="Research Monitoring Base">
+<asset name="Umiushi's RMB">
  <pos>
   <x>2138.378970</x>
   <y>-1880.427975</y>
  </pos>
  <GFX>
-  <space>000.png</space>
+  <space>asteroid-D00.png</space>
   <exterior>traderoom.png</exterior>
  </GFX>
  <presence>
@@ -32,9 +32,8 @@
    <commodity>K'Rinn Food</commodity>
    <commodity>Medicine</commodity>
   </commodities>
-  <description>No-one can land on Purgatoire, except after having been registered and controlled on the Base.
-  </description>
-  <bar>A small group of security personnel and visiting Spacers</bar>
+  <description>Nested in a crater of the moonlet Umiushi, stand the Research and Monitoring base of Ashioto. No-one can land on Purgatoire before having been registered and controlled on the Base or on one of its annexes.</description>
+  <bar>A small group of security personnel and visiting Travellers and Spacers.</bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>

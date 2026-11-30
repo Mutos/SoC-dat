@@ -11,15 +11,21 @@
   <y>333.496000</y>
  </pos>
  <assets>
+  <asset>Ashita</asset>
   <asset>Ashura</asset>
+  <asset>Eguen</asset>
+  <asset>Kintsugi Zone</asset>
+  <asset>Norbel</asset>
   <asset>Okami</asset>
   <asset>Purgatoire</asset>
   <asset>Purgatoire EWS Buoy #1</asset>
   <asset>Purgatoire EWS Buoy #2</asset>
   <asset>Purgatoire EWS Buoy #3</asset>
-  <asset>Research Monitoring Base</asset>
+  <asset>Shimi</asset>
   <asset>Toki no Namida</asset>
+  <asset>Umiushi's RMB</asset>
   <asset>Virtual Independent Area 3 Jumps</asset>
+  <asset>Yashima</asset>
  </assets>
  <jumps>
   <jump target="Chalawan">

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="Ashita">
+ <pos>
+  <x>-1580.503630</x>
+  <y>-3614.587122</y>
+ </pos>
+ <GFX>
+  <space>K03.png</space>
+  <exterior>traderoom.png</exterior>
+ </GFX>
+ <general>
+  <class>A</class>
+  <population>0</population>
+  <hide>0.250000</hide>
+  <services/>
+ </general>
+</asset>
