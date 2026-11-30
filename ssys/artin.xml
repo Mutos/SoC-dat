@@ -14,17 +14,18 @@
   <asset>Aerolith</asset>
   <asset>Artin</asset>
   <asset>Virtual Independent Area 3 Jumps</asset>
+  <asset>Virtual Trader Area</asset>
  </assets>
  <jumps>
-  <jump target="Iri 0026">
+  <jump target="Aethio">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Iri 0058">
+  <jump target="J'ehma">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Iri 0060">
+  <jump target="Tholin">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

@@ -16,11 +16,11 @@
   <asset>Virtual Independent Area 3 Jumps</asset>
  </assets>
  <jumps>
-  <jump target="Iri 0010">
+  <jump target="Rim'oujj">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Iri 0024">
+  <jump target="Ta'bal">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
