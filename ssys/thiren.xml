@@ -16,15 +16,15 @@
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Iri 0030">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
   <jump target="Irilia-3">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
   <jump target="Mou'gouj">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Oleneth">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

@@ -16,15 +16,15 @@
   <asset>Virtual Independent Area 3 Jumps</asset>
  </assets>
  <jumps>
+  <jump target="Erhi-Dosal">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
   <jump target="Iri 0018">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
   <jump target="Iri 0021">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="Iri 0022">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

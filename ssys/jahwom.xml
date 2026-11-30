@@ -12,15 +12,15 @@
  </pos>
  <assets/>
  <jumps>
-  <jump target="Iri 0024">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="Iri 0030">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
   <jump target="Irilia-1">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Oleneth">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Rim'oujj">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
