@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="Long Lane">
+ <general>
+  <mass>0</mass>
+  <price>1000</price>
+  <description/>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="Kherai">
+   <jump>Alinath</jump>
+   <asset>Kherai Border Station</asset>
+  </sys>
+  <sys name="Alinath">
+   <jump>Eltth-Ssaan</jump>
+   <jump>Kherai</jump>
+   <asset>Alinath Relay</asset>
+   <asset>Onir</asset>
+  </sys>
+  <sys name="Eltth-Ssaan">
+   <jump>Aareli</jump>
+   <jump>Alinath</jump>
+   <asset>Attei</asset>
+   <asset>Doub'n</asset>
+   <asset>Eltth</asset>
+   <asset>Lughur</asset>
+   <asset>Nana'k</asset>
+   <asset>Nonetti</asset>
+   <asset>Os'ma</asset>
+   <asset>Ot'tei</asset>
+   <asset>Shaii</asset>
+   <asset>Ssaan</asset>
+  </sys>
+  <sys name="Aareli">
+   <jump>Eeraniinal</jump>
+   <jump>Eltth-Ssaan</jump>
+   <asset>Black Rose</asset>
+   <asset>Eb'Aareli</asset>
+   <asset>Thim Aareli</asset>
+  </sys>
+  <sys name="Eeraniinal">
+   <jump>Aareli</jump>
+   <asset>Eeraniinal Border Station</asset>
+  </sys>
+ </specific>
+</outfit>
