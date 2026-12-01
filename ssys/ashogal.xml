@@ -10,7 +10,10 @@
   <x>-5164.904000</x>
   <y>-452.112000</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Ol'Osh es OrehS</asset>
+  <asset>Or'niel es Gi'DohR</asset>
+ </assets>
  <jumps>
   <jump target="BI 0192">
    <autopos/>
@@ -21,11 +24,11 @@
    <hide>1.250000</hide>
   </jump>
   <jump target="Ess'Rit">
-   <autopos/>
+   <pos x="4352.705210" y="-4644.311238"/>
    <hide>1.250000</hide>
   </jump>
   <jump target="Nessuis">
-   <autopos/>
+   <pos x="2679.490047" y="-3177.811959"/>
    <hide>1.250000</hide>
   </jump>
  </jumps>
