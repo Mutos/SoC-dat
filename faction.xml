@@ -215,6 +215,10 @@
   <colour>aqua</colour>
   <spawn>council</spawn>
   <standing>trader</standing>
+  <allies>
+   <ally>Candidate Systems</ally>
+   <ally>Police Patrol</ally>
+  </allies>
   <enemies>
    <enemy>Pirate</enemy>
    <enemy>JnI</enemy>
@@ -263,6 +267,7 @@
   <standing>trader</standing>
   <allies>
    <ally>Pei Clan-Family</ally>
+   <ally>Candidate Systems</ally>
    <ally>Police Patrol</ally>
   </allies>
   <enemies>
@@ -394,6 +399,7 @@
    <ally>Pei Clan-Family</ally>
    <ally>Stellar Police</ally>
    <ally>Police Patrol</ally>
+   <ally>Candidate Systems</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -411,6 +417,7 @@
   <allies>
    <ally>Alliance</ally>
    <ally>Police Patrol</ally>
+   <ally>Candidate Systems</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -464,6 +471,7 @@
    <ally>Pei Clan-Family</ally>
    <ally>Stellar Police</ally>
    <ally>Police Patrol</ally>
+   <ally>Candidate Systems</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -543,6 +551,9 @@
   <colour>red</colour>
   <spawn>independent</spawn>
   <standing>independent</standing>
+  <allies>
+   <ally>Shadow Complex</ally>
+  </allies>
  </faction>
  <faction>
   <name>Children of the Stars</name>
@@ -566,6 +577,17 @@
   <colour>LightBlue</colour>
   <spawn>trader</spawn>
   <standing>trader</standing>
+ <allies>
+   <ally>HnH</ally>
+   <ally>Baartish Intersystems</ally>
+   <ally>Complementarist Protectorate</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Ren'sh Planetary Council</ally>
+   <ally>Thirteen Planets League</ally>
+   <ally>Red Quadrant League</ally>
+   <ally>Wandering Domains</ally>
+  </allies>
   <enemies>
    <enemy>Purple Trail</enemy>
   </enemies>
@@ -600,6 +622,7 @@
   </enemies>
   <allies>
    <ally>Police Patrol</ally>
+   <ally>Candidate Systems</ally>
   </allies>
  </faction>
  <faction>
@@ -611,6 +634,9 @@
   <colour>red</colour>
   <spawn>trader</spawn>
   <standing>trader</standing>
+  <allies>
+   <ally>Candidate Systems</ally>
+  </allies>
   <enemies>
    <enemy>Pirate</enemy>
   </enemies>
@@ -627,6 +653,22 @@
   <colour>blue</colour>
   <spawn>trader</spawn>
   <standing>trader</standing>
+  <allies>
+   <ally>Baartish Intersystems</ally>
+   <ally>Complementarist Protectorate</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Ren'sh Planetary Council</ally>
+   <ally>Shadow Complex</ally>
+   <ally>Core League</ally>
+   <ally>Alliance</ally>
+   <ally>Aragwedyr Clan</ally>
+   <ally>K'Rinn Council</ally>
+   <ally>Irilia Clan</ally>
+   <ally>Thirteen Planets League</ally>
+   <ally>Red Quadrant League</ally>
+   <ally>Wandering Domains</ally>
+  </allies>
   <enemies>
    <enemy>Pirate</enemy>
   </enemies>
@@ -662,6 +704,7 @@
    <enemy>Akta Manniskor</enemy>
    <enemy>Proteous Resistance</enemy>
    <enemy>Daneb Anarchs</enemy>
+   <enemy>Candidate Systems</enemy>
    <enemy>Core League</enemy>
   </enemies>
  </faction>
@@ -698,6 +741,17 @@
   <allies>
    <ally>Baartish Intersystems</ally>
    <ally>Complementarist Protectorate</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Ren'sh Planetary Council</ally>
+   <ally>Shadow Complex</ally>
+   <ally>Core League</ally>
+   <ally>Alliance</ally>
+   <ally>Aragwedyr Clan</ally>
+   <ally>K'Rinn Council</ally>
+   <ally>Irilia Clan</ally>
+   <ally>Thirteen Planets League</ally>
+   <ally>Red Quadrant League</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Shoden Clusters</enemy>
@@ -715,6 +769,7 @@
   <allies>
    <ally>Baartish Intersystems</ally>
    <ally>Daneb Anarchs</ally>
+   <ally>Candidate Systems</ally>
   </allies>
   <enemies>
    <enemy>Shoden Clusters</enemy>
@@ -732,10 +787,23 @@
   <standing>trader</standing>
   <enemies>
    <enemy>Pirate</enemy>
+   <enemy>Shoden Clusters</enemy>
   </enemies>
   <allies>
    <ally>Ren'sh Planetary Council</ally>
    <ally>Police Patrol</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Complementarist Protectorate</ally>
+   <ally>Shadow Complex</ally>
+   <ally>Core League</ally>
+   <ally>Alliance</ally>
+   <ally>Aragwedyr Clan</ally>
+   <ally>K'Rinn Council</ally>
+   <ally>Irilia Clan</ally>
+   <ally>Thirteen Planets League</ally>
+   <ally>Red Quadrant League</ally>
+   <ally>Ren'sh Planetary Council</ally>
+   <ally>Wandering Domains</ally>
   </allies>
  </faction>
  <faction>
