@@ -9,7 +9,7 @@
   <exterior>uninhabited-rocky-airless-04.png</exterior>
  </GFX>
  <presence>
-  <faction>Miner</faction>
+  <faction>Spacers</faction>
   <value>100.000000</value>
   <range>1</range>
  </presence>
@@ -28,7 +28,7 @@
    <blackmarket/>
   </services>
   <commodities/>
-  <description>(null)</description>
-  <bar>(null)</bar>
+  <description>Around Ub'Ul, the second planet of Esshin, orbit space habitats Spacers danebs. Their inhabitants, specialized in recycling wreckages, are said to be skilled enough to build an Eresslih from scratch ! </description>
+  <bar>Lean and round Sshaads spacers taking a break in zero-G, chatting about their lasts findings.</bar>
  </general>
 </asset>
