@@ -12,10 +12,6 @@
  </pos>
  <assets/>
  <jumps>
-  <jump target="CS 0029">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
   <jump target="CS 0039">
    <autopos/>
    <hide>1.250000</hide>
@@ -25,6 +21,10 @@
    <hide>1.250000</hide>
   </jump>
   <jump target="CS 0054">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Seii'yeel">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="Link-the-Nets' exfiltration">
+ <general>
+  <mass>0</mass>
+  <price>1000</price>
+  <description/>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="Nessuis">
+   <jump>Ash'Ogal</jump>
+   <asset>Chain</asset>
+   <asset>Circle</asset>
+   <asset>Convergence</asset>
+   <asset>Lonely</asset>
+   <asset>Together</asset>
+   <asset>Tshiaa'rint</asset>
+  </sys>
+  <sys name="Ash'Ogal">
+   <jump>Ess'Rit</jump>
+   <jump>Nessuis</jump>
+   <asset>Ol'Osh es OrehS</asset>
+   <asset>Or'niel es Gi'DohR</asset>
+  </sys>
+  <sys name="Ess'Rit">
+   <jump>Ash'Ogal</jump>
+   <jump>Ish'tiis</jump>
+   <asset>Al'Ess'Rit</asset>
+   <asset>Ka'Ess'Rit</asset>
+   <asset>Od'Ess'Rit</asset>
+   <asset>Rit'Ess'Rit</asset>
+   <asset>Ro'da</asset>
+  </sys>
+  <sys name="Ish'tiis">
+   <jump>Ess'Rit</jump>
+   <jump>Otii'n</jump>
+  </sys>
+  <sys name="Otii'n">
+   <jump>Ish'tiis</jump>
+   <jump>Tsaa'lisht</jump>
+  </sys>
+  <sys name="Tsaa'lisht">
+   <jump>Bi 0198</jump>
+   <jump>Otii'n</jump>
+   <asset>Tsaa'lisht</asset>
+  </sys>
+  <sys name="Bi 0198">
+   <jump>BI 0200</jump>
+   <jump>Tsaa'lisht</jump>
+  </sys>
+  <sys name="BI 0200">
+   <jump>Bi 0198</jump>
+   <jump>Ssi'Fer</jump>
+  </sys>
+  <sys name="Ssi'Fer">
+   <jump>BI 0200</jump>
+   <jump>Ssu'Eltth</jump>
+  </sys>
+  <sys name="Ssu'Eltth">
+   <jump>Aan 42</jump>
+   <jump>Ssi'Fer</jump>
+   <asset>Ssu'Eltth</asset>
+  </sys>
+  <sys name="Aan 42">
+   <jump>Aan 92</jump>
+   <jump>Ssu'Eltth</jump>
+  </sys>
+  <sys name="Aan 92">
+   <jump>Aan 42</jump>
+   <jump>Eeris</jump>
+  </sys>
+  <sys name="Eeris">
+   <jump>Aan 06</jump>
+   <jump>Aan 92</jump>
+   <asset>Eetin Alshaan</asset>
+   <asset>Lalth ish Eeris</asset>
+  </sys>
+  <sys name="Aan 06">
+   <jump>Aan-Llala</jump>
+   <jump>Eeris</jump>
+  </sys>
+  <sys name="Aan-Llala">
+   <jump>Aan 06</jump>
+   <jump>Tsaahm es Lalerin</jump>
+  </sys>
+  <sys name="Tsaahm es Lalerin">
+   <jump>Aan-Llala</jump>
+   <jump>Ka'Alai</jump>
+   <asset>Aniinal</asset>
+   <asset>Doors of Lalerin Station</asset>
+   <asset>E'zral</asset>
+   <asset>NehS Tsaahm</asset>
+   <asset>Ram'az</asset>
+  </sys>
+  <sys name="Ka'Alai">
+   <jump>Lalerin</jump>
+   <jump>Tsaahm es Lalerin</jump>
+  </sys>
+  <sys name="Lalerin">
+   <jump>CS 0048</jump>
+   <jump>Ka'Alai</jump>
+   <asset>Gro'Lor</asset>
+   <asset>Ishaal</asset>
+   <asset>Lalerin</asset>
+  </sys>
+  <sys name="CS 0048">
+   <jump>CS 0029</jump>
+   <jump>Lalerin</jump>
+  </sys>
+  <sys name="CS 0029">
+   <jump>CS 0028</jump>
+   <jump>CS 0048</jump>
+  </sys>
+  <sys name="CS 0028">
+   <jump>CS 0027</jump>
+   <jump>CS 0029</jump>
+  </sys>
+  <sys name="CS 0027">
+   <jump>CS 0028</jump>
+   <jump>Ssaalin</jump>
+  </sys>
+  <sys name="Ssaalin">
+   <jump>CS 0027</jump>
+   <asset>Ershell</asset>
+   <asset>Ssaalin</asset>
+  </sys>
+ </specific>
+</outfit>
