@@ -33,9 +33,8 @@
    <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
   </commodities>
-  <description>This Border Station was built when the route to the Candidate Systems was discovered, to serve as a trade outpost as well as a military deterrent.
-  </description>
-  <bar>None</bar>
+  <description>This Border Station was build when the route to the Candidate Systems was opened, to serve as a trade outpost as well as a military deterrent, especially with the pirates of Aan roaming in the vincity...</description>
+  <bar>Travelers and merchants, mainly sshaads, with maybe some shapeshifters in disguise between them, hanging out with Gene-enginered and cyborgized Intrumentality pilots on the alert, ready to repels any pirates ships.</bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>
