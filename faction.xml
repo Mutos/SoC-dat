@@ -218,6 +218,8 @@
   <allies>
    <ally>Candidate Systems</ally>
    <ally>Police Patrol</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -265,7 +267,9 @@
   <allies>
    <ally>Pei Clan-Family</ally>
    <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
    <ally>Police Patrol</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -391,6 +395,8 @@
    <ally>Stellar Police</ally>
    <ally>Police Patrol</ally>
    <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -409,6 +415,8 @@
    <ally>Alliance</ally>
    <ally>Police Patrol</ally>
    <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -463,6 +471,8 @@
    <ally>Stellar Police</ally>
    <ally>Police Patrol</ally>
    <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -570,7 +580,6 @@
   <standing>trader</standing>
  <allies>
    <ally>HnH</ally>
-   <ally>Baartish Intersystems</ally>
    <ally>Complementarist Protectorate</ally>
    <ally>Candidate Systems</ally>
    <ally>Daneb Anarchs</ally>
@@ -613,7 +622,10 @@
   </enemies>
   <allies>
    <ally>Police Patrol</ally>
+   <ally>Shadow Complex</ally>
    <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Wandering Domains</ally>
   </allies>
  </faction>
  <faction>
@@ -626,14 +638,15 @@
   <spawn>trader</spawn>
   <standing>trader</standing>
   <allies>
+   <ally>Shadow Complex</ally>
    <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Police Patrol</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
   </enemies>
-  <allies>
-   <ally>Police Patrol</ally>
-  </allies>
  </faction>
  <faction>
   <name>Wandering Domains</name>
@@ -645,7 +658,6 @@
   <spawn>trader</spawn>
   <standing>trader</standing>
   <allies>
-   <ally>Baartish Intersystems</ally>
    <ally>Complementarist Protectorate</ally>
    <ally>Candidate Systems</ally>
    <ally>Daneb Anarchs</ally>
@@ -757,9 +769,12 @@
   <spawn>trader</spawn>
   <standing>trader</standing>
   <allies>
+   <ally>Shadow Complex</ally>
    <ally>Baartish Intersystems</ally>
    <ally>Daneb Anarchs</ally>
    <ally>Candidate Systems</ally>
+   <ally>Ren'sh Planetary Council</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Shoden Clusters</enemy>
@@ -809,7 +824,11 @@
    <enemy>Pirate</enemy>
   </enemies>
   <allies>
+   <ally>Shadow Complex</ally>
    <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Complementarist Protectorate</ally>
+   <ally>Wandering Domains</ally>
    <ally>Police Patrol</ally>
   </allies>
  </faction>
