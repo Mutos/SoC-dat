@@ -10,13 +10,13 @@
 -- ==========================================================================
 --
 -- Debug facility
-include "debug/debug.lua"
+require "debug/debug.lua"
 
 -- Define variable to contain functions
 scom = {}
 
 -- Defines ships data as scom members
-include("dat/factions/spawn/_common/ships.lua")
+require "factions/spawn/_common/ships.lua"
 --
 -- ==========================================================================
 
