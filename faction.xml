@@ -196,6 +196,7 @@
   <standing>trader</standing>
   <allies>
    <ally>Alliance</ally>
+   <ally>Ashioto Cluster</ally>
    <ally>Arythem Clan</ally>
    <ally>Baartish Intersystems</ally>
    <ally>Police Patrol</ally>
@@ -203,7 +204,9 @@
   <enemies>
    <enemy>Pirate</enemy>
    <enemy>Akta Manniskor</enemy>
+   <enemy>Gham Garri</enemy>
    <enemy>JnI</enemy>
+   <enemy>Shoden Clusters</enemy>
   </enemies>
  </faction>
  <faction>
@@ -377,6 +380,7 @@
   </allies>
   <enemies>
    <enemy>Free Adrimai</enemy>
+   <enemy>Joint Peacekeepers Corps</enemy>
   </enemies>
  </faction>
  <faction>
@@ -605,6 +609,7 @@
    <enemy>Pirate</enemy>
   </enemies>
   <allies>
+    <ally>Joint Peacekeepers Corps</ally>
     <ally>Police Patrol</ally>
   </allies>
 </faction>
@@ -703,6 +708,7 @@
   <enemies>
    <enemy>Complementarist Protectorate</enemy>
    <enemy>Pirate</enemy>
+   <enemy>Joint Peacekeepers Corps</enemy>
    <enemy>Akta Manniskor</enemy>
    <enemy>Proteous Resistance</enemy>
    <enemy>Daneb Anarchs</enemy>
