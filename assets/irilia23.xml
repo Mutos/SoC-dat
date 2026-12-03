@@ -30,4 +30,8 @@
   <description>Irilia-23 is one of the latest Irilia colonies, as the Clan slowed down its pace on settling after the Fringe Wars.</description>
   <bar>Friendly Irilia Rithai celebrating freedom with locals Sshaads, Shapeshifters refugees and descendants of rescued castaways.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

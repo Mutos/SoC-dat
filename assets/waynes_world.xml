@@ -32,4 +32,8 @@
 This is now a flourishing world, welcoming a mixed population of Humans and K'Rinns. </description>
   <bar>K'Rinns and Humans chatting at the bar. You must try the Stellar Cocktail, too !</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

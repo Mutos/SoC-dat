@@ -29,4 +29,8 @@
   </description>
   <bar>A few captains and crewpeople, mainly Rithai with markings of many Clans and Tribes.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

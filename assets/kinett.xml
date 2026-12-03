@@ -30,4 +30,8 @@
   <description>Built on an old pirate lair int Rumett' Orbit, Kin'ett the main transit station in dangerous but frequented system of 'Ha'Rto'ash.</description>
   <bar>Visitors and travellers at the restaurant, feasting their mouth with good dishes and their eyes upon the magnificent view of the Hycean planet Rumett'.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

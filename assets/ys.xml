@@ -31,4 +31,8 @@
 The station itself was built in what it seems a derelict station of a long-lost civilization, probably the mysterious Geomasters. Hence the name of "Ys" after the legendary sunked city of an old Human myth.</description>
   <bar>Humans and Sshaad alike bartering and chatting in the strange bazaar of Ys City, wondering which monsters and marvels could have built such a non-euclidian achitecture...</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

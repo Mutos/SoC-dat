@@ -30,4 +30,8 @@
   <description>Ares is the second planet colonized in the Tau Ceti System, as one of the first Human Colonies.</description>
   <bar>Olds Aresians in a Café, talking "youngsters" about the "Good old Times" that themself could have not knows...</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>
