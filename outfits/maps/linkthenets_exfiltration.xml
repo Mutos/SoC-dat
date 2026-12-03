@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Link-the-Nets' exfiltration">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description/>
@@ -97,30 +98,12 @@
    <jump>Tsaahm es Lalerin</jump>
   </sys>
   <sys name="Lalerin">
-   <jump>CS 0048</jump>
    <jump>Ka'Alai</jump>
    <asset>Gro'Lor</asset>
    <asset>Ishaal</asset>
    <asset>Lalerin</asset>
   </sys>
-  <sys name="CS 0048">
-   <jump>CS 0029</jump>
-   <jump>Lalerin</jump>
-  </sys>
-  <sys name="CS 0029">
-   <jump>CS 0028</jump>
-   <jump>CS 0048</jump>
-  </sys>
-  <sys name="CS 0028">
-   <jump>CS 0027</jump>
-   <jump>CS 0029</jump>
-  </sys>
-  <sys name="CS 0027">
-   <jump>CS 0028</jump>
-   <jump>Ssaalin</jump>
-  </sys>
   <sys name="Ssaalin">
-   <jump>CS 0027</jump>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
   </sys>
