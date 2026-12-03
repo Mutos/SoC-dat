@@ -45,8 +45,8 @@ REVISIONS
 
 ]]--
 
-include ("dat/events/fleets/common.lua")
--- include ("scripts/fleethelper.lua")
+require "events/fleets/common.lua"
+-- require "scripts/fleethelper.lua"
 
 function create()
 	-- Local variables for convoy origin and destination

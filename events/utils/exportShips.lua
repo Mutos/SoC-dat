@@ -127,10 +127,10 @@ end
 --
 
 -- Include convoy helper
-include ("dat/events/fleets/common.lua")
+require "events/fleets/common.lua"
 
 -- Include helper functions
-include ("dat/events/_commons/_commons.lua")
+require "events/_commons/_commons.lua"
 
 --
 -- =======================================================================================

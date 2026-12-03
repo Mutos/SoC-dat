@@ -8,8 +8,8 @@
 -- 12/02/2010 - Added visibility/highlight options for use in bigsystems (Anatolis)
 --]]
 
-include "select/selectShipType.lua"
-include "select/selectShipName.lua"
+require "select/selectShipType.lua"
+require "select/selectShipName.lua"
 
 lang = naev.lang()
 if lang == "es" then

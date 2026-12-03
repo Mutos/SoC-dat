@@ -123,12 +123,12 @@ end
 --
 
 -- Include convoy helper
-include ("dat/events/fleets/common.lua")
+require "events/fleets/common.lua"
 
 -- Include helper functions
-include ("dat/events/_commons/_commons.lua")
-include "select/selectShipType.lua"
-include "select/selectShipName.lua"
+require "events/_commons/_commons.lua"
+require "select/selectShipType.lua"
+require "select/selectShipName.lua"
 
 --
 -- =======================================================================================

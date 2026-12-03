@@ -116,15 +116,15 @@ end
 --
 
 -- Include helper functions
-include "jumpdist.lua"
-include "jumpdist_filters.lua"
-include "cargo_common.lua"
-include "patrol_common.lua"
-include "numstring.lua"
-include("proximity.lua")
+require "jumpdist.lua"
+require "jumpdist_filters.lua"
+require "cargo_common.lua"
+require "patrol_common.lua"
+require "numstring.lua"
+require ""proximity.lua"
 
 -- Include helper functions
-include ("dat/events/_commons/_commons.lua")
+require "events/_commons/_commons.lua"
 
 --
 -- =======================================================================================
