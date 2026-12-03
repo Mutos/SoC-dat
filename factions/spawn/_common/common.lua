@@ -150,7 +150,7 @@ end
 --
 function scom.spawn( pilots, faction, ai )
 	local strPrefix = string.format( "common.lua:scom.spawn()" )
-	local boolDebug = true
+	local boolDebug = false
 
 	dbg.stdOutput( strPrefix, -1, "entering", boolDebug )
 
