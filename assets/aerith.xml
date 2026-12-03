@@ -30,4 +30,8 @@
   <description>The Maeva system is the base of the Minor Clan Aerith, specialized in trading in the Rith Sphere. The clan hails from the trading station of the same name, built within a ringroid orbiting the gas giant Danae.</description>
   <bar>A crowd of tradesbeings, mostly richly clad Rithai of Clan Aerith, always bartering and negociating goods</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

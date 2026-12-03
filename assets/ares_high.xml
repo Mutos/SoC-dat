@@ -30,4 +30,8 @@
   <description>This station is the main entry point to planet Ares for all ships unable to make planetfall.</description>
   <bar>A few Aresians locals and tourists, and many tradesbeing, mostly Humans</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

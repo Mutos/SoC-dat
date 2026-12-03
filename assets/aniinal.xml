@@ -30,4 +30,8 @@
   <description>This station orbits the gas giant NehS Tsaahm, meaning "Revered Door".</description>
   <bar>Tourists and tradesbeings on the way to or from the Lalerin system, most of them Sshaads</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

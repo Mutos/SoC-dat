@@ -31,4 +31,8 @@
   <description>Around Ub'Ul, the second planet of Esshin, orbit space habitats Spacers danebs. Their inhabitants, specialized in recycling wreckages, are said to be skilled enough to build an Eresslih from scratch ! </description>
   <bar>Lean and round Sshaads spacers taking a break in zero-G, chatting about their lasts findings.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

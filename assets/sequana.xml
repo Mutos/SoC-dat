@@ -30,4 +30,8 @@
   <description>Sequana is an Ocean world, where genenginering experiments where conducted on Humans by Humans, giving birth to Amphibs people, Humans able to breath in air and water.</description>
   <bar>Sequanians and tourists.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

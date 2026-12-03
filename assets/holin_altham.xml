@@ -28,4 +28,8 @@
   </description>
   <bar>A small crew of spacebeings, mainly irilia-marked Rithai.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

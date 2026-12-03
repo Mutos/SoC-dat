@@ -28,4 +28,8 @@
 As all traditionnal stations and most newer do, it has a "free offers hold" where passing ships leave and take free supplies. 
   </description>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>
