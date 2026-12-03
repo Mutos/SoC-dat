@@ -11,13 +11,13 @@ greet_table={}
 articles={}
 
 -- Include generic and faction-specific newsfeeds
-require "dat/events/news/generic.lua"
-require "dat/events/news/factions/alliance.lua"
-require "dat/events/news/factions/baartish.lua"
-require "dat/events/news/factions/coreleague.lua"
-require "dat/events/news/factions/hoshinohekka.lua"
-require "dat/events/news/factions/independent.lua"
-require "dat/events/news/factions/pirate.lua"
+require "events/news/generic.lua"
+require "events/news/factions/alliance.lua"
+require "events/news/factions/baartish.lua"
+require "events/news/factions/coreleague.lua"
+require "events/news/factions/hoshinohekka.lua"
+require "events/news/factions/independent.lua"
+require "events/news/factions/pirate.lua"
 
 	-- create generic news
 function create()

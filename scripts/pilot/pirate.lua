@@ -1,6 +1,6 @@
 require "pilot/generic.lua"
-require "dat/factions/equip/helper.lua"
-require "dat/factions/equip/outfits.lua"
+require "factions/equip/helper.lua"
+require "factions/equip/outfits.lua"
 
 
 --[[

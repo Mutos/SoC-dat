@@ -2,7 +2,7 @@
    The new "brushed" UI.
 --]]
 
-playerform = require "dat/scripts/playerform.lua"
+playerform = require "scripts/playerform.lua"
 
 function create()
 

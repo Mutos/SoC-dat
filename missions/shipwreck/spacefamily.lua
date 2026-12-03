@@ -63,7 +63,7 @@ else -- default english
 end
 
 
-require "dat/scripts/jumpdist.lua"
+require "scripts/jumpdist.lua"
 
 
 function create ()

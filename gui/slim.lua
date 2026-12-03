@@ -2,7 +2,7 @@
    The new "slim" GUI
 --]]
 
-playerform = require "dat/scripts/playerform.lua"
+playerform = require "scripts/playerform.lua"
 
 function create()
 

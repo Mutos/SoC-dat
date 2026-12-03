@@ -1,7 +1,7 @@
 -- This is a running demo.
 
-require "dat/scripts/proximity.lua"
-require "dat/events/tutorial/tutorial-common.lua"
+require "scripts/proximity.lua"
+require "events/tutorial/tutorial-common.lua"
 
 -- Global variables declaration
 omsg					=      0
