@@ -97,30 +97,30 @@
    <jump>Tsaahm es Lalerin</jump>
   </sys>
   <sys name="Lalerin">
-   <jump>CS 0048</jump>
    <jump>Ka'Alai</jump>
+   <jump>Rim'Seii</jump>
    <asset>Gro'Lor</asset>
    <asset>Ishaal</asset>
    <asset>Lalerin</asset>
   </sys>
-  <sys name="CS 0048">
-   <jump>CS 0029</jump>
+  <sys name="Rim'Seii">
    <jump>Lalerin</jump>
+   <jump>Seii'yeel</jump>
   </sys>
-  <sys name="CS 0029">
-   <jump>CS 0028</jump>
-   <jump>CS 0048</jump>
+  <sys name="Seii'yeel">
+   <jump>Rim'Seii</jump>
+   <jump>Yo'Ardsh</jump>
   </sys>
-  <sys name="CS 0028">
-   <jump>CS 0027</jump>
-   <jump>CS 0029</jump>
+  <sys name="Yo'Ardsh">
+   <jump>Seii'yeel</jump>
+   <jump>Shaa'peliin</jump>
   </sys>
-  <sys name="CS 0027">
-   <jump>CS 0028</jump>
+  <sys name="Shaa'peliin">
    <jump>Ssaalin</jump>
+   <jump>Yo'Ardsh</jump>
   </sys>
   <sys name="Ssaalin">
-   <jump>CS 0027</jump>
+   <jump>Shaa'peliin</jump>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
   </sys>
