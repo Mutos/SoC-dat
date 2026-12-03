@@ -3,7 +3,7 @@
  <general>
   <mass>0</mass>
   <price>1000</price>
-  <description/>
+  <description>Exfiltration's road of one of the lasts survivors of Highwoods Hive</description>
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
