@@ -121,7 +121,7 @@ require "jumpdist_filters.lua"
 require "cargo_common.lua"
 require "patrol_common.lua"
 require "numstring.lua"
-require ""proximity.lua"
+require "proximity.lua"
 
 -- Include helper functions
 require "events/_commons/_commons.lua"

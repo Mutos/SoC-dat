@@ -4,8 +4,8 @@
 
 ]]--
 
-require ""proximity.lua"
-require ""numstring.lua"
+require "proximity.lua"
+require "numstring.lua"
 
 -- Filter function
 function filter( func, tbl )
