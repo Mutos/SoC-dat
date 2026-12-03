@@ -28,4 +28,8 @@
   </description>
   <bar>Several station crew along withSpacers waiting for their ship to be refuelled.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

@@ -30,4 +30,8 @@
   <description>Constructed in the vincity of the lush planet Doub'n, Nana'k is a cluster of space habitats in the system of Ellth-Ssaan, bordering Irilia and Candidate system frontiers. The space colonies themselves are under a conjoint state with Ebi'sh Sshaads and Irilia Rithai.</description>
   <bar>Sshaads, Shapeshifters and Irilia Inhabitants chatting about the latests gossips with travelers and passer by spacers.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

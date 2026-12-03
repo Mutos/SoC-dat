@@ -30,4 +30,8 @@ It has been named from the habit free-flying scoop-fitted ships have to dive fro
   </description>
   <bar>(null)</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

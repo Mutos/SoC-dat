@@ -30,4 +30,8 @@
   <description>Marnia ud Deskae is the main meeting place, the core where the Council of the Rithai Kemae gather to takes decisions.</description>
   <bar>None</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

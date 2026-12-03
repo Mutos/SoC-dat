@@ -28,4 +28,8 @@
   <description>Ocean Cloud is the main Orbital Sation of the planet Ocean.</description>
   <bar>Puppeteers pilots taking  abreak, and passengers waiting for the next Ship.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

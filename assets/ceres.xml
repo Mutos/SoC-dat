@@ -33,4 +33,8 @@ Ceres is the main and only dwarf planet in the main asteroid belt of Sol. Their 
 Rich in water, silicates and rares earth, and counting on the metal of the next large asteroid, Vesta, Ceres is a wealthy world with even agricultural and fishery farm, thanks to its larges pouches of salted water in its underground subsoil.</description>
   <bar>In the Dome-City of Occator, visitors and Ceresites could enjoy the view of icy geysers, which make this place so famous.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

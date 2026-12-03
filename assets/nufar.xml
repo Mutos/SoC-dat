@@ -30,4 +30,8 @@
   <description>Nufar is the main Transit Station of Nicophar, as well as a spatiport and a complete Habitat. These one, in a vivarium style, homes a great variries of Home-gardens and subaquatics houses, as a good part of its inhabitant are amphibs, like in the planet itself.</description>
   <bar>Tourists and travellers waiting in the great hall garden of Nufar, listening to the gracious chirping of parakowls and geckots.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>
