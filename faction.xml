@@ -196,6 +196,7 @@
   <standing>trader</standing>
   <allies>
    <ally>Alliance</ally>
+   <ally>Ashioto Cluster</ally>
    <ally>Arythem Clan</ally>
    <ally>Baartish Intersystems</ally>
    <ally>Police Patrol</ally>
@@ -203,7 +204,9 @@
   <enemies>
    <enemy>Pirate</enemy>
    <enemy>Akta Manniskor</enemy>
+   <enemy>Gham Garri</enemy>
    <enemy>JnI</enemy>
+   <enemy>Shoden Clusters</enemy>
   </enemies>
  </faction>
  <faction>
@@ -215,13 +218,16 @@
   <colour>aqua</colour>
   <spawn>council</spawn>
   <standing>trader</standing>
+  <allies>
+   <ally>Candidate Systems</ally>
+   <ally>Police Patrol</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Wandering Domains</ally>
+  </allies>
   <enemies>
    <enemy>Pirate</enemy>
    <enemy>JnI</enemy>
   </enemies>
-  <allies>
-   <ally>Police Patrol</ally>
-  </allies>
 </faction>
  <faction>
   <name>Ka'Ralt Secession</name>
@@ -263,11 +269,13 @@
   <standing>trader</standing>
   <allies>
    <ally>Pei Clan-Family</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
    <ally>Police Patrol</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
-   <enemy>Free Adrimai</enemy>
   </enemies>
  </faction>
  <faction>
@@ -285,7 +293,6 @@
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
-   <enemy>Free Adrimai</enemy>
   </enemies>
  </faction>
  <faction>
@@ -321,7 +328,6 @@
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
-   <enemy>Free Adrimai</enemy>
    <enemy>JnI</enemy>
   </enemies>
  </faction>
@@ -355,9 +361,6 @@
   <spawn>trader</spawn>
   <standing>trader</standing>
   <enemies>
-   <enemy>Irilia Clan</enemy>
-   <enemy>Irmothem Clan</enemy>
-   <enemy>Arythem Clan</enemy>
    <enemy>Gham Garri</enemy>
    <enemy>JnI</enemy>
   </enemies>
@@ -377,6 +380,7 @@
   </allies>
   <enemies>
    <enemy>Free Adrimai</enemy>
+   <enemy>Joint Peacekeepers Corps</enemy>
   </enemies>
  </faction>
  <faction>
@@ -394,6 +398,9 @@
    <ally>Pei Clan-Family</ally>
    <ally>Stellar Police</ally>
    <ally>Police Patrol</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -411,6 +418,9 @@
   <allies>
    <ally>Alliance</ally>
    <ally>Police Patrol</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -464,6 +474,9 @@
    <ally>Pei Clan-Family</ally>
    <ally>Stellar Police</ally>
    <ally>Police Patrol</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Pirate</enemy>
@@ -543,6 +556,9 @@
   <colour>red</colour>
   <spawn>independent</spawn>
   <standing>independent</standing>
+  <allies>
+   <ally>Shadow Complex</ally>
+  </allies>
  </faction>
  <faction>
   <name>Children of the Stars</name>
@@ -566,6 +582,16 @@
   <colour>LightBlue</colour>
   <spawn>trader</spawn>
   <standing>trader</standing>
+ <allies>
+   <ally>HnH</ally>
+   <ally>Complementarist Protectorate</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Ren'sh Planetary Council</ally>
+   <ally>Thirteen Planets League</ally>
+   <ally>Red Quadrant League</ally>
+   <ally>Wandering Domains</ally>
+  </allies>
   <enemies>
    <enemy>Purple Trail</enemy>
   </enemies>
@@ -583,6 +609,7 @@
    <enemy>Pirate</enemy>
   </enemies>
   <allies>
+    <ally>Joint Peacekeepers Corps</ally>
     <ally>Police Patrol</ally>
   </allies>
 </faction>
@@ -600,6 +627,10 @@
   </enemies>
   <allies>
    <ally>Police Patrol</ally>
+   <ally>Shadow Complex</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Wandering Domains</ally>
   </allies>
  </faction>
  <faction>
@@ -611,12 +642,16 @@
   <colour>red</colour>
   <spawn>trader</spawn>
   <standing>trader</standing>
+  <allies>
+   <ally>Shadow Complex</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Police Patrol</ally>
+   <ally>Wandering Domains</ally>
+  </allies>
   <enemies>
    <enemy>Pirate</enemy>
   </enemies>
-  <allies>
-   <ally>Police Patrol</ally>
-  </allies>
  </faction>
  <faction>
   <name>Wandering Domains</name>
@@ -627,6 +662,20 @@
   <colour>blue</colour>
   <spawn>trader</spawn>
   <standing>trader</standing>
+  <allies>
+   <ally>Complementarist Protectorate</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Ren'sh Planetary Council</ally>
+   <ally>Shadow Complex</ally>
+   <ally>Core League</ally>
+   <ally>Alliance</ally>
+   <ally>Aragwedyr Clan</ally>
+   <ally>K'Rinn Council</ally>
+   <ally>Irilia Clan</ally>
+   <ally>Thirteen Planets League</ally>
+   <ally>Red Quadrant League</ally>
+  </allies>
   <enemies>
    <enemy>Pirate</enemy>
   </enemies>
@@ -659,9 +708,11 @@
   <enemies>
    <enemy>Complementarist Protectorate</enemy>
    <enemy>Pirate</enemy>
+   <enemy>Joint Peacekeepers Corps</enemy>
    <enemy>Akta Manniskor</enemy>
    <enemy>Proteous Resistance</enemy>
    <enemy>Daneb Anarchs</enemy>
+   <enemy>Candidate Systems</enemy>
    <enemy>Core League</enemy>
   </enemies>
  </faction>
@@ -698,6 +749,17 @@
   <allies>
    <ally>Baartish Intersystems</ally>
    <ally>Complementarist Protectorate</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Ren'sh Planetary Council</ally>
+   <ally>Shadow Complex</ally>
+   <ally>Core League</ally>
+   <ally>Alliance</ally>
+   <ally>Aragwedyr Clan</ally>
+   <ally>K'Rinn Council</ally>
+   <ally>Irilia Clan</ally>
+   <ally>Thirteen Planets League</ally>
+   <ally>Red Quadrant League</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Shoden Clusters</enemy>
@@ -713,8 +775,12 @@
   <spawn>trader</spawn>
   <standing>trader</standing>
   <allies>
+   <ally>Shadow Complex</ally>
    <ally>Baartish Intersystems</ally>
    <ally>Daneb Anarchs</ally>
+   <ally>Candidate Systems</ally>
+   <ally>Ren'sh Planetary Council</ally>
+   <ally>Wandering Domains</ally>
   </allies>
   <enemies>
    <enemy>Shoden Clusters</enemy>
@@ -732,10 +798,23 @@
   <standing>trader</standing>
   <enemies>
    <enemy>Pirate</enemy>
+   <enemy>Shoden Clusters</enemy>
   </enemies>
   <allies>
    <ally>Ren'sh Planetary Council</ally>
    <ally>Police Patrol</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Complementarist Protectorate</ally>
+   <ally>Shadow Complex</ally>
+   <ally>Core League</ally>
+   <ally>Alliance</ally>
+   <ally>Aragwedyr Clan</ally>
+   <ally>K'Rinn Council</ally>
+   <ally>Irilia Clan</ally>
+   <ally>Thirteen Planets League</ally>
+   <ally>Red Quadrant League</ally>
+   <ally>Ren'sh Planetary Council</ally>
+   <ally>Wandering Domains</ally>
   </allies>
  </faction>
  <faction>
@@ -751,7 +830,11 @@
    <enemy>Pirate</enemy>
   </enemies>
   <allies>
+   <ally>Shadow Complex</ally>
    <ally>Candidate Systems</ally>
+   <ally>Daneb Anarchs</ally>
+   <ally>Complementarist Protectorate</ally>
+   <ally>Wandering Domains</ally>
    <ally>Police Patrol</ally>
   </allies>
  </faction>

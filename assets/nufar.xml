@@ -8,10 +8,26 @@
   <space>station-agriculture.png</space>
   <exterior>traderoom.png</exterior>
  </GFX>
+ <presence>
+  <faction>Alliance</faction>
+  <value>50.000000</value>
+  <range>2</range>
+ </presence>
  <general>
   <class>A</class>
-  <population>0</population>
+  <population>20000</population>
   <hide>0.250000</hide>
-  <services/>
+  <services>
+   <land/>
+   <refuel/>
+   <bar/>
+   <missions/>
+   <commodity/>
+   <outfits/>
+   <shipyard/>
+  </services>
+  <commodities/>
+  <description>Nufar is the main Transit Station of Nicophar, as well as a spatiport and a complete Habitat. These one, in a vivarium style, homes a great variries of Home-gardens and subaquatics houses, as a good part of its inhabitant are amphibs, like in the planet itself.</description>
+  <bar>Tourists and travellers waiting in the great hall garden of Nufar, listening to the gracious chirping of parakowls and geckots.</bar>
  </general>
 </asset>
