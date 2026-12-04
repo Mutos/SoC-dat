@@ -10,7 +10,7 @@
   <sys name="Tsaa'lisht">
    <jump>BI 0194</jump>
    <jump>BI 0199</jump>
-   <jump>Bi 0198</jump>
+   <jump>Ek'ualt</jump>
    <jump>Otii'n</jump>
    <asset>Tsaa'lisht</asset>
   </sys>
@@ -160,7 +160,7 @@
   </sys>
   <sys name="BI 0199">
    <jump>BI 0205</jump>
-   <jump>Bi 0198</jump>
+   <jump>Ek'ualt</jump>
    <jump>Tsaa'lisht</jump>
   </sys>
   <sys name="BI 0082">
@@ -369,16 +369,7 @@
    <asset>Ro'da</asset>
   </sys>
   <sys name="Ssi'Fer">
-   <jump>BI 0200</jump>
-  </sys>
-  <sys name="BI 0200">
-   <jump>Bi 0198</jump>
-   <jump>Ssi'Fer</jump>
-  </sys>
-  <sys name="Bi 0198">
-   <jump>BI 0199</jump>
-   <jump>BI 0200</jump>
-   <jump>Tsaa'lisht</jump>
+   <jump>Na'Ren</jump>
   </sys>
   <sys name="Ari'Essh">
    <jump>BI 0017</jump>
@@ -465,6 +456,15 @@
    <jump>BI 0010</jump>
    <jump>BI 0017</jump>
    <jump>BI 0176</jump>
+  </sys>
+  <sys name="Ek'ualt">
+   <jump>BI 0199</jump>
+   <jump>Na'Ren</jump>
+   <jump>Tsaa'lisht</jump>
+  </sys>
+  <sys name="Na'Ren">
+   <jump>Ek'ualt</jump>
+   <jump>Ssi'Fer</jump>
   </sys>
  </specific>
 </outfit>
