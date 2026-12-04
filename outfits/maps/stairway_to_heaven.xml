@@ -3,32 +3,49 @@
  <general>
   <mass>0</mass>
   <price>1000</price>
-  <description/>
+  <description>Road taken by the Harmand Irregulars to join the Alliance.</description>
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
-  <sys name="Ashioto - Purgatoire">
-   <jump>Ran (Epsilon Eridani)</jump>
+  <sys name="Ashioto">
+   <jump>Ran</jump>
+   <jump>Titawin</jump>
+   <asset>Ashita</asset>
    <asset>Ashura</asset>
+   <asset>Eguen</asset>
+   <asset>Kintsugi Zone</asset>
+   <asset>Norbel</asset>
    <asset>Okami</asset>
    <asset>Purgatoire</asset>
    <asset>Purgatoire EWS Buoy #1</asset>
    <asset>Purgatoire EWS Buoy #2</asset>
    <asset>Purgatoire EWS Buoy #3</asset>
-   <asset>Research Monitoring Base</asset>
+   <asset>Shimi</asset>
    <asset>Toki no Namida</asset>
+   <asset>Umiushi's RMB</asset>
+   <asset>Yashima</asset>
   </sys>
-  <sys name="Ran (Epsilon Eridani)">
-   <jump>Ashioto - Purgatoire</jump>
+  <sys name="Ran">
+   <jump>Ashioto</jump>
    <jump>Edasich</jump>
    <asset>Darius</asset>
    <asset>Darius-Alpha</asset>
    <asset>Darius-Twin</asset>
    <asset>Xerxes</asset>
   </sys>
+  <sys name="Titawin">
+   <jump>Ashioto</jump>
+   <jump>Edasich</jump>
+   <asset>Astrolabe</asset>
+   <asset>Majriti</asset>
+   <asset>Saffar</asset>
+   <asset>Samh</asset>
+   <asset>Titawin Ae</asset>
+  </sys>
   <sys name="Edasich">
-   <jump>Ran (Epsilon Eridani)</jump>
+   <jump>Ran</jump>
    <jump>Suna</jump>
+   <jump>Titawin</jump>
    <asset>Eldritch</asset>
    <asset>Hypatia</asset>
   </sys>
@@ -58,19 +75,19 @@
   </sys>
   <sys name="Altair">
    <jump>Gates of Thunder</jump>
-   <jump>StH3</jump>
+   <jump>Gl 777</jump>
   </sys>
-  <sys name="StH3">
+  <sys name="Gl 777">
    <jump>Altair</jump>
-   <jump>StH4</jump>
+   <jump>Seiren</jump>
   </sys>
-  <sys name="StH4">
-   <jump>StH3</jump>
+  <sys name="Seiren">
+   <jump>Gl 777</jump>
    <jump>StH5</jump>
   </sys>
   <sys name="StH5">
    <jump>Gl 185</jump>
-   <jump>StH4</jump>
+   <jump>Seiren</jump>
   </sys>
   <sys name="Gl 185">
    <jump>StH5</jump>
