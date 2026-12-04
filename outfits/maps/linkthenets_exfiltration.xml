@@ -3,7 +3,7 @@
  <general>
   <mass>0</mass>
   <price>1000</price>
-  <description/>
+  <description>Exfiltration's road of one of the lasts survivors of Highwoods Hive</description>
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
@@ -40,20 +40,20 @@
    <jump>Tsaa'lisht</jump>
   </sys>
   <sys name="Tsaa'lisht">
-   <jump>Bi 0198</jump>
+   <jump>Ek'ualt</jump>
    <jump>Otii'n</jump>
    <asset>Tsaa'lisht</asset>
   </sys>
-  <sys name="Bi 0198">
-   <jump>BI 0200</jump>
+  <sys name="Ek'ualt">
+   <jump>Na'Ren</jump>
    <jump>Tsaa'lisht</jump>
   </sys>
-  <sys name="BI 0200">
-   <jump>Bi 0198</jump>
+  <sys name="Na'Ren">
+   <jump>Ek'ualt</jump>
    <jump>Ssi'Fer</jump>
   </sys>
   <sys name="Ssi'Fer">
-   <jump>BI 0200</jump>
+   <jump>Na'Ren</jump>
    <jump>Ssu'Eltth</jump>
   </sys>
   <sys name="Ssu'Eltth">
@@ -97,30 +97,30 @@
    <jump>Tsaahm es Lalerin</jump>
   </sys>
   <sys name="Lalerin">
-   <jump>CS 0048</jump>
    <jump>Ka'Alai</jump>
+   <jump>Rim'Seii</jump>
    <asset>Gro'Lor</asset>
    <asset>Ishaal</asset>
    <asset>Lalerin</asset>
   </sys>
-  <sys name="CS 0048">
-   <jump>CS 0029</jump>
+  <sys name="Rim'Seii">
    <jump>Lalerin</jump>
+   <jump>Seii'yeel</jump>
   </sys>
-  <sys name="CS 0029">
-   <jump>CS 0028</jump>
-   <jump>CS 0048</jump>
+  <sys name="Seii'yeel">
+   <jump>Rim'Seii</jump>
+   <jump>Yo'Ardsh</jump>
   </sys>
-  <sys name="CS 0028">
-   <jump>CS 0027</jump>
-   <jump>CS 0029</jump>
+  <sys name="Yo'Ardsh">
+   <jump>Seii'yeel</jump>
+   <jump>Shaa'peliin</jump>
   </sys>
-  <sys name="CS 0027">
-   <jump>CS 0028</jump>
+  <sys name="Shaa'peliin">
    <jump>Ssaalin</jump>
+   <jump>Yo'Ardsh</jump>
   </sys>
   <sys name="Ssaalin">
-   <jump>CS 0027</jump>
+   <jump>Shaa'peliin</jump>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
   </sys>

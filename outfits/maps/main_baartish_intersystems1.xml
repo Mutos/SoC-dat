@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="Baartish Intersystems - Main Routes 1/2">
+ <general>
+  <mass>0</mass>
+  <price>1000</price>
+  <description>Main trade routes between Baartish Intersystems worlds</description>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="Tsaa'lisht">
+   <jump>BI 0194</jump>
+   <jump>BI 0199</jump>
+   <jump>Ek'ualt</jump>
+   <jump>Otii'n</jump>
+   <asset>Tsaa'lisht</asset>
+  </sys>
+  <sys name="Shoosoln">
+   <jump>Li'netl</jump>
+   <jump>Ri'shet</jump>
+   <asset>Hraasrnor</asset>
+   <asset>Oliirth</asset>
+   <asset>Shoosoln</asset>
+  </sys>
+  <sys name="Ershiilt">
+   <jump>BI 0038</jump>
+   <asset>Ershiilt</asset>
+   <asset>Hhhrish</asset>
+   <asset>Isshaanal</asset>
+   <asset>Oaalsh</asset>
+  </sys>
+  <sys name="Baartish">
+   <jump>Ast'irsh</jump>
+   <jump>Eg'Dossh</jump>
+   <jump>Giu'tlak</jump>
+   <jump>K'Shalalin</jump>
+   <asset>Baartish</asset>
+   <asset>Eris'Snell</asset>
+   <asset>Eshiil-Inaal</asset>
+   <asset>Irselissh</asset>
+   <asset>Tshonaal</asset>
+  </sys>
+  <sys name="Shaan Baartish">
+   <jump>BI 0088</jump>
+   <jump>BI 0089</jump>
+   <jump>Kaa'liit</jump>
+   <asset>Shaan Baartish</asset>
+  </sys>
+  <sys name="Oshiinal">
+   <jump>Ari'Essh</jump>
+   <jump>BI 0010</jump>
+   <jump>BI 0012</jump>
+   <jump>BI 0017</jump>
+   <asset>Altan'Ssh</asset>
+   <asset>Lhass</asset>
+   <asset>Nanai'Sh</asset>
+   <asset>Oshiinal</asset>
+   <asset>Shiin</asset>
+  </sys>
+  <sys name="BI 0038">
+   <jump>BI 0034</jump>
+   <jump>Ershiilt</jump>
+  </sys>
+  <sys name="BI 0034">
+   <jump>BI 0029</jump>
+   <jump>BI 0033</jump>
+   <jump>BI 0038</jump>
+  </sys>
+  <sys name="BI 0029">
+   <jump>BI 0030</jump>
+   <jump>BI 0033</jump>
+   <jump>BI 0034</jump>
+  </sys>
+  <sys name="BI 0030">
+   <jump>Ast'irsh</jump>
+   <jump>BI 0029</jump>
+  </sys>
+  <sys name="Bi 0019">
+   <jump>BI 0018</jump>
+   <jump>Eshii-Niishin</jump>
+   <jump>Giu'tlak</jump>
+  </sys>
+  <sys name="BI 0017">
+   <jump>Ari'Essh</jump>
+   <jump>BI 0009</jump>
+   <jump>BI 0018</jump>
+   <jump>Oshiinal</jump>
+  </sys>
+  <sys name="BI 0018">
+   <jump>Ari'Essh</jump>
+   <jump>BI 0017</jump>
+   <jump>Bi 0019</jump>
+  </sys>
+  <sys name="BI 0012">
+   <jump>BI 0007</jump>
+   <jump>BI 0092</jump>
+   <jump>Oshiinal</jump>
+  </sys>
+  <sys name="BI 0007">
+   <jump>BI 0006</jump>
+   <jump>BI 0010</jump>
+   <jump>BI 0012</jump>
+  </sys>
+  <sys name="BI 0006">
+   <jump>BI 0003</jump>
+   <jump>BI 0007</jump>
+   <jump>BI 0209</jump>
+  </sys>
+  <sys name="BI 0209">
+   <jump>BI 0003</jump>
+   <jump>BI 0006</jump>
+   <jump>BI 0109</jump>
+  </sys>
+  <sys name="BI 0109">
+   <jump>BI 0110</jump>
+   <jump>BI 0209</jump>
+   <jump>Ilnir</jump>
+  </sys>
+  <sys name="BI 0110">
+   <jump>BI 0091</jump>
+   <jump>BI 0109</jump>
+   <jump>Ilnir</jump>
+  </sys>
+  <sys name="BI 0091">
+   <jump>BI 0090</jump>
+   <jump>BI 0110</jump>
+  </sys>
+  <sys name="BI 0090">
+   <jump>BI 0089</jump>
+   <jump>BI 0091</jump>
+   <jump>BI 0092</jump>
+  </sys>
+  <sys name="BI 0089">
+   <jump>BI 0088</jump>
+   <jump>BI 0090</jump>
+   <jump>BI 0092</jump>
+   <jump>Shaan Baartish</jump>
+  </sys>
+  <sys name="BI 0092">
+   <jump>BI 0012</jump>
+   <jump>BI 0089</jump>
+   <jump>BI 0090</jump>
+  </sys>
+  <sys name="BI 0088">
+   <jump>BI 0087</jump>
+   <jump>BI 0089</jump>
+   <jump>Shaan Baartish</jump>
+  </sys>
+  <sys name="BI 0087">
+   <jump>BI 0088</jump>
+   <jump>Ka'ish</jump>
+   <jump>Kaa'liit</jump>
+  </sys>
+  <sys name="BI 0096">
+   <jump>Kaa'liit</jump>
+   <jump>Saai'Shaan</jump>
+  </sys>
+  <sys name="BI 0206">
+   <jump>BI 0205</jump>
+   <jump>Saai'Shaan</jump>
+  </sys>
+  <sys name="BI 0199">
+   <jump>BI 0205</jump>
+   <jump>Ek'ualt</jump>
+   <jump>Tsaa'lisht</jump>
+  </sys>
+  <sys name="BI 0082">
+   <jump>BI 0073</jump>
+   <jump>BI 0083</jump>
+   <jump>Eshii-Laliin</jump>
+   <jump>Ram'Rit</jump>
+  </sys>
+  <sys name="BI 0067">
+   <jump>BI 0033</jump>
+   <jump>BI 0068</jump>
+  </sys>
+  <sys name="BI 0033">
+   <jump>BI 0029</jump>
+   <jump>BI 0034</jump>
+   <jump>BI 0067</jump>
+  </sys>
+  <sys name="BI 0068">
+   <jump>BI 0067</jump>
+   <jump>BI 0069</jump>
+  </sys>
+  <sys name="BI 0069">
+   <jump>BI 0068</jump>
+   <jump>BI 0070</jump>
+   <jump>BI 0072</jump>
+   <jump>Gu'Bul</jump>
+  </sys>
+  <sys name="BI 0072">
+   <jump>BI 0069</jump>
+   <jump>BI 0073</jump>
+  </sys>
+  <sys name="BI 0073">
+   <jump>BI 0072</jump>
+   <jump>BI 0082</jump>
+   <jump>Eshii-Laliin</jump>
+  </sys>
+  <sys name="BI 0205">
+   <jump>BI 0199</jump>
+   <jump>BI 0206</jump>
+   <jump>Issh'Rolt</jump>
+  </sys>
+  <sys name="BI 0172">
+   <jump>BI 0171</jump>
+   <jump>Ri'shet</jump>
+  </sys>
+  <sys name="BI 0171">
+   <jump>BI 0084</jump>
+   <jump>BI 0172</jump>
+   <jump>Issh'Rolt</jump>
+  </sys>
+  <sys name="BI 0084">
+   <jump>BI 0083</jump>
+   <jump>BI 0171</jump>
+  </sys>
+  <sys name="BI 0192">
+   <jump>Ash'Ogal</jump>
+   <jump>BI 0193</jump>
+  </sys>
+  <sys name="BI 0193">
+   <jump>BI 0192</jump>
+   <jump>BI 0194</jump>
+  </sys>
+  <sys name="BI 0194">
+   <jump>BI 0193</jump>
+   <jump>Tsaa'lisht</jump>
+  </sys>
+  <sys name="BI 0071">
+   <jump>BI 0070</jump>
+   <jump>Li'netl</jump>
+  </sys>
+  <sys name="BI 0070">
+   <jump>BI 0069</jump>
+   <jump>BI 0071</jump>
+  </sys>
+  <sys name="BI 0104">
+   <jump>Li'netl</jump>
+  </sys>
+  <sys name="BI 0010">
+   <jump>BI 0007</jump>
+   <jump>BI 0009</jump>
+   <jump>Oshiinal</jump>
+  </sys>
+  <sys name="BI 0003">
+   <jump>BI 0006</jump>
+   <jump>BI 0209</jump>
+   <jump>Biim'Irsh</jump>
+  </sys>
+  <sys name="BI 0083">
+   <jump>BI 0082</jump>
+   <jump>BI 0084</jump>
+   <jump>Ram'Rit</jump>
+   <jump>Tiia'net</jump>
+  </sys>
+  <sys name="Ast'irsh">
+   <jump>BI 0030</jump>
+   <jump>Baartish</jump>
+  </sys>
+  <sys name="Giu'tlak">
+   <jump>Baartish</jump>
+   <jump>Bi 0019</jump>
+  </sys>
+  <sys name="Kaa'liit">
+   <jump>BI 0087</jump>
+   <jump>BI 0096</jump>
+   <jump>Shaan Baartish</jump>
+  </sys>
+  <sys name="Saai'Shaan">
+   <jump>BI 0096</jump>
+   <jump>BI 0206</jump>
+  </sys>
+  <sys name="Ka'ish">
+   <jump>BI 0087</jump>
+   <jump>BI 0173</jump>
+   <jump>Esshin</jump>
+   <asset>Gom'on</asset>
+   <asset>Ka'ish-Mali</asset>
+  </sys>
+  <sys name="Esshin">
+   <jump>Al'Fagal</jump>
+   <jump>Ka'ish</jump>
+   <jump>Ram'Rit</jump>
+   <asset>A'Dom</asset>
+   <asset>Aan'Tsch'</asset>
+   <asset>Aii'el</asset>
+   <asset>Biisha'neb</asset>
+   <asset>Do'Gam</asset>
+   <asset>I'An</asset>
+   <asset>Iker'Ebii</asset>
+   <asset>K'Aareli</asset>
+   <asset>Kar'g Et'dal</asset>
+   <asset>Ol'Gam</asset>
+   <asset>Tsch'Ishin</asset>
+   <asset>Tshiaa'Han</asset>
+   <asset>Tshiaa'Shaan</asset>
+   <asset>Tshiaa'Tshasha</asset>
+   <asset>Tshiaa'rsh</asset>
+   <asset>Ub'Ul</asset>
+   <asset>Ul'Hul</asset>
+  </sys>
+  <sys name="Ram'Rit">
+   <jump>Al'Fagal</jump>
+   <jump>BI 0082</jump>
+   <jump>BI 0083</jump>
+   <jump>Esshin</jump>
+   <asset>Ram'oot</asset>
+  </sys>
+  <sys name="Al'Fagal">
+   <jump>Eg'Dossh</jump>
+   <jump>Esshin</jump>
+   <jump>Gu'Bul</jump>
+   <jump>K'Shalalin</jump>
+   <jump>Ram'Rit</jump>
+   <asset>Kiu'ron</asset>
+  </sys>
+  <sys name="Eg'Dossh">
+   <jump>Al'Fagal</jump>
+   <jump>Baartish</jump>
+   <jump>Gu'Bul</jump>
+   <jump>K'Shalalin</jump>
+  </sys>
+  <sys name="K'Shalalin">
+   <jump>Al'Fagal</jump>
+   <jump>Baartish</jump>
+   <jump>Eg'Dossh</jump>
+  </sys>
+  <sys name="Gu'Bul">
+   <jump>Al'Fagal</jump>
+   <jump>BI 0069</jump>
+   <jump>Eg'Dossh</jump>
+  </sys>
+  <sys name="BI 0173">
+   <jump>Ka'ish</jump>
+   <jump>Tiia'net</jump>
+  </sys>
+  <sys name="Tiia'net">
+   <jump>BI 0083</jump>
+   <jump>BI 0173</jump>
+  </sys>
+  <sys name="Issh'Rolt">
+   <jump>BI 0171</jump>
+   <jump>BI 0205</jump>
+   <jump>Otii'n</jump>
+  </sys>
+  <sys name="Otii'n">
+   <jump>Ish'tiis</jump>
+   <jump>Issh'Rolt</jump>
+   <jump>Tsaa'lisht</jump>
+  </sys>
+  <sys name="Ish'tiis">
+   <jump>Ess'Rit</jump>
+   <jump>Otii'n</jump>
+  </sys>
+  <sys name="Ash'Ogal">
+   <jump>BI 0192</jump>
+   <jump>Ess'Rit</jump>
+   <asset>Ol'Osh es OrehS</asset>
+   <asset>Or'niel es Gi'DohR</asset>
+  </sys>
+  <sys name="Ess'Rit">
+   <jump>Ash'Ogal</jump>
+   <jump>Ish'tiis</jump>
+   <asset>Al'Ess'Rit</asset>
+   <asset>Ka'Ess'Rit</asset>
+   <asset>Od'Ess'Rit</asset>
+   <asset>Rit'Ess'Rit</asset>
+   <asset>Ro'da</asset>
+  </sys>
+  <sys name="Ssi'Fer">
+   <jump>Na'Ren</jump>
+  </sys>
+  <sys name="Ari'Essh">
+   <jump>BI 0017</jump>
+   <jump>BI 0018</jump>
+   <jump>Oshiinal</jump>
+   <asset>Ag'Alia</asset>
+   <asset>Kli'mesh</asset>
+   <asset>Ro'klon</asset>
+  </sys>
+  <sys name="Eshii-Niishin">
+   <jump>Bi 0019</jump>
+   <jump>Duu'ett</jump>
+   <jump>Toba'al</jump>
+   <jump>Tsaahm E'gam</jump>
+   <asset>Niishin Border Station</asset>
+   <asset>Nolaas</asset>
+  </sys>
+  <sys name="Gala'as">
+   <jump>Toba'al</jump>
+   <jump>Tsaahm E'gam</jump>
+   <asset>Chi'chim</asset>
+   <asset>Gala'as Border Station</asset>
+   <asset>Och'am</asset>
+  </sys>
+  <sys name="Toba'al">
+   <jump>Eshii-Niishin</jump>
+   <jump>Gala'as</jump>
+   <jump>Papp'etl</jump>
+   <asset>Dadiida</asset>
+   <asset>Lilin'a</asset>
+  </sys>
+  <sys name="Tsaahm E'gam">
+   <jump>Eshii-Niishin</jump>
+   <jump>Gala'as</jump>
+  </sys>
+  <sys name="Papp'etl">
+   <jump>BI 0176</jump>
+   <jump>Duu'ett</jump>
+   <jump>Toba'al</jump>
+  </sys>
+  <sys name="Duu'ett">
+   <jump>Eshii-Niishin</jump>
+   <jump>Papp'etl</jump>
+  </sys>
+  <sys name="Li'netl">
+   <jump>BI 0071</jump>
+   <jump>BI 0104</jump>
+   <jump>Shoosoln</jump>
+  </sys>
+  <sys name="Eshii-Laliin">
+   <jump>BI 0073</jump>
+   <jump>BI 0082</jump>
+   <jump>Ri'shet</jump>
+   <asset>Isht'ish</asset>
+   <asset>Lee-Laliin</asset>
+  </sys>
+  <sys name="Ri'shet">
+   <jump>BI 0172</jump>
+   <jump>Eshii-Laliin</jump>
+   <jump>Shoosoln</jump>
+  </sys>
+  <sys name="Biim'Irsh">
+   <jump>BI 0003</jump>
+   <jump>BI 0004</jump>
+   <asset>Biim Border Station</asset>
+   <asset>Biimas</asset>
+  </sys>
+  <sys name="Ilnir">
+   <jump>BI 0109</jump>
+   <jump>BI 0110</jump>
+   <asset>Ettin</asset>
+   <asset>Ilnir Border Station</asset>
+   <asset>Shaanil</asset>
+   <asset>Ulna</asset>
+  </sys>
+  <sys name="BI 0004">
+   <jump>Biim'Irsh</jump>
+  </sys>
+  <sys name="BI 0176">
+   <jump>BI 0009</jump>
+   <jump>Papp'etl</jump>
+  </sys>
+  <sys name="BI 0009">
+   <jump>BI 0010</jump>
+   <jump>BI 0017</jump>
+   <jump>BI 0176</jump>
+  </sys>
+  <sys name="Ek'ualt">
+   <jump>BI 0199</jump>
+   <jump>Na'Ren</jump>
+   <jump>Tsaa'lisht</jump>
+  </sys>
+  <sys name="Na'Ren">
+   <jump>Ek'ualt</jump>
+   <jump>Ssi'Fer</jump>
+  </sys>
+ </specific>
+</outfit>

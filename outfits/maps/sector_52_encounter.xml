@@ -8,21 +8,24 @@
  </general>
  <specific type="map">
   <sys name="Sanctuary">
-   <jump>PA 0018</jump>
+   <jump>LHS 1140</jump>
    <asset>Mahavikra Flight School</asset>
    <asset>Sanctuary</asset>
   </sys>
-  <sys name="PA 0018">
-   <jump>PA 0021</jump>
+  <sys name="LHS 1140">
+   <jump>Gl 774</jump>
    <jump>Sanctuary</jump>
+   <asset>LHS 1140 b</asset>
+   <asset>LHS 1140 c</asset>
+   <asset>LHS 1140 d</asset>
   </sys>
-  <sys name="PA 0021">
+  <sys name="Gl 774">
    <jump>GL 581 (Zarmina)</jump>
-   <jump>PA 0018</jump>
+   <jump>LHS 1140</jump>
   </sys>
   <sys name="GL 581 (Zarmina)">
    <jump>Gl 555</jump>
-   <jump>PA 0021</jump>
+   <jump>Gl 774</jump>
    <asset>Zarmina</asset>
   </sys>
   <sys name="Gl 555">

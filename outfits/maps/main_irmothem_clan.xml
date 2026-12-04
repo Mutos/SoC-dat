@@ -42,8 +42,6 @@
   <sys name="Irmothem-7">
    <jump>Irm 0145</jump>
    <jump>Irm 0149</jump>
-   <asset>Asteroids Cluster 482015</asset>
-   <asset>Asteroids Cluster 541208</asset>
    <asset>Elirth</asset>
    <asset>Irmothem-7</asset>
    <asset>Lanith</asset>
@@ -67,7 +65,8 @@
   </sys>
   <sys name="Estan">
    <jump>Irm 0002</jump>
-   <jump>Irmothem</jump>
+   <jump>Thim Irmothem</jump>
+   <asset>Estan Core Guard</asset>
   </sys>
   <sys name="Irm 0004">
    <jump>Irm 0003</jump>
@@ -94,22 +93,9 @@
    <jump>Irm 0007</jump>
    <jump>Irmothem-4</jump>
   </sys>
-  <sys name="Irm 0015">
-   <jump>Irm 0014</jump>
-  </sys>
   <sys name="Irm 0144">
    <jump>Irm 0145</jump>
    <jump>Irm 0146</jump>
-  </sys>
-  <sys name="Irm 060">
-   <jump>Irm 0046</jump>
-  </sys>
-  <sys name="Irm 0059">
-   <jump>Irm 0053</jump>
-  </sys>
-  <sys name="Irm 0027">
-   <jump>Irm 0028</jump>
-   <jump>Irm 0031</jump>
   </sys>
   <sys name="Irm 0002">
    <jump>Estan</jump>
@@ -125,25 +111,20 @@
    <jump>Irm 0029</jump>
   </sys>
   <sys name="Irm 0028">
-   <jump>Irm 0027</jump>
+   <jump>Galathim</jump>
    <jump>Irm 0030</jump>
    <jump>Irm 0031</jump>
   </sys>
   <sys name="Irm 0029">
    <jump>Irm 0030</jump>
    <jump>Irm 0031</jump>
-   <jump>Irm 0032</jump>
-  </sys>
-  <sys name="Irm 0032">
-   <jump>Erdil</jump>
-   <jump>Irm 0029</jump>
-   <jump>Irm 0031</jump>
+   <jump>Thim Erdil</jump>
   </sys>
   <sys name="Irm 0031">
-   <jump>Irm 0027</jump>
+   <jump>Galathim</jump>
    <jump>Irm 0028</jump>
    <jump>Irm 0029</jump>
-   <jump>Irm 0032</jump>
+   <jump>Thim Erdil</jump>
   </sys>
   <sys name="Irm 0013">
    <jump>Irm 0009</jump>
@@ -152,7 +133,7 @@
   </sys>
   <sys name="Irm 0014">
    <jump>Irm 0013</jump>
-   <jump>Irm 0015</jump>
+   <jump>Ramlan</jump>
   </sys>
   <sys name="Irm 0009">
    <jump>Irm 0013</jump>
@@ -186,78 +167,46 @@
   <sys name="Irm 0039">
    <jump>Irm 0037</jump>
    <jump>Irm 0040</jump>
-   <jump>Irm 0050</jump>
-  </sys>
-  <sys name="Irm 0050">
-   <jump>Irm 0039</jump>
-   <jump>Irm 0040</jump>
-   <jump>Irm 0049</jump>
+   <jump>Rakhimdrom</jump>
   </sys>
   <sys name="Irm 0034">
    <jump>Erdil</jump>
-   <jump>Irm 0035</jump>
-  </sys>
-  <sys name="Irm 0035">
-   <jump>Irm 0034</jump>
-   <jump>Irm 0056</jump>
-   <jump>Irm 0057</jump>
+   <jump>Ergoth</jump>
   </sys>
   <sys name="Irm 0056">
-   <jump>Irm 0035</jump>
-   <jump>Irm 0047</jump>
+   <jump>Ergoth</jump>
    <jump>Irm 0052</jump>
+   <jump>Irmothim</jump>
   </sys>
   <sys name="Irm 0052">
    <jump>Erdil-1</jump>
-   <jump>Irm 0047</jump>
    <jump>Irm 0048</jump>
    <jump>Irm 0056</jump>
+   <jump>Irmothim</jump>
   </sys>
   <sys name="Irm 0053">
    <jump>Erdil-1</jump>
-   <jump>Irm 0059</jump>
-  </sys>
-  <sys name="Irm 0047">
-   <jump>Irm 0048</jump>
-   <jump>Irm 0052</jump>
-   <jump>Irm 0054</jump>
-   <jump>Irm 0056</jump>
+   <jump>Kaledil</jump>
   </sys>
   <sys name="Irm 0054">
    <jump>Irm 0046</jump>
-   <jump>Irm 0047</jump>
    <jump>Irm 0055</jump>
+   <jump>Irmothim</jump>
   </sys>
   <sys name="Irm 0046">
    <jump>Irm 0048</jump>
    <jump>Irm 0054</jump>
-   <jump>Irm 060</jump>
+   <jump>Sagg'han</jump>
   </sys>
   <sys name="Irm 0048">
    <jump>Irm 0046</jump>
-   <jump>Irm 0047</jump>
    <jump>Irm 0052</jump>
+   <jump>Irmothim</jump>
   </sys>
   <sys name="Irm 0055">
+   <jump>Erdil Ab'oam</jump>
+   <jump>Erdil-2</jump>
    <jump>Irm 0054</jump>
-   <jump>Irm 0057</jump>
-   <jump>Irm 0058</jump>
-  </sys>
-  <sys name="Irm 0058">
-   <jump>Irm 0049</jump>
-   <jump>Irm 0055</jump>
-   <jump>Irm 0057</jump>
-   <jump>Thinal Dromae</jump>
-  </sys>
-  <sys name="Irm 0049">
-   <jump>Irm 0050</jump>
-   <jump>Irm 0058</jump>
-   <jump>Thinal Dromae</jump>
-  </sys>
-  <sys name="Irm 0057">
-   <jump>Irm 0035</jump>
-   <jump>Irm 0055</jump>
-   <jump>Irm 0058</jump>
   </sys>
   <sys name="Irm 0106">
    <jump>Irmothem-6</jump>
@@ -392,7 +341,7 @@
   <sys name="Irm 0040">
    <jump>Irm 0039</jump>
    <jump>Irm 0041</jump>
-   <jump>Irm 0050</jump>
+   <jump>Rakhimdrom</jump>
   </sys>
   <sys name="Irm 0041">
    <jump>Irm 0040</jump>
@@ -445,39 +394,94 @@
    <jump>Irm 0141</jump>
   </sys>
   <sys name="Thinal Dromae">
-   <jump>Irm 0049</jump>
-   <jump>Irm 0058</jump>
+   <jump>Erdil Ab'oam</jump>
    <jump>Irm 0106</jump>
+   <jump>Thim Rakhim</jump>
    <asset>Ainal</asset>
-   <asset>Asteroids Cluster 099162</asset>
-   <asset>Asteroids Cluster 658721</asset>
    <asset>Salinath</asset>
    <asset>Thinal</asset>
   </sys>
   <sys name="Erdil">
-   <jump>Irm 0032</jump>
    <jump>Irm 0034</jump>
+   <jump>Thim Erdil</jump>
    <asset>Erdil ud Irmothem</asset>
   </sys>
   <sys name="Irmothem">
-   <jump>Estan</jump>
    <jump>Irm 0004</jump>
+   <jump>Thim Irmothem</jump>
    <asset>Irmothem</asset>
   </sys>
   <sys name="Eralath">
    <jump>Irm 0101</jump>
    <jump>Irm 0102</jump>
    <jump>Irm 0137</jump>
-   <asset>Asteroids Cluster 041274</asset>
-   <asset>Asteroids Cluster 065814</asset>
-   <asset>Asteroids Cluster 234781</asset>
-   <asset>Asteroids Cluster 287975</asset>
-   <asset>Asteroids Cluster 348750</asset>
-   <asset>Asteroids Cluster 648791</asset>
-   <asset>Asteroids Cluster 879457</asset>
    <asset>Eralath Border Station</asset>
    <asset>Eralth</asset>
    <asset>Lothinal</asset>
+  </sys>
+  <sys name="Ramlan">
+   <jump>Irm 0014</jump>
+   <asset>Ramlan Border Station</asset>
+  </sys>
+  <sys name="Thim Irmothem">
+   <jump>Estan</jump>
+   <jump>Irmothem</jump>
+  </sys>
+  <sys name="Galathim">
+   <jump>Irm 0028</jump>
+   <jump>Irm 0031</jump>
+   <asset>Galathim Border Station</asset>
+  </sys>
+  <sys name="Thim Erdil">
+   <jump>Erdil</jump>
+   <jump>Irm 0029</jump>
+   <jump>Irm 0031</jump>
+  </sys>
+  <sys name="Ergoth">
+   <jump>Erdil-2</jump>
+   <jump>Irm 0034</jump>
+   <jump>Irm 0056</jump>
+  </sys>
+  <sys name="Erdil-2">
+   <jump>Erdil Ab'oam</jump>
+   <jump>Ergoth</jump>
+   <jump>Irm 0055</jump>
+   <asset>Erdil-2</asset>
+  </sys>
+  <sys name="Kaledil">
+   <jump>Irm 0053</jump>
+   <asset>Kaledil Tradeport</asset>
+   <asset>Onagg</asset>
+   <asset>Uadskun ud Kaledil</asset>
+  </sys>
+  <sys name="Erdil Ab'oam">
+   <jump>Erdil-2</jump>
+   <jump>Irm 0055</jump>
+   <jump>Thim Rakhim</jump>
+   <jump>Thinal Dromae</jump>
+  </sys>
+  <sys name="Thim Rakhim">
+   <jump>Erdil Ab'oam</jump>
+   <jump>Rakhimdrom</jump>
+   <jump>Thinal Dromae</jump>
+  </sys>
+  <sys name="Rakhimdrom">
+   <jump>Irm 0039</jump>
+   <jump>Irm 0040</jump>
+   <jump>Thim Rakhim</jump>
+   <asset>Rakhim</asset>
+  </sys>
+  <sys name="Irmothim">
+   <jump>Irm 0048</jump>
+   <jump>Irm 0052</jump>
+   <jump>Irm 0054</jump>
+   <jump>Irm 0056</jump>
+   <asset>Irmothim Station</asset>
+  </sys>
+  <sys name="Sagg'han">
+   <jump>Irm 0046</jump>
+   <asset>Armoth</asset>
+   <asset>Armoth Trade Station</asset>
   </sys>
  </specific>
 </outfit>

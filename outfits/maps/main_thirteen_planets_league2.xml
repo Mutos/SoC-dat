@@ -2,7 +2,7 @@
 <outfit name="Thirteen Planets League - Main Routes 2/2">
  <general>
   <mass>0</mass>
-  <price>10000</price>
+  <price>1000</price>
   <description>Main trade routes between Thirteen Planets League worlds</description>
   <gfx_store>map</gfx_store>
  </general>
@@ -14,21 +14,9 @@
    <asset>Thundering Mountains</asset>
   </sys>
   <sys name="The Ring">
-   <jump>TPL 0141</jump>
-   <jump>TPL 0159</jump>
    <asset>Bubble</asset>
+   <asset>Ring Bazaar</asset>
    <asset>The Ring</asset>
-  </sys>
-  <sys name="Colony 10">
-   <jump>TPL 0154</jump>
-   <jump>TPL 0169</jump>
-   <jump>TPL 0170</jump>
-   <asset>Colony 10</asset>
-  </sys>
-  <sys name="Colony 15">
-   <jump>TPL 0185</jump>
-   <jump>TPL 0188</jump>
-   <asset>Colony 15</asset>
   </sys>
   <sys name="Roaming Herds">
    <jump>TPL 0201</jump>
@@ -54,7 +42,6 @@
    <jump>TPL 0154</jump>
   </sys>
   <sys name="TPL 0154">
-   <jump>Colony 10</jump>
    <jump>TPL 0153</jump>
   </sys>
   <sys name="TPL 0145">
@@ -68,8 +55,9 @@
    <jump>Thundering Mountains</jump>
   </sys>
   <sys name="TPL 0141">
+   <jump>Explora-3</jump>
    <jump>TPL 0139</jump>
-   <jump>The Ring</jump>
+   <jump>TPL 0143</jump>
   </sys>
   <sys name="TPL 0139">
    <jump>TPL 0136</jump>
@@ -81,9 +69,9 @@
    <jump>TPL 0138</jump>
   </sys>
   <sys name="TPL 0159">
+   <jump>TPL 0144</jump>
    <jump>TPL 0156</jump>
    <jump>TPL 0158</jump>
-   <jump>The Ring</jump>
   </sys>
   <sys name="TPL 0156">
    <jump>TPL 0140</jump>
@@ -101,12 +89,12 @@
    <jump>TPL 0157</jump>
   </sys>
   <sys name="TPL 0140">
+   <jump>Explora-3</jump>
    <jump>TPL 0139</jump>
    <jump>TPL 0156</jump>
    <jump>TPL 0157</jump>
   </sys>
   <sys name="TPL 0169">
-   <jump>Colony 10</jump>
    <jump>TPL 0168</jump>
   </sys>
   <sys name="TPL 0168">
@@ -156,8 +144,8 @@
    <jump>TPL 0195</jump>
   </sys>
   <sys name="TPL 0188">
-   <jump>Colony 15</jump>
    <jump>TPL 0194</jump>
+   <jump>Waterrock</jump>
   </sys>
   <sys name="TPL 0161">
    <jump>TPL 0158</jump>
@@ -173,10 +161,10 @@
    <jump>TPL 0163</jump>
   </sys>
   <sys name="TPL 0163">
+   <jump>BW-He-72</jump>
    <jump>TPL 0162</jump>
   </sys>
   <sys name="TPL 0170">
-   <jump>Colony 10</jump>
    <jump>TPL 0171</jump>
    <jump>TPL 0175</jump>
   </sys>
@@ -195,9 +183,9 @@
    <jump>TPL 0185</jump>
   </sys>
   <sys name="TPL 0185">
-   <jump>Colony 15</jump>
    <jump>TPL 0182</jump>
    <jump>TPL 0183</jump>
+   <jump>Waterrock</jump>
   </sys>
   <sys name="TPL 0172">
    <jump>TPL 0171</jump>
@@ -221,15 +209,11 @@
    <jump>TPL 0176</jump>
   </sys>
   <sys name="TPL 0176">
+   <jump>Singing Mountain</jump>
    <jump>TPL 0175</jump>
-   <jump>TPL 0178</jump>
-  </sys>
-  <sys name="TPL 0178">
-   <jump>TPL 0176</jump>
-   <jump>TPL 0181</jump>
   </sys>
   <sys name="TPL 0181">
-   <jump>TPL 0178</jump>
+   <jump>Singing Mountain</jump>
   </sys>
   <sys name="TPL 0147">
    <jump>TPL 0077</jump>
@@ -246,6 +230,81 @@
   </sys>
   <sys name="TPL 0077">
    <jump>TPL 0147</jump>
+  </sys>
+  <sys name="Explora-3">
+   <jump>Outer Road</jump>
+   <jump>TPL 0140</jump>
+   <jump>TPL 0141</jump>
+   <jump>TPL 0144</jump>
+   <asset>Explorer of the Void</asset>
+   <asset>Pretty Clouds</asset>
+  </sys>
+  <sys name="Outer Road">
+   <jump>Deep Outworld</jump>
+   <jump>Explora-3</jump>
+   <jump>TPL 0143</jump>
+   <jump>TPL 0144</jump>
+  </sys>
+  <sys name="Deep Outworld">
+   <jump>Outer Road</jump>
+   <jump>Purple Edge</jump>
+   <jump>Uncharted 2534</jump>
+  </sys>
+  <sys name="Uncharted 2534">
+   <jump>Deep Outworld</jump>
+  </sys>
+  <sys name="TPL 0143">
+   <jump>BR-C-107</jump>
+   <jump>Outer Road</jump>
+   <jump>TPL 0141</jump>
+  </sys>
+  <sys name="BR-C-107">
+   <jump>TPL 0115</jump>
+   <jump>TPL 0143</jump>
+  </sys>
+  <sys name="TPL 0115">
+   <jump>BR-C-107</jump>
+   <jump>Purple Edge</jump>
+   <jump>RW-C-116</jump>
+  </sys>
+  <sys name="Purple Edge">
+   <jump>Deep Outworld</jump>
+   <jump>TPL 0115</jump>
+   <jump>Verdant Edge</jump>
+   <asset>Deep Purple </asset>
+   <asset>Ra-Ron</asset>
+  </sys>
+  <sys name="Verdant Edge">
+   <jump>Purple Edge</jump>
+   <jump>TPL 0117</jump>
+   <asset>Drizzly</asset>
+   <asset>Murrrm</asset>
+  </sys>
+  <sys name="TPL 0144">
+   <jump>BW-He-72</jump>
+   <jump>Explora-3</jump>
+   <jump>Outer Road</jump>
+   <jump>TPL 0159</jump>
+  </sys>
+  <sys name="BW-He-72">
+   <jump>TPL 0144</jump>
+   <jump>TPL 0163</jump>
+  </sys>
+  <sys name="Waterrock">
+   <jump>TPL 0185</jump>
+   <jump>TPL 0188</jump>
+   <asset>Waterrock</asset>
+  </sys>
+  <sys name="Singing Mountain">
+   <jump>TPL 0176</jump>
+   <jump>TPL 0181</jump>
+   <asset>Singing Mountain</asset>
+  </sys>
+  <sys name="RW-C-116">
+   <jump>TPL 0115</jump>
+  </sys>
+  <sys name="TPL 0117">
+   <jump>Verdant Edge</jump>
   </sys>
  </specific>
 </outfit>

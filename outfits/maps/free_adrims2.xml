@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="Free Adrimai exfiltration routes - Irmothem sector">
+ <general>
+  <mass>0</mass>
+  <price>1000</price>
+  <description>In this zone, the Free Adrim have built an influence they use to exfiltrate refugees from the Rith Sphere.</description>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="Erdil-1">
+   <jump>Irm 0052</jump>
+   <jump>Irm 0053</jump>
+   <asset>Alarane</asset>
+   <asset>Erdil-1</asset>
+  </sys>
+  <sys name="Irm 0052">
+   <jump>Erdil-1</jump>
+   <jump>Irm 0056</jump>
+  </sys>
+  <sys name="Irmothem-6">
+   <jump>Irm 0103</jump>
+   <jump>Irm 0106</jump>
+   <asset>Irmothem-6</asset>
+  </sys>
+  <sys name="Irm 0106">
+   <jump>Irmothem-6</jump>
+   <jump>Thinal Dromae</jump>
+  </sys>
+  <sys name="Irm 0034">
+   <jump>Erdil</jump>
+   <jump>Ergoth</jump>
+  </sys>
+  <sys name="Irm 0056">
+   <jump>Ergoth</jump>
+   <jump>Irm 0052</jump>
+  </sys>
+  <sys name="Erdil-1">
+   <jump>Irm 0052</jump>
+   <jump>Irm 0053</jump>
+   <asset>Alarane</asset>
+   <asset>Erdil-1</asset>
+  </sys>
+  <sys name="Irm 0103">
+   <jump>Irm 0102</jump>
+   <jump>Irmothem-6</jump>
+  </sys>
+  <sys name="Irm 0102">
+   <jump>Irm 0101</jump>
+   <jump>Irm 0103</jump>
+  </sys>
+  <sys name="Irm 0101">
+   <jump>Irm 0100</jump>
+   <jump>Irm 0102</jump>
+  </sys>
+  <sys name="Irm 0100">
+   <jump>Irm 0094</jump>
+   <jump>Irm 0101</jump>
+  </sys>
+  <sys name="Irm 0094">
+   <jump>Irm 0100</jump>
+   <jump>Irmothem-8</jump>
+  </sys>
+  <sys name="Irmothem-8">
+   <jump>Irm 0094</jump>
+   <asset>Irmothem-8</asset>
+  </sys>
+  <sys name="Irm 0053">
+   <jump>Erdil-1</jump>
+   <jump>Kaledil</jump>
+  </sys>
+  <sys name="Iri 0244">
+   <jump>Iri 0119</jump>
+   <jump>Kerloth</jump>
+  </sys>
+  <sys name="Iri 0119">
+   <jump>Iri 0213</jump>
+   <jump>Iri 0244</jump>
+  </sys>
+  <sys name="Ergoth">
+   <jump>Erdil-2</jump>
+   <jump>Irm 0034</jump>
+   <jump>Irm 0056</jump>
+  </sys>
+  <sys name="Thinal Dromae">
+   <jump>Erdil Ab'oam</jump>
+   <jump>Irm 0106</jump>
+   <asset>Ainal</asset>
+   <asset>Salinath</asset>
+   <asset>Thinal</asset>
+  </sys>
+  <sys name="Erdil Ab'oam">
+   <jump>Erdil-2</jump>
+   <jump>Thinal Dromae</jump>
+  </sys>
+  <sys name="Erdil-2">
+   <jump>Erdil Ab'oam</jump>
+   <jump>Ergoth</jump>
+   <asset>Erdil-2</asset>
+  </sys>
+  <sys name="Erdil">
+   <jump>Irm 0034</jump>
+   <asset>Erdil ud Irmothem</asset>
+  </sys>
+  <sys name="Kaledil">
+   <jump>Irm 0053</jump>
+   <jump>Thim Kaledil</jump>
+   <asset>Kaledil Tradeport</asset>
+   <asset>Onagg</asset>
+   <asset>Uadskun ud Kaledil</asset>
+  </sys>
+  <sys name="Thim Kaledil">
+   <jump>Kaledil</jump>
+   <jump>Tavv'tembu</jump>
+  </sys>
+  <sys name="Tavv'tembu">
+   <jump>Thim Kaledil</jump>
+   <jump>Thim Tembu</jump>
+   <asset>Ghalem</asset>
+   <asset>Ramoth</asset>
+   <asset>Tavv'tembu Border Station</asset>
+  </sys>
+  <sys name="Thim Tembu">
+   <jump>Tavv'tembu</jump>
+   <jump>Therdil</jump>
+  </sys>
+  <sys name="Therdil">
+   <jump>Kerloth</jump>
+   <jump>Thim Tembu</jump>
+  </sys>
+  <sys name="Kerloth">
+   <jump>Iri 0244</jump>
+   <jump>Therdil</jump>
+   <asset>Heth</asset>
+   <asset>Heth no Dirnae</asset>
+   <asset>Kerloth Transfer Station</asset>
+  </sys>
+  <sys name="Iri 0213">
+   <jump>Iri 0119</jump>
+  </sys>
+ </specific>
+</outfit>

@@ -9,7 +9,7 @@
   <exterior>uninhabited-rocky-airless-00.png</exterior>
  </GFX>
  <presence>
-  <faction>Miner</faction>
+  <faction>Spacers</faction>
   <value>50.000000</value>
   <range>1</range>
  </presence>
