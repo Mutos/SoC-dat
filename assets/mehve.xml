@@ -9,7 +9,7 @@
   <exterior>station05.png</exterior>
  </GFX>
  <presence>
-  <faction>Independent</faction>
+  <faction>Spacers</faction>
   <value>25.000000</value>
   <range>0</range>
  </presence>
@@ -28,7 +28,7 @@
   </services>
   <commodities/>
   <description>Mehve is one of the Spacers' Habitats in the Fork's System, nested in a rich asteroid field.</description>
-  <bar>People from all the gaalxy are friendly welcomed here, but only if they are not troublemakers. </bar>
+  <bar>People from all the galaxy are friendly welcomed here, but only if they are not troublemakers. </bar>
  </general>
  <tech>
   <item>All Ships</item>
