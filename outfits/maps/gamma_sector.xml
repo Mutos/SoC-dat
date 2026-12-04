@@ -2,7 +2,7 @@
 <outfit name="Gamma Sector">
  <general>
   <mass>0</mass>
-  <price>10000</price>
+  <price>1000</price>
   <description>An independant sector, quite prone to piracy, between the Shadow Complex, Hoshi no Hekka, Purple Trail and Candidate Systems</description>
   <gfx_store>map</gfx_store>
  </general>
@@ -23,6 +23,7 @@
   <sys name="Gamma 3">
    <jump>Gamma 2</jump>
    <jump>Gamma 8</jump>
+   <jump>Kujira no Sangosho</jump>
   </sys>
   <sys name="Gamma 5">
    <jump>Gamma 12</jump>
@@ -55,6 +56,7 @@
   <sys name="Gamma 10">
    <jump>Gamma 11</jump>
    <jump>Gamma 13</jump>
+   <asset>Xul</asset>
   </sys>
   <sys name="Gamma 11">
    <jump>Gamma 10</jump>
@@ -66,10 +68,18 @@
   </sys>
   <sys name="Gamma 1">
    <jump>Gamma 2</jump>
+   <jump>Mudlarks' Trench</jump>
    <asset>Black Hole</asset>
+   <asset>Dim Ember</asset>
   </sys>
   <sys name="Gamma 14">
    <jump>Gamma 13</jump>
+  </sys>
+  <sys name="Mudlarks' Trench">
+   <jump>Gamma 1</jump>
+  </sys>
+  <sys name="Kujira no Sangosho">
+   <jump>Gamma 3</jump>
   </sys>
  </specific>
 </outfit>

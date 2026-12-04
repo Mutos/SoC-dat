@@ -2,72 +2,140 @@
 <outfit name="Shadow Complex - Main Routes">
  <general>
   <mass>0</mass>
-  <price>10000</price>
+  <price>1000</price>
   <description>Main trade routes between Shadow Complex worlds</description>
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
   <sys name="Shadow Grave">
-   <asset>Asteroids Cluster 086411</asset>
-   <asset>Asteroids Cluster 087545</asset>
-   <asset>Asteroids Cluster 287623</asset>
-   <asset>Asteroids Cluster 642781</asset>
-   <asset>Asteroids Cluster 804508</asset>
-   <asset>Asteroids Cluster 873140</asset>
-   <asset>Asteroids Cluster 987130</asset>
+   <jump>Al-Wahid's Bluff</jump>
+   <jump>Teufelfeuer</jump>
+   <asset>Freeport 3</asset>
    <asset>Shadow Grave</asset>
   </sys>
   <sys name="Shadow Grave">
-   <asset>Asteroids Cluster 086411</asset>
-   <asset>Asteroids Cluster 087545</asset>
-   <asset>Asteroids Cluster 287623</asset>
-   <asset>Asteroids Cluster 642781</asset>
-   <asset>Asteroids Cluster 804508</asset>
-   <asset>Asteroids Cluster 873140</asset>
-   <asset>Asteroids Cluster 987130</asset>
+   <jump>Al-Wahid's Bluff</jump>
+   <jump>Teufelfeuer</jump>
+   <asset>Freeport 3</asset>
    <asset>Shadow Grave</asset>
   </sys>
   <sys name="T'Tilkan">
    <jump>SC 0002</jump>
-   <jump>SC 0007</jump>
+   <jump>Te'Kand</jump>
    <asset>T'Tilkan Station</asset>
   </sys>
   <sys name="SC 0002">
-   <jump>SC 0006</jump>
-   <jump>SC 0010</jump>
+   <jump>Dawn's Haven</jump>
+   <jump>Orkaria</jump>
+   <jump>Shadow</jump>
    <jump>T'Tilkan</jump>
-  </sys>
-  <sys name="SC 00011">
-   <jump>SC 0006</jump>
-  </sys>
-  <sys name="SC 0006">
-   <jump>SC 00011</jump>
-   <jump>SC 0002</jump>
-  </sys>
-  <sys name="SC 0010">
-   <jump>SC 0002</jump>
-   <jump>SC 0012</jump>
   </sys>
   <sys name="SC 0012">
-   <jump>SC 0010</jump>
+   <jump>CD-47 399</jump>
+   <jump>Orkaria</jump>
   </sys>
   <sys name="SC 0003">
+   <jump>Nu Phoenicis</jump>
    <jump>SC 0004</jump>
+   <jump>Shadow</jump>
   </sys>
   <sys name="SC 0004">
+   <jump>Nu Phoenicis</jump>
    <jump>SC 0003</jump>
-   <jump>SC 0007</jump>
+   <jump>SC 0014</jump>
+   <jump>Te'Kand</jump>
   </sys>
-  <sys name="SC 0007">
+  <sys name="Teufelfeuer">
+   <jump>Al-Wahid's Bluff</jump>
+   <jump>Shadow</jump>
+   <jump>Shadow Grave</jump>
+   <asset>FeuerRing</asset>
+   <asset>FeuerRing Memorial</asset>
+  </sys>
+  <sys name="Al-Wahid's Bluff">
+   <jump>Elathon</jump>
+   <jump>Shadow</jump>
+   <jump>Shadow Grave</jump>
+   <jump>Teufelfeuer</jump>
+   <asset>Freeport 5</asset>
+   <asset>Nour</asset>
+   <asset>Salam</asset>
+  </sys>
+  <sys name="Shadow">
+   <jump>Al-Wahid's Bluff</jump>
+   <jump>SC 0002</jump>
+   <jump>SC 0003</jump>
+   <jump>Teufelfeuer</jump>
+   <asset>Shadow Base</asset>
+  </sys>
+  <sys name="Elathon">
+   <jump>Al-Wahid's Bluff</jump>
+   <jump>CD-47 399</jump>
+   <asset>Elathon</asset>
+  </sys>
+  <sys name="CD-47 399">
+   <jump>Elathon</jump>
+   <jump>Orkaria</jump>
+   <jump>SC 0012</jump>
+  </sys>
+  <sys name="Orkaria">
+   <jump>CD-47 399</jump>
+   <jump>SC 0002</jump>
+   <jump>SC 0012</jump>
+   <asset>Enaiposha</asset>
+  </sys>
+  <sys name="Dawn's Haven">
+   <jump>Eleven Stones</jump>
+   <jump>SC 0002</jump>
+   <asset>Dawn Moon</asset>
+   <asset>Dusk Moon</asset>
+   <asset>Haven</asset>
+   <asset>New Link Station</asset>
+  </sys>
+  <sys name="Eleven Stones">
+   <jump>Dawn's Haven</jump>
+   <jump>Edge</jump>
+  </sys>
+  <sys name="Edge">
+   <jump>Eleven Stones</jump>
+   <jump>Thousand Fathoms</jump>
+   <asset>Edge</asset>
+   <asset>Edge-1 Border Station</asset>
+   <asset>K'Talth</asset>
+  </sys>
+  <sys name="Te'Kand">
    <jump>SC 0004</jump>
-   <jump>SC 0009</jump>
    <jump>T'Tilkan</jump>
+   <jump>Thousand Fathoms</jump>
+   <asset>Sh'Tar</asset>
+   <asset>T'Lenth</asset>
+   <asset>T'Tar</asset>
+   <asset>Te'Thalat</asset>
+   <asset>To'dd</asset>
   </sys>
-  <sys name="SC 0009">
-   <jump>SC 0007</jump>
+  <sys name="Thousand Fathoms">
+   <jump>Edge</jump>
+   <jump>SC 0015</jump>
+   <jump>SC 0016</jump>
+   <jump>Te'Kand</jump>
   </sys>
-  <sys name="SC 00011">
-   <jump>SC 0006</jump>
+  <sys name="Nu Phoenicis">
+   <jump>SC 0003</jump>
+   <jump>SC 0004</jump>
+   <asset>Rokh's Nest</asset>
+   <asset>Simorg</asset>
+   <asset>Takham</asset>
+  </sys>
+  <sys name="SC 0014">
+   <jump>SC 0004</jump>
+   <jump>SC 0016</jump>
+  </sys>
+  <sys name="SC 0016">
+   <jump>SC 0014</jump>
+   <jump>Thousand Fathoms</jump>
+  </sys>
+  <sys name="SC 0015">
+   <jump>Thousand Fathoms</jump>
   </sys>
  </specific>
 </outfit>

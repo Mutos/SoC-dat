@@ -8,14 +8,16 @@
  </general>
  <specific type="map">
   <sys name="Vikra">
+   <jump>Mir</jump>
    <jump>Nouvelle Mars</jump>
-   <jump>PA 0002</jump>
+   <jump>Tripoint</jump>
+   <jump>Zeta 2 Reticuli</jump>
    <asset>Vikra Border Station</asset>
   </sys>
   <sys name="Nouvelle Mars">
-   <jump>PA 0002</jump>
-   <jump>PA 0069</jump>
+   <jump>Mir</jump>
    <jump>Vikra</jump>
+   <jump>Zeta 2 Reticuli</jump>
    <asset>Nouvelle Mars</asset>
   </sys>
   <sys name="Rocheville">
@@ -24,43 +26,42 @@
    <asset>Rocheville Border Station</asset>
   </sys>
   <sys name="Woodsfield">
-   <jump>PA 0005</jump>
+   <jump>Gl 48</jump>
    <jump>PA 0058</jump>
-   <jump>PA 0059</jump>
+   <jump>Scholzs Star</jump>
    <asset>Amarynn</asset>
   </sys>
   <sys name="Nouvelle-Hong-Kong">
+   <jump>Thalin</jump>
    <asset>Nouvelle-Hong-Kong</asset>
+   <asset>Nouvelle-Shenzen</asset>
   </sys>
   <sys name="Sora no Shikyuu">
-   <jump>PA 0007</jump>
-   <jump>PA 0010</jump>
-   <jump>PA 0014</jump>
-   <jump>Rith no Doa</jump>
+   <jump>Bursztyn</jump>
+   <jump>Opalka</jump>
+   <jump>Wayne's World</jump>
    <asset>Sora no Shikyuu</asset>
   </sys>
   <sys name="Sanctuary">
-   <jump>PA 0016</jump>
-   <jump>PA 0018</jump>
-   <jump>PA 0020</jump>
-   <asset>Asteroids Cluster 168711</asset>
-   <asset>Asteroids Cluster 781556</asset>
-   <asset>Asteroids Cluster 798216</asset>
-   <asset>Asteroids Cluster 879168</asset>
+   <jump>Eta Leporis</jump>
+   <jump>LHS 1140</jump>
+   <jump>LP 33-191</jump>
    <asset>Mahavikra Flight School</asset>
    <asset>Sanctuary</asset>
   </sys>
   <sys name="Starsling">
-   <jump>PA 0016</jump>
+   <jump>Eta Leporis</jump>
    <jump>PA 0019</jump>
    <jump>PA 0028</jump>
    <jump>PA 0029</jump>
    <asset>StarSling Station</asset>
   </sys>
   <sys name="Avenir">
-   <jump>CL-PA - 2 - 1</jump>
-   <jump>PA 0059</jump>
+   <jump>Rho Indi</jump>
+   <jump>Scholzs Star</jump>
    <asset>Avenir</asset>
+   <asset>Pangu</asset>
+   <asset>Purusha</asset>
   </sys>
   <sys name="Farlander">
    <jump>PA 0093</jump>
@@ -70,145 +71,30 @@
   <sys name="PA 0109">
    <jump>PA 0110</jump>
   </sys>
-  <sys name="PA 0002">
-   <jump>Nouvelle Mars</jump>
-   <jump>PA 0003</jump>
-   <jump>PA 0105</jump>
-   <jump>Vikra</jump>
-  </sys>
-  <sys name="PA 0003">
-   <jump>PA 0002</jump>
-   <jump>PA 0004</jump>
-   <jump>PA 0105</jump>
-  </sys>
-  <sys name="PA 0004">
-   <jump>PA 0003</jump>
-   <jump>PA 0017</jump>
-   <jump>Spider's Web</jump>
-  </sys>
-  <sys name="PA 0017">
-   <jump>PA 0004</jump>
-   <jump>PA 0018</jump>
-   <jump>Spider's Web</jump>
-   <asset>Asteroids Cluster 700218</asset>
-   <asset>Asteroids Cluster 809217</asset>
-   <asset>Asteroids Cluster 817922</asset>
-   <asset>Asteroids Cluster 968267</asset>
-  </sys>
-  <sys name="PA 0018">
-   <jump>PA 0017</jump>
-   <jump>PA 0021</jump>
-   <jump>Sanctuary</jump>
-  </sys>
-  <sys name="PA 0007">
-   <jump>Gl 721 (Alpha Lyrae)</jump>
-   <jump>Sora no Shikyuu</jump>
-  </sys>
-  <sys name="Gl 721 (Alpha Lyrae)">
-   <jump>PA 0007</jump>
-   <jump>Telian</jump>
-  </sys>
-  <sys name="CL-PA - 2 - 1">
-   <jump>Avenir</jump>
-   <jump>PA 0069</jump>
-  </sys>
-  <sys name="PA 0069">
-   <jump>CL-PA - 2 - 1</jump>
-   <jump>Nouvelle Mars</jump>
-   <jump>PA 0008</jump>
-  </sys>
-  <sys name="PA 0059">
-   <jump>Avenir</jump>
-   <jump>PA 0057</jump>
-   <jump>Woodsfield</jump>
-  </sys>
-  <sys name="PA 0005">
-   <jump>Inferno</jump>
-   <jump>Woodsfield</jump>
-  </sys>
-  <sys name="PA 0008">
-   <jump>PA 0057</jump>
-   <jump>PA 0069</jump>
-   <jump>Telian</jump>
-  </sys>
   <sys name="PA 0058">
    <jump>PA 0057</jump>
    <jump>Woodsfield</jump>
   </sys>
   <sys name="PA 0057">
-   <jump>PA 0008</jump>
+   <jump>Fomalhaut</jump>
    <jump>PA 0058</jump>
-   <jump>PA 0059</jump>
-  </sys>
-  <sys name="PA 0010">
-   <jump>Inferno</jump>
-   <jump>Sora no Shikyuu</jump>
-  </sys>
-  <sys name="PA 0031">
-   <jump>PA 0030</jump>
-   <jump>PA 0082</jump>
-   <jump>Rith no Doa</jump>
+   <jump>Scholzs Star</jump>
   </sys>
   <sys name="PA 0029">
-   <jump>PA 0030</jump>
+   <jump>Atoum</jump>
    <jump>Starsling</jump>
-  </sys>
-  <sys name="PA 0030">
-   <jump>PA 0029</jump>
-   <jump>PA 0031</jump>
-  </sys>
-  <sys name="PA 0020">
-   <jump>PA 0019</jump>
-   <jump>PA 0022</jump>
-   <jump>Sanctuary</jump>
   </sys>
   <sys name="PA 0019">
-   <jump>PA 0020</jump>
+   <jump>LP 33-191</jump>
    <jump>Starsling</jump>
   </sys>
-  <sys name="PA 0025">
-   <jump>PA 0022</jump>
-   <jump>PA 0023</jump>
-   <jump>PA 0024</jump>
-   <jump>PA 0026</jump>
-   <jump>PA 0027</jump>
-  </sys>
-  <sys name="PA 0024">
-   <jump>Gl 581</jump>
-   <jump>PA 0023</jump>
-   <jump>PA 0025</jump>
-   <jump>PA 0027</jump>
-   <asset>Asteroids Cluster 179886</asset>
-   <asset>Asteroids Cluster 182001</asset>
-   <asset>Asteroids Cluster 619871</asset>
-   <asset>Devereau's Holds</asset>
-   <asset>Wai</asset>
-  </sys>
-  <sys name="PA 0021">
-   <jump>Gl 581</jump>
-   <jump>PA 0018</jump>
-  </sys>
-  <sys name="PA 0023">
-   <jump>PA 0022</jump>
-   <jump>PA 0024</jump>
-   <jump>PA 0025</jump>
-  </sys>
   <sys name="PA 0022">
-   <jump>PA 0020</jump>
-   <jump>PA 0023</jump>
-   <jump>PA 0025</jump>
-  </sys>
-  <sys name="Gl 581">
-   <jump>PA 0021</jump>
-   <jump>PA 0024</jump>
-  </sys>
-  <sys name="PA 0027">
-   <jump>PA 0024</jump>
-   <jump>PA 0025</jump>
-   <jump>Seiryuu</jump>
+   <jump>Gl 480</jump>
+   <jump>LP 33-191</jump>
+   <jump>Nobara</jump>
   </sys>
   <sys name="PA 0026">
-   <jump>PA 0025</jump>
+   <jump>Nobara</jump>
    <jump>PA 0108</jump>
    <jump>Seiryuu</jump>
   </sys>
@@ -222,7 +108,7 @@
    <jump>PA 0108</jump>
   </sys>
   <sys name="PA 0028">
-   <jump>PA 0117</jump>
+   <jump>Chimalma (GJ 523)</jump>
    <jump>PA 0119</jump>
    <jump>Starsling</jump>
   </sys>
@@ -231,37 +117,21 @@
    <jump>PA 0120</jump>
   </sys>
   <sys name="PA 0120">
-   <jump>PA 0082</jump>
-   <jump>PA 0117</jump>
+   <jump>Chimalma (GJ 523)</jump>
+   <jump>Mahandah</jump>
    <jump>PA 0119</jump>
   </sys>
-  <sys name="PA 0082">
-   <jump>PA 0031</jump>
-   <jump>PA 0070</jump>
-   <jump>PA 0083</jump>
-   <jump>PA 0120</jump>
-  </sys>
   <sys name="PA 0070">
-   <jump>PA 0082</jump>
+   <jump>Mahandah</jump>
    <jump>PA 0085</jump>
   </sys>
   <sys name="PA 0081">
+   <jump>Belenos</jump>
    <jump>PA 0075</jump>
-   <jump>PA 0080</jump>
-  </sys>
-  <sys name="PA 0080">
-   <jump>PA 0081</jump>
-   <jump>PA 0083</jump>
-   <jump>PA 0117</jump>
-  </sys>
-  <sys name="PA 0117">
-   <jump>PA 0028</jump>
-   <jump>PA 0080</jump>
-   <jump>PA 0120</jump>
   </sys>
   <sys name="PA 0083">
-   <jump>PA 0080</jump>
-   <jump>PA 0082</jump>
+   <jump>Belenos</jump>
+   <jump>Mahandah</jump>
   </sys>
   <sys name="PA 0099">
    <jump>Farlander</jump>
@@ -269,30 +139,22 @@
   </sys>
   <sys name="PA 0100">
    <jump>PA 0086</jump>
-   <jump>PA 0087</jump>
    <jump>PA 0099</jump>
-  </sys>
-  <sys name="PA 0087">
-   <jump>PA 0077</jump>
-   <jump>PA 0086</jump>
-   <jump>PA 0100</jump>
-  </sys>
-  <sys name="PA 0077">
-   <jump>PA 0076</jump>
-   <jump>PA 0087</jump>
+   <jump>Ulaan</jump>
   </sys>
   <sys name="PA 0076">
    <jump>PA 0075</jump>
-   <jump>PA 0077</jump>
   </sys>
   <sys name="PA 0086">
    <jump>PA 0084</jump>
-   <jump>PA 0087</jump>
+   <jump>PA 0088</jump>
    <jump>PA 0100</jump>
+   <jump>Ulaan</jump>
   </sys>
   <sys name="PA 0084">
    <jump>PA 0072</jump>
    <jump>PA 0086</jump>
+   <jump>PA 0088</jump>
    <jump>Rocheville</jump>
   </sys>
   <sys name="PA 0072">
@@ -315,7 +177,7 @@
    <jump>PA 0109</jump>
   </sys>
   <sys name="PA 0096">
-   <jump>Krasnoia</jump>
+   <jump>Musashi</jump>
    <jump>PA 0094</jump>
    <jump>PA 0098</jump>
   </sys>
@@ -327,45 +189,19 @@
    <jump>PA 0093</jump>
    <jump>PA 0098</jump>
   </sys>
-  <sys name="PA 0105">
-   <jump>PA 0002</jump>
-   <jump>PA 0003</jump>
-   <jump>Telian</jump>
-   <asset>Asteroids Cluster 158104</asset>
-   <asset>Asteroids Cluster 456040</asset>
-   <asset>Asteroids Cluster 456120</asset>
-   <asset>Asteroids Cluster 887710</asset>
-  </sys>
   <sys name="Seiryuu">
+   <jump>Koishi</jump>
    <jump>PA 0026</jump>
-   <jump>PA 0027</jump>
    <asset>Aoiyama</asset>
-   <asset>Asteroids Cluster 106382</asset>
-   <asset>Asteroids Cluster 476459</asset>
-   <asset>Asteroids Cluster 820569</asset>
    <asset>Ryuu Border Station</asset>
   </sys>
   <sys name="Inferno">
-   <jump>PA 0005</jump>
-   <jump>PA 0010</jump>
-   <asset>Asteroids Cluster 087124</asset>
-   <asset>Asteroids Cluster 087204</asset>
+   <jump>Gl 48</jump>
+   <jump>Gl 514</jump>
+   <jump>Thalin</jump>
    <asset>Dlanhergh Toll imh Derr</asset>
    <asset>Hades</asset>
    <asset>Inferno</asset>
-  </sys>
-  <sys name="Krasnoia">
-   <jump>PA 0096</jump>
-   <asset>Al Nour</asset>
-   <asset>Asteroids Cluster 097871</asset>
-   <asset>Asteroids Cluster 157641</asset>
-   <asset>Asteroids Cluster 168741</asset>
-   <asset>Asteroids Cluster 168797</asset>
-   <asset>Asteroids Cluster 871519</asset>
-   <asset>Asteroids Cluster 970810</asset>
-   <asset>Asteroids Cluster 986651</asset>
-   <asset>Haasen</asset>
-   <asset>Musashi Border Station</asset>
   </sys>
   <sys name="PA 0085">
    <jump>PA 0070</jump>
@@ -378,61 +214,248 @@
   <sys name="Ghilan">
    <jump>PA 0093</jump>
    <jump>PA 0094</jump>
-   <asset>Asteroids Cluster 226501</asset>
-   <asset>Asteroids Cluster 266641</asset>
-   <asset>Asteroids Cluster 602151</asset>
-   <asset>Asteroids Cluster 854012</asset>
    <asset>Ghilan's Pride</asset>
    <asset>Light of Dawn</asset>
   </sys>
-  <sys name="PA 0016">
+  <sys name="Spider's Web">
+   <jump>Eta Leporis</jump>
+   <jump>GJ 1061</jump>
+   <jump>Octavia</jump>
+   <jump>Razor's Edge</jump>
+   <asset>Aranea</asset>
+   <asset>Freiheit Raumstation</asset>
+  </sys>
+  <sys name="Telian">
+   <jump>Fomalhaut</jump>
+   <asset>Oxymoron</asset>
+   <asset>Telian IV</asset>
+   <asset>Telian IX</asset>
+   <asset>Telian Zone</asset>
+  </sys>
+  <sys name="Rith no Doa">
+   <jump>Wayne's World</jump>
+  </sys>
+  <sys name="Scholzs Star">
+   <jump>Avenir</jump>
+   <jump>PA 0057</jump>
+   <jump>Woodsfield</jump>
+   <asset>Coltar</asset>
+  </sys>
+  <sys name="Fomalhaut">
+   <jump>PA 0057</jump>
+   <jump>Telian</jump>
+   <asset>Coronis</asset>
+   <asset>Dagon</asset>
+  </sys>
+  <sys name="Gl 48">
+   <jump>Inferno</jump>
+   <jump>Woodsfield</jump>
+   <asset>Cloacina</asset>
+  </sys>
+  <sys name="Gl 514">
+   <jump>Bursztyn</jump>
+   <jump>Inferno</jump>
+   <asset>Daria</asset>
+   <asset>Muchette</asset>
+  </sys>
+  <sys name="Bursztyn">
+   <jump>Gl 514</jump>
+   <jump>Sora no Shikyuu</jump>
+  </sys>
+  <sys name="Opalka">
+   <jump>Octavia</jump>
+   <jump>Sora no Shikyuu</jump>
+  </sys>
+  <sys name="Wayne's World">
+   <jump>Ardilla</jump>
+   <jump>Rith no Doa</jump>
+   <jump>Sora no Shikyuu</jump>
+   <jump>Thalin</jump>
+   <asset>Wayne's World</asset>
+  </sys>
+  <sys name="Mahandah">
+   <jump>Ardilla</jump>
+   <jump>PA 0070</jump>
+   <jump>PA 0083</jump>
+   <jump>PA 0120</jump>
+   <asset>Al Khor</asset>
+   <asset>May</asset>
+  </sys>
+  <sys name="Ardilla">
+   <jump>Atoum</jump>
+   <jump>Mahandah</jump>
+   <jump>Wayne's World</jump>
+   <asset>Keter</asset>
+   <asset>Sincap</asset>
+   <asset>Spip</asset>
+  </sys>
+  <sys name="Atoum">
+   <jump>Ardilla</jump>
+   <jump>PA 0029</jump>
+  </sys>
+  <sys name="Octavia">
+   <jump>Opalka</jump>
+   <jump>Spider's Web</jump>
+  </sys>
+  <sys name="Eta Leporis">
    <jump>Sanctuary</jump>
    <jump>Spider's Web</jump>
    <jump>Starsling</jump>
   </sys>
-  <sys name="Spider's Web">
-   <jump>PA 0004</jump>
-   <jump>PA 0015</jump>
-   <jump>PA 0016</jump>
-   <jump>PA 0017</jump>
-   <asset>Freiheit Raumstation</asset>
+  <sys name="LP 33-191">
+   <jump>PA 0019</jump>
+   <jump>PA 0022</jump>
+   <jump>Sanctuary</jump>
+   <asset>Furole</asset>
   </sys>
-  <sys name="PA 0015">
-   <jump>PA 0014</jump>
+  <sys name="Chimalma (GJ 523)">
+   <jump>Belenos</jump>
+   <jump>Omega Andromeda</jump>
+   <jump>PA 0028</jump>
+   <jump>PA 0120</jump>
+   <asset>Cabracan</asset>
+   <asset>Coatlicue</asset>
+   <asset>Quetzalcoatl</asset>
+   <asset>Zipacna</asset>
+  </sys>
+  <sys name="Omega Andromeda">
+   <jump>Chimalma (GJ 523)</jump>
+  </sys>
+  <sys name="Belenos">
+   <jump>Chimalma (GJ 523)</jump>
+   <jump>Nu Octantis</jump>
+   <jump>PA 0081</jump>
+   <jump>PA 0083</jump>
+   <asset>Belisama</asset>
+  </sys>
+  <sys name="Nu Octantis">
+   <jump>Belenos</jump>
+   <jump>PA 0078</jump>
+   <asset>Nu Octantis Ab</asset>
+   <asset>Nu Octantis B</asset>
+  </sys>
+  <sys name="PA 0116">
+   <jump>PA 0078</jump>
+   <jump>PA 0088</jump>
+  </sys>
+  <sys name="PA 0088">
+   <jump>PA 0084</jump>
+   <jump>PA 0086</jump>
+   <jump>PA 0116</jump>
+  </sys>
+  <sys name="Ulaan">
+   <jump>PA 0086</jump>
+   <jump>PA 0100</jump>
+   <asset>Etugen</asset>
+   <asset>Tenger</asset>
+   <asset>Ulaan Gazar</asset>
+  </sys>
+  <sys name="PA 0078">
+   <jump>Nu Octantis</jump>
+   <jump>PA 0116</jump>
+  </sys>
+  <sys name="Zeta 2 Reticuli">
+   <jump>Gl 86</jump>
+   <jump>Nouvelle Mars</jump>
+   <jump>Vikra</jump>
+   <asset>Lithene</asset>
+   <asset>Nicophar</asset>
+   <asset>Nufar</asset>
+  </sys>
+  <sys name="Gl 86">
+   <jump>Razor's Edge</jump>
+   <jump>Zeta 2 Reticuli</jump>
+   <asset>Icarus</asset>
+  </sys>
+  <sys name="Razor's Edge">
+   <jump>GJ 1061</jump>
+   <jump>Gl 86</jump>
    <jump>Spider's Web</jump>
   </sys>
-  <sys name="PA 0014">
-   <jump>PA 0015</jump>
-   <jump>Sora no Shikyuu</jump>
+  <sys name="GJ 1061">
+   <jump>LHS 1140</jump>
+   <jump>Razor's Edge</jump>
+   <jump>Spider's Web</jump>
+   <asset>GJ 1061 b</asset>
+   <asset>GJ 1061 c </asset>
+   <asset>GJ 1061 d</asset>
   </sys>
-  <sys name="Telian">
-   <jump>Gl 721 (Alpha Lyrae)</jump>
-   <jump>PA 0008</jump>
-   <jump>PA 0105</jump>
-   <asset>Asteroids Cluster 161230</asset>
-   <asset>Asteroids Cluster 184081</asset>
-   <asset>Asteroids Cluster 354908</asset>
-   <asset>Asteroids Cluster 381894</asset>
-   <asset>Asteroids Cluster 449576</asset>
-   <asset>Asteroids Cluster 527542</asset>
-   <asset>Asteroids Cluster 601970</asset>
-   <asset>Asteroids Cluster 653981</asset>
-   <asset>Asteroids Cluster 754530</asset>
-   <asset>Asteroids Cluster 774494</asset>
-   <asset>Telian</asset>
-   <asset>Telian Zone</asset>
+  <sys name="LHS 1140">
+   <jump>GJ 1061</jump>
+   <jump>Gl 774</jump>
+   <jump>Sanctuary</jump>
+   <asset>LHS 1140 b</asset>
+   <asset>LHS 1140 c</asset>
+   <asset>LHS 1140 d</asset>
   </sys>
-  <sys name="Rith no Doa">
-   <jump>PA 0031</jump>
-   <jump>Sora no Shikyuu</jump>
-   <asset>Asteroids Cluster 138610</asset>
-   <asset>Asteroids Cluster 171573</asset>
-   <asset>Asteroids Cluster 200359</asset>
-   <asset>Asteroids Cluster 222059</asset>
-   <asset>Asteroids Cluster 579447</asset>
-   <asset>Asteroids Cluster 711729</asset>
-   <asset>Asteroids Cluster 757260</asset>
-   <asset>Asteroids Cluster 971484</asset>
+  <sys name="Gl 774">
+   <jump>GL 581 (Zarmina)</jump>
+   <jump>LHS 1140</jump>
+  </sys>
+  <sys name="GL 581 (Zarmina)">
+   <jump>Devereau's Holds</jump>
+   <jump>Gl 774</jump>
+   <asset>Zarmina</asset>
+  </sys>
+  <sys name="Devereau's Holds">
+   <jump>GL 581 (Zarmina)</jump>
+   <jump>Gl 480</jump>
+   <jump>Koishi</jump>
+   <jump>Nobara</jump>
+   <asset>Devereau's Holds</asset>
+   <asset>Wai</asset>
+  </sys>
+  <sys name="Nobara">
+   <jump>Devereau's Holds</jump>
+   <jump>Gl 480</jump>
+   <jump>Koishi</jump>
+   <jump>PA 0022</jump>
+   <jump>PA 0026</jump>
+   <asset>Oscar</asset>
+   <asset>Rosiere</asset>
+  </sys>
+  <sys name="Koishi">
+   <jump>Devereau's Holds</jump>
+   <jump>Nobara</jump>
+   <jump>Seiryuu</jump>
+   <asset>Caillou</asset>
+  </sys>
+  <sys name="Gl 480">
+   <jump>Devereau's Holds</jump>
+   <jump>Nobara</jump>
+   <jump>PA 0022</jump>
+   <asset>Zagreus</asset>
+  </sys>
+  <sys name="Mir">
+   <jump>Nouvelle Mars</jump>
+   <jump>Tripoint</jump>
+   <jump>Vikra</jump>
+   <asset>LiangXi Mechanics</asset>
+   <asset>Mir</asset>
+   <asset>Oryol</asset>
+   <asset>Voronin</asset>
+  </sys>
+  <sys name="Tripoint">
+   <jump>Mir</jump>
+   <jump>Vikra</jump>
+   <asset>Tripoint Station</asset>
+  </sys>
+  <sys name="Rho Indi">
+   <jump>Avenir</jump>
+   <asset>Murlene</asset>
+   <asset>Orian's Reef</asset>
+  </sys>
+  <sys name="Thalin">
+   <jump>Inferno</jump>
+   <jump>Nouvelle-Hong-Kong</jump>
+   <jump>Wayne's World</jump>
+   <asset>Thalin</asset>
+  </sys>
+  <sys name="Musashi">
+   <jump>PA 0096</jump>
+   <asset>Al Nour</asset>
+   <asset>Haasen</asset>
+   <asset>Musashi Border Station</asset>
   </sys>
  </specific>
 </outfit>

@@ -16,15 +16,7 @@
   </sys>
   <sys name="Talshimaal">
    <jump>BI 0054</jump>
-   <jump>BI-ShC - 1 - 1</jump>
-   <asset>Asteroids Cluster 304067</asset>
-   <asset>Asteroids Cluster 304527</asset>
-   <asset>Asteroids Cluster 630245</asset>
-   <asset>Asteroids Cluster 632421</asset>
-   <asset>Asteroids Cluster 632871</asset>
-   <asset>Asteroids Cluster 679820</asset>
-   <asset>Asteroids Cluster 685656</asset>
-   <asset>Asteroids Cluster 952078</asset>
+   <jump>Niish'nal</jump>
    <asset>Talshimaal Border Station</asset>
   </sys>
   <sys name="Aimaa">
@@ -33,9 +25,6 @@
    <jump>BI 0055</jump>
    <asset>Aimaa</asset>
    <asset>Anil'haan</asset>
-   <asset>Asteroids Cluster 289430</asset>
-   <asset>Asteroids Cluster 602178</asset>
-   <asset>Asteroids Cluster 605412</asset>
    <asset>Eraan'tsh</asset>
    <asset>Eraanol</asset>
    <asset>Ets'aalin</asset>
@@ -45,7 +34,6 @@
   <sys name="Hiban">
    <jump>BI 0064</jump>
    <jump>BI 0065</jump>
-   <jump>BI-IC - 1 -1</jump>
    <asset>Lal-ishh-Hiban</asset>
   </sys>
   <sys name="Hirvaarn">
@@ -126,10 +114,6 @@
    <jump>BI 0058</jump>
    <jump>BI 0103</jump>
   </sys>
-  <sys name="BI 0119">
-   <jump>BI 0118</jump>
-   <jump>BI-IC - 2 - 1</jump>
-  </sys>
   <sys name="BI 0099">
    <jump>BI 0098</jump>
    <jump>BI 0118</jump>
@@ -155,74 +139,44 @@
    <jump>Sshiinan</jump>
   </sys>
   <sys name="Lanilt'sh">
-   <jump>Ary-IC-BI-ShC - 1 - 1</jump>
-   <jump>BI 0108</jump>
    <jump>Bi 0085</jump>
+   <jump>Tsaa'di-2</jump>
+   <asset>Lanilt'sh</asset>
    <asset>Lanilt'sh Border Station</asset>
   </sys>
-  <sys name="BI 0108">
-   <jump>BI 0112</jump>
-   <jump>Lanilt'sh</jump>
-  </sys>
-  <sys name="BI 0112">
-   <jump>BI 0108</jump>
-   <jump>Bi 0115</jump>
-  </sys>
-  <sys name="Bi 0115">
-   <jump>BI 0112</jump>
-   <jump>BI 0116</jump>
-   <jump>BI 0117</jump>
-  </sys>
-  <sys name="BI 0116">
-   <jump>Athanor</jump>
-   <jump>BI 0117</jump>
-   <jump>Bi 0115</jump>
-  </sys>
-  <sys name="Athanor">
-   <jump>BI 0116</jump>
-   <jump>BI 0133</jump>
-   <jump>BI 0157</jump>
-   <asset>Alinal Surveyor Outpost</asset>
-   <asset>Alshain</asset>
-   <asset>Athanor</asset>
-  </sys>
   <sys name="Aareli nal Ergal">
+   <jump>BI 0137</jump>
+   <jump>BI 0140</jump>
    <asset>Aareli</asset>
    <asset>Ashilles</asset>
    <asset>Ergal</asset>
+   <asset>Tshak'kala Station</asset>
   </sys>
   <sys name="Urshaal">
-   <jump>BI 0158</jump>
+   <jump>Tsaa'di-8</jump>
    <asset>Urshaal</asset>
   </sys>
-  <sys name="Biimis">
-   <jump>BI 0159</jump>
+  <sys name="Biimis nal Estiis">
+   <jump>A' Tsaa'Di</jump>
+   <jump>Sha'shing</jump>
    <asset>Biimis Border Station</asset>
+   <asset>Estiis Base</asset>
   </sys>
-  <sys name="BI 0159">
-   <jump>BI 0158</jump>
-   <jump>Biimis</jump>
+  <sys name="BI 0156">
+   <jump>Leenan</jump>
+   <jump>Tsaahm Arythem</jump>
   </sys>
-  <sys name="BI 0158">
-   <jump>BI 0157</jump>
-   <jump>BI 0159</jump>
-   <jump>Urshaal</jump>
-  </sys>
-  <sys name="BI 0157">
-   <jump>Athanor</jump>
-   <jump>BI 0133</jump>
-   <jump>BI 0158</jump>
-  </sys>
-  <sys name="BI 0156"/>
   <sys name="BI 0155">
    <jump>BI 0132</jump>
    <jump>BI 0146</jump>
+   <jump>Leenan</jump>
   </sys>
   <sys name="BI 0146">
    <jump>BI 0145</jump>
    <jump>BI 0155</jump>
   </sys>
   <sys name="BI 0145">
+   <jump>BI 0140</jump>
    <jump>BI 0144</jump>
    <jump>BI 0146</jump>
   </sys>
@@ -245,10 +199,10 @@
    <jump>BI 0152</jump>
   </sys>
   <sys name="BI 0133">
-   <jump>Athanor</jump>
+   <jump>Alinal</jump>
    <jump>BI 0134</jump>
    <jump>BI 0154</jump>
-   <jump>BI 0157</jump>
+   <jump>Tsaa'di-7</jump>
   </sys>
   <sys name="BI 0132">
    <jump>BI 0135</jump>
@@ -268,31 +222,26 @@
    <jump>BI 0152</jump>
   </sys>
   <sys name="BI 0131">
+   <jump>BI 0127</jump>
    <jump>BI 0153</jump>
    <jump>Bi 0126</jump>
   </sys>
   <sys name="Bi 0126">
    <jump>BI 0117</jump>
+   <jump>BI 0127</jump>
    <jump>BI 0131</jump>
   </sys>
   <sys name="BI 0117">
-   <jump>BI 0116</jump>
-   <jump>Bi 0115</jump>
    <jump>Bi 0126</jump>
+   <jump>Tsaa'di-4</jump>
+   <jump>Tsaa'di-5</jump>
   </sys>
   <sys name="Sshiinan">
    <jump>BI 0056</jump>
    <jump>Bi 0085</jump>
    <asset>Aarinel</asset>
-   <asset>Asteroids Cluster 459754</asset>
-   <asset>Asteroids Cluster 645875</asset>
    <asset>Sshiinan Border Station</asset>
   </sys>
-  <sys name="Ary-IC-BI-ShC - 1 - 1">
-   <jump>Lanilt'sh</jump>
-   <asset>Aareli Meeting Point</asset>
-  </sys>
-  <sys name="BI-Ary-Shc - 1 - 1"/>
   <sys name="Aan-Hilit">
    <jump>BI 0056</jump>
    <jump>BI 0061</jump>
@@ -319,19 +268,112 @@
   </sys>
   <sys name="BI 0118">
    <jump>BI 0099</jump>
-   <jump>BI 0119</jump>
-  </sys>
-  <sys name="BI-IC - 2 - 1">
-   <jump>BI 0119</jump>
-  </sys>
-  <sys name="BI-ShC - 1 - 1">
-   <jump>Talshimaal</jump>
+   <jump>Neel'in</jump>
   </sys>
   <sys name="BI-ShC - 2 - 1">
    <jump>Aan-Hilit</jump>
   </sys>
-  <sys name="BI-IC - 1 -1">
-   <jump>Hiban</jump>
+  <sys name="Niish'nal">
+   <jump>Ino'en</jump>
+   <jump>Talshimaal</jump>
+   <asset>Alsh'Onersh</asset>
+   <asset>Doz'Ol</asset>
+   <asset>Eri'Erish</asset>
+   <asset>Kassir</asset>
+   <asset>Nii'ba</asset>
+   <asset>Osh'aloor</asset>
+   <asset>Rot'Am</asset>
+   <asset>Sha'Shaam</asset>
+   <asset>Wee'Kam</asset>
+  </sys>
+  <sys name="Ino'en">
+   <jump>Niish'nal</jump>
+   <jump>T'atariilt</jump>
+  </sys>
+  <sys name="T'atariilt">
+   <jump>Ino'en</jump>
+   <jump>Or'ton</jump>
+  </sys>
+  <sys name="Or'ton">
+   <jump>Ne'Get</jump>
+   <jump>T'atariilt</jump>
+  </sys>
+  <sys name="Ne'Get">
+   <jump>Or'ton</jump>
+  </sys>
+  <sys name="Neel'in">
+   <jump>BI 0118</jump>
+  </sys>
+  <sys name="Tsaa'di-2">
+   <jump>Lanilt'sh</jump>
+   <jump>Tsaa'di-3</jump>
+  </sys>
+  <sys name="Tsaa'di-3">
+   <jump>Tsaa'di-2</jump>
+   <jump>Tsaa'di-4</jump>
+  </sys>
+  <sys name="Tsaa'di-4">
+   <jump>BI 0117</jump>
+   <jump>Tsaa'di-3</jump>
+   <jump>Tsaa'di-5</jump>
+  </sys>
+  <sys name="BI 0140">
+   <jump>Aareli nal Ergal</jump>
+   <jump>BI 0145</jump>
+  </sys>
+  <sys name="BI 0127">
+   <jump>BI 0130</jump>
+   <jump>BI 0131</jump>
+   <jump>Bi 0126</jump>
+  </sys>
+  <sys name="BI 0130">
+   <jump>BI 0127</jump>
+   <jump>BI 0137</jump>
+  </sys>
+  <sys name="BI 0137">
+   <jump>Aareli nal Ergal</jump>
+   <jump>BI 0130</jump>
+  </sys>
+  <sys name="Tsaa'di-5">
+   <jump>Alinal</jump>
+   <jump>BI 0117</jump>
+   <jump>Tsaa'di-4</jump>
+  </sys>
+  <sys name="Alinal">
+   <jump>BI 0133</jump>
+   <jump>Tsaa'di-5</jump>
+   <jump>Tsaa'di-7</jump>
+   <asset>Alinal Surveyor Outpost</asset>
+   <asset>Alshain</asset>
+   <asset>Athanor</asset>
+  </sys>
+  <sys name="Tsaa'di-7">
+   <jump>Alinal</jump>
+   <jump>BI 0133</jump>
+   <jump>Tsaa'di-8</jump>
+  </sys>
+  <sys name="Tsaa'di-8">
+   <jump>Sha'shing</jump>
+   <jump>Tsaa'di-7</jump>
+   <jump>Urshaal</jump>
+  </sys>
+  <sys name="Sha'shing">
+   <jump>Biimis nal Estiis</jump>
+   <jump>Tsaa'di-8</jump>
+  </sys>
+  <sys name="Leenan">
+   <jump>BI 0155</jump>
+   <jump>BI 0156</jump>
+   <asset>Ainal</asset>
+   <asset>Leenan Outpost</asset>
+  </sys>
+  <sys name="A' Tsaa'Di">
+   <jump>Biimis nal Estiis</jump>
+   <jump>Tsaahm Arythem</jump>
+  </sys>
+  <sys name="Tsaahm Arythem">
+   <jump>A' Tsaa'Di</jump>
+   <jump>BI 0156</jump>
   </sys>
  </specific>
 </outfit>

@@ -10,50 +10,28 @@
   <sys name="Iralii">
    <jump>IC 0003</jump>
    <jump>IC 0034</jump>
-   <asset>Asteroids Cluster 710241</asset>
-   <asset>Asteroids Cluster 720132</asset>
-   <asset>Asteroids Cluster 916201</asset>
    <asset>Iralii Border Station</asset>
   </sys>
   <sys name="Shilian">
    <jump>IC 0032</jump>
    <jump>IC 0034</jump>
-   <asset>Asteroids Cluster 710056</asset>
-   <asset>Asteroids Cluster 860028</asset>
-   <asset>Asteroids Cluster105227</asset>
    <asset>Shilian</asset>
    <asset>Shiren</asset>
   </sys>
   <sys name="Ashaan">
-   <jump>IC 0001</jump>
+   <jump>Al'niit</jump>
    <jump>IC 0011</jump>
    <jump>IC 0012</jump>
    <asset>Ashaan</asset>
-  </sys>
-  <sys name="IC 0050">
-   <jump>IC 0049</jump>
-   <jump>IC 0051</jump>
-   <jump>IC 0053</jump>
-   <jump>IC 0054</jump>
-   <asset>Aan-in-Mali</asset>
-   <asset>Irsh-Mal</asset>
-   <asset>Mali</asset>
   </sys>
   <sys name="Naarse">
    <jump>IC 0067</jump>
    <jump>IC 0069</jump>
    <asset>Naarse</asset>
   </sys>
-  <sys name="IC 0068">
-   <jump>IC 0066</jump>
-   <asset>Asteroids Cluster 172963</asset>
-   <asset>Asteroids Cluster 64968</asset>
-   <asset>Eliinal</asset>
-   <asset>Eliinal Outpost</asset>
-  </sys>
   <sys name="Aan-Lales">
    <jump>IC 0071</jump>
-   <jump>IC-CS - 1 - 1</jump>
+   <jump>IC 0074</jump>
    <asset>Aan-Lales Border Station</asset>
   </sys>
   <sys name="IC 0034">
@@ -79,6 +57,7 @@
   </sys>
   <sys name="IC 0013">
    <jump>IC 0011</jump>
+   <jump>IC 0014</jump>
    <jump>IC 0015</jump>
    <jump>IC 0028</jump>
   </sys>
@@ -120,9 +99,9 @@
    <jump>Naarse</jump>
   </sys>
   <sys name="IC 0066">
+   <jump>Elin-Shai</jump>
    <jump>IC 0065</jump>
    <jump>IC 0067</jump>
-   <jump>IC 0068</jump>
   </sys>
   <sys name="IC 0065">
    <jump>IC 0064</jump>
@@ -153,6 +132,7 @@
    <jump>Aan-Lales</jump>
    <jump>IC 0059</jump>
    <jump>IC 0060</jump>
+   <jump>IC 0072</jump>
   </sys>
   <sys name="IC 0052">
    <jump>IC 0051</jump>
@@ -160,12 +140,12 @@
    <jump>IC 0064</jump>
   </sys>
   <sys name="IC 0051">
-   <jump>IC 0050</jump>
+   <jump>Esh-Mal</jump>
    <jump>IC 0052</jump>
    <jump>IC 0054</jump>
   </sys>
   <sys name="IC 0053">
-   <jump>IC 0050</jump>
+   <jump>Esh-Mal</jump>
    <jump>IC 0054</jump>
    <jump>IC 0055</jump>
    <jump>IC 0075</jump>
@@ -177,6 +157,7 @@
   <sys name="IC 0076">
    <jump>Aan-Neel</jump>
    <jump>IC 0075</jump>
+   <jump>IC 0079</jump>
   </sys>
   <sys name="IC 0044">
    <jump>IC 0024</jump>
@@ -200,8 +181,8 @@
    <jump>IC 0048</jump>
   </sys>
   <sys name="IC 0049">
+   <jump>Esh-Mal</jump>
    <jump>IC 0046</jump>
-   <jump>IC 0050</jump>
   </sys>
   <sys name="IC 0028">
    <jump>IC 0013</jump>
@@ -221,7 +202,7 @@
    <jump>IC 0056</jump>
   </sys>
   <sys name="IC 0054">
-   <jump>IC 0050</jump>
+   <jump>Esh-Mal</jump>
    <jump>IC 0051</jump>
    <jump>IC 0053</jump>
    <jump>IC 0055</jump>
@@ -231,9 +212,9 @@
    <jump>IC 0057</jump>
   </sys>
   <sys name="IC 0057">
+   <jump>Aan-Ebii</jump>
    <jump>IC 0056</jump>
    <jump>IC 0058</jump>
-   <jump>IC 0081</jump>
   </sys>
   <sys name="IC 0058">
    <jump>IC 0057</jump>
@@ -248,75 +229,113 @@
    <jump>IC 0006</jump>
    <jump>IC 0015</jump>
   </sys>
-  <sys name="IC 0002">
-   <jump>IC 0003</jump>
-   <jump>IC 0005</jump>
-   <jump>IC-ShC - 1 -1</jump>
-  </sys>
   <sys name="IC 0003">
-   <jump>IC 0002</jump>
+   <jump>IC 0004</jump>
    <jump>IC 0005</jump>
    <jump>Iralii</jump>
+   <jump>Ot'Eshell</jump>
   </sys>
   <sys name="Aan-Neel">
    <jump>IC 0076</jump>
    <jump>IC 0078</jump>
+   <jump>IC 0079</jump>
    <asset>Aan-Neel Border Station</asset>
-   <asset>Asteroids Cluster 106492</asset>
-  </sys>
-  <sys name="IC-ShC - 1 -1">
-   <jump>IC 0001</jump>
-   <jump>IC 0002</jump>
-   <asset>Aans Border Station</asset>
-   <asset>Anniin es Losth</asset>
-   <asset>Asteroids Cluster 256408</asset>
-   <asset>Asteroids Cluster 450124</asset>
-   <asset>Asteroids Cluster 587264</asset>
-   <asset>Asteroids Cluster 642180</asset>
-   <asset>Asteroids Cluster 642879</asset>
-   <asset>Asteroids Cluster 832706</asset>
-   <asset>Asteroids Cluster 972050</asset>
-   <asset>Eshell</asset>
-  </sys>
-  <sys name="IC 0001">
-   <jump>Ashaan</jump>
-   <jump>BI-IC - 1 -1</jump>
-   <jump>IC-ShC - 1 -1</jump>
-  </sys>
-  <sys name="BI-IC - 1 -1">
-   <jump>IC 0001</jump>
-  </sys>
-  <sys name="IC 0007">
-   <jump>IC 0006</jump>
-   <asset>Asteroids Cluster 201534</asset>
-   <asset>Asteroids Cluster 201570</asset>
-   <asset>Asteroids Cluster 642078</asset>
-   <asset>Eresh</asset>
-   <asset>Iinaal</asset>
-   <asset>Oshiin</asset>
-   <asset>Sshain al Iinaal</asset>
-   <asset>Sshiinan Base</asset>
   </sys>
   <sys name="IC 0006">
+   <jump>IC 0004</jump>
    <jump>IC 0005</jump>
-   <jump>IC 0007</jump>
    <jump>IC 0017</jump>
+   <jump>Sholash</jump>
   </sys>
   <sys name="IC 0005">
-   <jump>IC 0002</jump>
    <jump>IC 0003</jump>
+   <jump>IC 0004</jump>
    <jump>IC 0006</jump>
-  </sys>
-  <sys name="IC-CS - 1 - 1">
-   <jump>Aan-Lales</jump>
-  </sys>
-  <sys name="IC 0081">
-   <jump>IC 0057</jump>
+   <jump>IC 0021</jump>
+   <jump>Ot'Eshell</jump>
   </sys>
   <sys name="IC 0063">
    <jump>IC 0052</jump>
    <jump>IC 0062</jump>
    <jump>IC 0064</jump>
+  </sys>
+  <sys name="Al'niit">
+   <jump>Aans</jump>
+   <jump>Ashaan</jump>
+  </sys>
+  <sys name="Aans">
+   <jump>Al'niit</jump>
+   <jump>Ot'Eshell</jump>
+   <asset>Aans Border Station</asset>
+   <asset>Anniin es Losth</asset>
+   <asset>Eshell</asset>
+  </sys>
+  <sys name="Ot'Eshell">
+   <jump>Aans</jump>
+   <jump>IC 0003</jump>
+   <jump>IC 0005</jump>
+  </sys>
+  <sys name="Sholash">
+   <jump>IC 0006</jump>
+   <jump>IC 0014</jump>
+   <jump>IC 0021</jump>
+   <asset>Eresh</asset>
+   <asset>Ha'Rsshiinan Base</asset>
+   <asset>Linaal</asset>
+   <asset>Oshiin</asset>
+   <asset>Sshain al Linaal</asset>
+  </sys>
+  <sys name="IC 0014">
+   <jump>IC 0009</jump>
+   <jump>IC 0013</jump>
+   <jump>Sholash</jump>
+  </sys>
+  <sys name="Esh-Mal">
+   <jump>IC 0049</jump>
+   <jump>IC 0051</jump>
+   <jump>IC 0053</jump>
+   <jump>IC 0054</jump>
+   <asset>Aan-in-Mali</asset>
+   <asset>Irsh-Mal</asset>
+   <asset>Mali</asset>
+  </sys>
+  <sys name="Aan-Ebii">
+   <jump>IC 0057</jump>
+  </sys>
+  <sys name="Elin-Shai">
+   <jump>IC 0066</jump>
+   <asset>Eliinal</asset>
+   <asset>Eliinal Outpost</asset>
+  </sys>
+  <sys name="IC 0074">
+   <jump>Aan-Lales</jump>
+   <jump>IC 0072</jump>
+  </sys>
+  <sys name="IC 0072">
+   <jump>IC 0071</jump>
+   <jump>IC 0074</jump>
+  </sys>
+  <sys name="IC 0079">
+   <jump>Aan-Neel</jump>
+   <jump>IC 0076</jump>
+  </sys>
+  <sys name="IC 0009">
+   <jump>IC 0008</jump>
+   <jump>IC 0014</jump>
+  </sys>
+  <sys name="IC 0008">
+   <jump>IC 0009</jump>
+   <jump>IC 0021</jump>
+  </sys>
+  <sys name="IC 0021">
+   <jump>IC 0005</jump>
+   <jump>IC 0008</jump>
+   <jump>Sholash</jump>
+  </sys>
+  <sys name="IC 0004">
+   <jump>IC 0003</jump>
+   <jump>IC 0005</jump>
+   <jump>IC 0006</jump>
   </sys>
  </specific>
 </outfit>

@@ -7,16 +7,7 @@
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
-  <sys name="Colony 10">
-   <jump>TPL 0170</jump>
-   <asset>Colony 10</asset>
-  </sys>
-  <sys name="Colony 15">
-   <jump>TPL 0185</jump>
-   <asset>Colony 15</asset>
-  </sys>
   <sys name="TPL 0170">
-   <jump>Colony 10</jump>
    <jump>TPL 0171</jump>
   </sys>
   <sys name="TPL 0171">
@@ -33,7 +24,6 @@
    <jump>TPL 0185</jump>
   </sys>
   <sys name="TPL 0185">
-   <jump>Colony 15</jump>
    <jump>TPL 0182</jump>
    <jump>TPL 0183</jump>
   </sys>
@@ -48,30 +38,10 @@
    <jump>The Corridor</jump>
   </sys>
   <sys name="The Corridor">
+   <jump>Lone Star</jump>
    <jump>TPL-Iri - 1 - 1</jump>
    <asset>The Corridor</asset>
    <asset>The Protector</asset>
-  </sys>
-  <sys name="Colony 14">
-   <jump>IS 0002</jump>
-   <jump>IS 0009</jump>
-   <asset>Colony 14</asset>
-  </sys>
-  <sys name="IS 0009">
-   <jump>Colony 14</jump>
-   <jump>IS 0002</jump>
-  </sys>
-  <sys name="IS 0002">
-   <jump>Colony 14</jump>
-   <jump>IS 0001</jump>
-   <jump>IS 0009</jump>
-  </sys>
-  <sys name="IS 0001">
-   <jump>IS 0002</jump>
-   <jump>KR-TPL-IS - 1 - 4</jump>
-  </sys>
-  <sys name="KR-TPL-IS - 1 - 4">
-   <jump>IS 0001</jump>
   </sys>
   <sys name="Iri 0119">
    <jump>Iri 0213</jump>
@@ -89,35 +59,7 @@
   </sys>
   <sys name="Irm 0053">
    <jump>Erdil-1</jump>
-   <jump>Irm 0059</jump>
-  </sys>
-  <sys name="Irm 0059">
-   <jump>Irm 0053</jump>
-   <jump>Irm-Iri - 2 - 1</jump>
-  </sys>
-  <sys name="Irm-Iri - 2 - 1">
-   <jump>Iri 0144</jump>
-   <jump>Irm 0059</jump>
-  </sys>
-  <sys name="Iri 0144">
-   <jump>Iri 0138</jump>
-   <jump>Iri 0143</jump>
-   <jump>Irm-Iri - 2 - 1</jump>
-  </sys>
-  <sys name="Iri 0143">
-   <jump>Iri 0141</jump>
-   <jump>Iri 0144</jump>
-  </sys>
-  <sys name="Iri 0141">
-   <jump>Iri 0138</jump>
-   <jump>Iri 0143</jump>
-   <jump>Kerloth</jump>
-  </sys>
-  <sys name="Iri 0138">
-   <jump>Ary-Iri - 1 - 2</jump>
-   <jump>Iri 0141</jump>
-   <jump>Iri 0144</jump>
-   <jump>Kerloth</jump>
+   <jump>Kaledil</jump>
   </sys>
   <sys name="Irilia-16">
    <jump>Iri 0209</jump>
@@ -140,6 +82,7 @@
    <jump>Iri 0212</jump>
   </sys>
   <sys name="KR-TPL-IS - 1 - 3">
+   <jump>Lone Star</jump>
    <jump>TPL 0043</jump>
   </sys>
   <sys name="Talking Waves">
@@ -156,21 +99,11 @@
    <jump>TPL 0063</jump>
   </sys>
   <sys name="Kerloth">
-   <jump>Iri 0138</jump>
-   <jump>Iri 0141</jump>
    <jump>Iri 0244</jump>
-   <asset>Asteroids Cluster 709815</asset>
+   <jump>Therdil</jump>
    <asset>Heth</asset>
    <asset>Heth no Dirnae</asset>
    <asset>Kerloth Transfer Station</asset>
-  </sys>
-  <sys name="Ary-Iri - 1 - 2">
-   <jump>Ary-Iri - 1 - 1</jump>
-   <jump>Iri 0138</jump>
-  </sys>
-  <sys name="Ary-Iri - 1 - 1">
-   <jump>Ary 0057</jump>
-   <jump>Ary-Iri - 1 - 2</jump>
   </sys>
   <sys name="TPL 0063">
    <jump>TPL 0043</jump>
@@ -184,21 +117,50 @@
    <jump>TPL 0064</jump>
    <asset>Flow of Life</asset>
   </sys>
-  <sys name="Hathil">
-   <jump>Ary 0060</jump>
+  <sys name="Hathildrom">
    <asset>Hathil</asset>
+   <asset>Sohath</asset>
   </sys>
-  <sys name="Ary 0060">
-   <jump>Ary 0058</jump>
-   <jump>Hathil</jump>
+  <sys name="Lone Star">
+   <jump>KR-TPL-IS - 1 - 3</jump>
+   <jump>Lonely Way</jump>
+   <jump>The Corridor</jump>
+   <asset>Lone Star</asset>
   </sys>
-  <sys name="Ary 0058">
-   <jump>Ary 0057</jump>
-   <jump>Ary 0060</jump>
+  <sys name="Lonely Way">
+   <jump>Icefall</jump>
+   <jump>Lone Star</jump>
   </sys>
-  <sys name="Ary 0057">
-   <jump>Ary 0058</jump>
-   <jump>Ary-Iri - 1 - 1</jump>
+  <sys name="Icefall">
+   <jump>Lonely Way</jump>
+   <asset>Ice Piercer</asset>
+   <asset>Waterfall Deep  </asset>
+  </sys>
+  <sys name="Kaledil">
+   <jump>Irm 0053</jump>
+   <jump>Thim Kaledil</jump>
+   <asset>Kaledil Tradeport</asset>
+   <asset>Onagg</asset>
+   <asset>Uadskun ud Kaledil</asset>
+  </sys>
+  <sys name="Thim Kaledil">
+   <jump>Kaledil</jump>
+   <jump>Tavv'tembu</jump>
+  </sys>
+  <sys name="Tavv'tembu">
+   <jump>Thim Kaledil</jump>
+   <jump>Thim Tembu</jump>
+   <asset>Ghalem</asset>
+   <asset>Ramoth</asset>
+   <asset>Tavv'tembu Border Station</asset>
+  </sys>
+  <sys name="Thim Tembu">
+   <jump>Tavv'tembu</jump>
+   <jump>Therdil</jump>
+  </sys>
+  <sys name="Therdil">
+   <jump>Kerloth</jump>
+   <jump>Thim Tembu</jump>
   </sys>
  </specific>
 </outfit>
