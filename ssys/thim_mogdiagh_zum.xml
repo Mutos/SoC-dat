@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="TPL - Iri - 1 - 2">
+<ssys name="Thim Mogdi'agh Zum">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -20,7 +20,7 @@
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="TPL - Iri - 1 - 1">
+  <jump target="Thim Mogdi'agh Barum">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
