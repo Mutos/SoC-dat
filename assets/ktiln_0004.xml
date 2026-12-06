@@ -20,10 +20,12 @@
   <services>
    <land/>
    <refuel/>
+   <bar/>
    <missions/>
   </services>
   <commodities/>
   <description>(null)</description>
+  <bar>(null)</bar>
  </general>
  <tech>
   <item>All Ships</item>
