@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="CS 0003">
+<ssys name="Kar'am">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -16,7 +16,7 @@
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="CS 0005">
+  <jump target="Iia'Pliin">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

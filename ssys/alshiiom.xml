@@ -15,19 +15,19 @@
   <asset>Virtual Independent Area 3 Jumps</asset>
  </assets>
  <jumps>
-  <jump target="CS 0002">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="CS 0003">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="CS 0017">
+  <jump target="Ar'Tig">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
   <jump target="Hammer">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Ioo'Iiat">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Kar'am">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
