@@ -2,7 +2,7 @@
 <outfit name="Space Pariahs - Part 2/4 - Vole">
  <general>
   <mass>0</mass>
-  <price>10000</price>
+  <price>1000</price>
   <description>Route of Vole, the captured Rockstealer from the well-known "Space Pariah" novel.</description>
   <gfx_store>map</gfx_store>
  </general>
@@ -12,22 +12,19 @@
    <asset>Eeraniinal Border Station</asset>
   </sys>
   <sys name="Ind 0014"/>
-  <sys name="Aareli nal Ergal">
-   <asset>Aareli</asset>
-   <asset>Ashilles</asset>
-   <asset>Ergal</asset>
-  </sys>
-  <sys name="Ind 0010">
-   <jump>Aareli</jump>
-   <jump>Ind 0009</jump>
-  </sys>
   <sys name="Ind 0009">
-   <jump>Ind 0010</jump>
+   <jump>Gogen</jump>
   </sys>
   <sys name="Aareli">
    <jump>Eeraniinal</jump>
-   <jump>Ind 0010</jump>
+   <jump>Gogen</jump>
    <asset>Black Rose</asset>
+   <asset>Eb'Aareli</asset>
+   <asset>Thim Aareli</asset>
+  </sys>
+  <sys name="Gogen">
+   <jump>Aareli</jump>
+   <jump>Ind 0009</jump>
   </sys>
  </specific>
 </outfit>
