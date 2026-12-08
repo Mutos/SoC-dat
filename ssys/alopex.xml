@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="PA 0022">
+<ssys name="Alopex">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -10,7 +10,9 @@
   <x>-928.294720</x>
   <y>-1882.437120</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Isis</asset>
+ </assets>
  <jumps>
   <jump target="Gl 480">
    <autopos/>
