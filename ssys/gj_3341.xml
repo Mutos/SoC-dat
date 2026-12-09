@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="CL 0016">
+<ssys name="GJ 3341">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -10,7 +10,9 @@
   <x>-2692.136000</x>
   <y>-647.376000</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Ajari</asset>
+ </assets>
  <jumps>
   <jump target="Anaon (Gl 326)">
    <autopos/>
