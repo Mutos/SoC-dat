@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="AC-KC - 1 - 2">
+<ssys name="Mothallah">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -12,11 +12,11 @@
  </pos>
  <assets/>
  <jumps>
-  <jump target="AC-KC - 1 - 3">
+  <jump target="KT 202">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="KT 202">
+  <jump target="Sheratan">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

@@ -14,11 +14,11 @@
   <asset>Torii T'Kal Station</asset>
  </assets>
  <jumps>
-  <jump target="AC-KC - 1 - 2">
+  <jump target="Maru">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Maru">
+  <jump target="Mothallah">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
