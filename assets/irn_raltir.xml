@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<asset name="Ermel-15">
+<asset name="Irn Raltir">
  <pos>
-  <x>-1188.813393</x>
-  <y>1560.317578</y>
+  <x>-1396.855737</x>
+  <y>1404.285821</y>
  </pos>
  <GFX>
-  <space>moon-M02.png</space>
-  <exterior>station04.png</exterior>
+  <space>moon-P03.png</space>
+  <exterior>desertic4.png</exterior>
  </GFX>
  <general>
   <class>A</class>
