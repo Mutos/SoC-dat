@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="CS 0030">
+<ssys name="Lar'Linel">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -12,15 +12,15 @@
  </pos>
  <assets/>
  <jumps>
-  <jump target="CS 0025">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="CS 0031">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
   <jump target="Oslem">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Re'Giit">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Sii'Peliin">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
