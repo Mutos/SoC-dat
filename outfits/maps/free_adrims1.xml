@@ -15,23 +15,6 @@
    <jump>Iri 0240</jump>
    <jump>Skaeth</jump>
   </sys>
-  <sys name="Iri-TPL - 1 - 1">
-   <jump>Iri-TPL - 1 - 2</jump>
-   <jump>Skaeth</jump>
-  </sys>
-  <sys name="Iri-TPL - 1 - 2">
-   <jump>Iri-TPL - 1 - 1</jump>
-   <jump>Skaeth</jump>
-   <jump>TPL 0060</jump>
-  </sys>
-  <sys name="TPL 0060">
-   <jump>Iri-TPL - 1 - 2</jump>
-   <jump>TPL 0061</jump>
-  </sys>
-  <sys name="TPL 0061">
-   <jump>TPL 0055</jump>
-   <jump>TPL 0060</jump>
-  </sys>
   <sys name="Irilia-17">
    <jump>Iri 0039</jump>
    <jump>Iri-PA-CL - 1 - 3</jump>
@@ -194,10 +177,12 @@
   <sys name="Iri 0119">
    <jump>Iri 0213</jump>
    <jump>Iri 0244</jump>
+   <jump>TPL-Iri - 1 - 1</jump>
   </sys>
   <sys name="Iri 0212">
    <jump>Iri 0210</jump>
    <jump>Iri 0213</jump>
+   <jump>Thim Mogdi'agh Zum</jump>
   </sys>
   <sys name="Iri 0210">
    <jump>Iri 0209</jump>
@@ -269,22 +254,10 @@
    <asset>Heth no Dirnae</asset>
    <asset>Kerloth Transfer Station</asset>
   </sys>
-  <sys name="Flow of Life">
-   <jump>TPL 0057</jump>
-   <asset>Flow of Life</asset>
-  </sys>
-  <sys name="TPL 0057">
-   <jump>Flow of Life</jump>
-   <jump>TPL 0055</jump>
-  </sys>
-  <sys name="TPL 0055">
-   <jump>TPL 0057</jump>
-   <jump>TPL 0061</jump>
-  </sys>
   <sys name="Skaeth">
    <jump>Iri 0242</jump>
-   <jump>Iri-TPL - 1 - 1</jump>
-   <jump>Iri-TPL - 1 - 2</jump>
+   <jump>Door of the Eclipse</jump>
+   <jump>Starfall</jump>
    <asset>Skaeth Border Station</asset>
   </sys>
   <sys name="Drih Dromae">
@@ -394,6 +367,81 @@
    <jump>Eltth-Ssaan</jump>
    <asset>High-Woods Memento</asset>
    <asset>Irilia-23</asset>
+  </sys>
+  <sys name="Door of the Eclipse">
+   <jump>Child of the Eclipse</jump>
+   <jump>Skaeth</jump>
+   <jump>Starfall</jump>
+  </sys>
+  <sys name="Child of the Eclipse">
+   <jump>Door of the Eclipse</jump>
+   <asset>Child of the Eclipse</asset>
+   <asset>Freedom Portal</asset>
+   <asset>SkyRuler</asset>
+  </sys>
+  <sys name="Thim Mogdi'agh Zum">
+   <jump>Iri 0212</jump>
+   <jump>Thim Mogdi'agh Barum</jump>
+  </sys>
+  <sys name="Thim Mogdi'agh Barum">
+   <jump>Thim Mogdi'agh Zum</jump>
+   <jump>TPL 0056</jump>
+  </sys>
+  <sys name="TPL 0056">
+   <jump>Thim Mogdi'agh Barum</jump>
+   <jump>TPL 0057</jump>
+  </sys>
+  <sys name="TPL 0057">
+   <jump>TPL 0055</jump>
+   <jump>TPL 0056</jump>
+  </sys>
+  <sys name="TPL 0055">
+   <jump>TPL 0057</jump>
+   <jump>TPL 0061</jump>
+  </sys>
+  <sys name="TPL 0061">
+   <jump>TPL 0055</jump>
+   <jump>TPL 0060</jump>
+  </sys>
+  <sys name="TPL 0060">
+   <jump>TPL 0061</jump>
+   <jump>Starfall</jump>
+  </sys>
+  <sys name="Starfall">
+   <jump>Skaeth</jump>
+   <jump>TPL 0060</jump>
+   <jump>Door of the Eclipse</jump>
+  </sys>
+  <sys name="Talking Waves">
+   <jump>TPL 0041</jump>
+   <asset>Talking Waves</asset>
+  </sys>
+  <sys name="TPL 0041">
+   <jump>TPL 0043</jump>
+   <jump>Talking Waves</jump>
+  </sys>
+  <sys name="TPL 0043">
+   <jump>KR-TPL-IS - 1 - 3</jump>
+   <jump>TPL 0041</jump>
+  </sys>
+  <sys name="KR-TPL-IS - 1 - 3">
+   <jump>Lone Star</jump>
+   <jump>TPL 0043</jump>
+  </sys>
+  <sys name="Lone Star">
+   <jump>KR-TPL-IS - 1 - 3</jump>
+   <jump>The Corridor</jump>
+   <asset>Lone Star</asset>
+  </sys>
+  <sys name="The Corridor">
+   <jump>Lone Star</jump>
+   <jump>TPL-Iri - 1 - 1</jump>
+   <asset>The Corridor</asset>
+   <asset>The Protector</asset>
+  </sys>
+  <sys name="TPL-Iri - 1 - 1">
+   <jump>Iri 0119</jump>
+   <jump>The Corridor</jump>
   </sys>
  </specific>
 </outfit>

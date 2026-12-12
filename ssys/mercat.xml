@@ -15,15 +15,15 @@
   <asset>Mercat</asset>
  </assets>
  <jumps>
-  <jump target="CL 0002">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="CL 0016">
+  <jump target="AD Leonis">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
   <jump target="GD 140">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="GJ 3341">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

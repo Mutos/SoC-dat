@@ -59,26 +59,20 @@
    <jump>GG 0007</jump>
    <jump>Iri 0242</jump>
   </sys>
-  <sys name="Iri-TPL - 1 - 2">
-   <jump>GG 0007</jump>
-   <jump>Iri-TPL - 1 - 1</jump>
-   <jump>Skaeth</jump>
-   <jump>TPL 0060</jump>
-  </sys>
   <sys name="TPL 0060">
    <jump>GG 0004</jump>
-   <jump>Iri-TPL - 1 - 2</jump>
+   <jump>Starfall</jump>
    <jump>TPL 0061</jump>
   </sys>
   <sys name="GG 0004">
    <jump>GG 0001</jump>
-   <jump>TPL - Iri - 1 - 1</jump>
    <jump>TPL 0060</jump>
+   <jump>Thim Mogdi'agh Barum</jump>
   </sys>
   <sys name="GG 0006">
    <jump>GG 0001</jump>
    <jump>GG 0005</jump>
-   <jump>TPL - Iri - 1 - 2</jump>
+   <jump>Thim Mogdi'agh Zum</jump>
   </sys>
   <sys name="GG 0005">
    <jump>GG 0006</jump>
@@ -99,7 +93,7 @@
    <jump>GG 0005</jump>
    <jump>Iri 0210</jump>
    <jump>Iri 0213</jump>
-   <jump>TPL - Iri - 1 - 2</jump>
+   <jump>Thim Mogdi'agh Zum</jump>
   </sys>
   <sys name="Iri 0210">
    <jump>Iri 0209</jump>
@@ -134,35 +128,19 @@
    <jump>Iri 0217</jump>
    <jump>Iri 0224</jump>
   </sys>
-  <sys name="Irilia-4">
-   <asset>Irilia-4</asset>
-   <asset>Skamh</asset>
-  </sys>
-  <sys name="Iri 0012"/>
   <sys name="Skaeth">
    <jump>Iri 0242</jump>
-   <jump>Iri-TPL - 1 - 1</jump>
-   <jump>Iri-TPL - 1 - 2</jump>
+   <jump>Starfall</jump>
    <asset>Skaeth Border Station</asset>
-  </sys>
-  <sys name="TPL - Iri - 1 - 1">
-   <jump>GG 0004</jump>
-   <jump>TPL - Iri - 1 - 2</jump>
-   <jump>TPL 0056</jump>
-  </sys>
-  <sys name="TPL - Iri - 1 - 2">
-   <jump>GG 0006</jump>
-   <jump>Iri 0212</jump>
-   <jump>TPL - Iri - 1 - 1</jump>
   </sys>
   <sys name="TPL 0057">
    <jump>TPL 0055</jump>
    <jump>TPL 0056</jump>
   </sys>
   <sys name="TPL 0056">
-   <jump>TPL - Iri - 1 - 1</jump>
    <jump>TPL 0057</jump>
    <jump>TPL 0067</jump>
+   <jump>Thim Mogdi'agh Barum</jump>
   </sys>
   <sys name="TPL 0067">
    <jump>TPL 0056</jump>
@@ -170,10 +148,6 @@
   <sys name="TPL 0062">
    <jump>TPL 0055</jump>
    <jump>TPL 0061</jump>
-  </sys>
-  <sys name="Iri-TPL - 1 - 1">
-   <jump>Iri-TPL - 1 - 2</jump>
-   <jump>Skaeth</jump>
   </sys>
   <sys name="Irilia-18">
    <jump>Iri 0225</jump>
@@ -225,7 +199,22 @@
   <sys name="GG 0007">
    <jump>GG 0002</jump>
    <jump>Gham Dromae</jump>
-   <jump>Iri-TPL - 1 - 2</jump>
+   <jump>Starfall</jump>
+  </sys>
+  <sys name="Starfall">
+   <jump>GG 0007</jump>
+   <jump>Skaeth</jump>
+   <jump>TPL 0060</jump>
+  </sys>
+  <sys name="Thim Mogdi'agh Barum">
+   <jump>GG 0004</jump>
+   <jump>TPL 0056</jump>
+   <jump>Thim Mogdi'agh Zum</jump>
+  </sys>
+  <sys name="Thim Mogdi'agh Zum">
+   <jump>GG 0006</jump>
+   <jump>Iri 0212</jump>
+   <jump>Thim Mogdi'agh Barum</jump>
   </sys>
  </specific>
 </outfit>

@@ -12,15 +12,15 @@
  </pos>
  <assets/>
  <jumps>
-  <jump target="TPL - Iri - 1 - 1">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
   <jump target="TPL 0057">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
   <jump target="TPL 0067">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Thim Mogdi'agh Barum">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

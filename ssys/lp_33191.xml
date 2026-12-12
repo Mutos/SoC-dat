@@ -14,11 +14,11 @@
   <asset>Furole</asset>
  </assets>
  <jumps>
-  <jump target="PA 0019">
+  <jump target="Alopex">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="PA 0022">
+  <jump target="PA 0019">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

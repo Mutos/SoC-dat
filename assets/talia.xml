@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="Tal'ia">
+ <pos>
+  <x>-2129.164787</x>
+  <y>1968.674979</y>
+ </pos>
+ <GFX>
+  <space>M06.png</space>
+  <exterior>station04.png</exterior>
+ </GFX>
+ <general>
+  <class>A</class>
+  <population>0</population>
+  <hide>0.250000</hide>
+  <services/>
+ </general>
+</asset>

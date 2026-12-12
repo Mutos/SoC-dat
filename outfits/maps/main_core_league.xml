@@ -116,9 +116,6 @@
    <asset>Reve du Mineur</asset>
    <asset>Venus 2</asset>
   </sys>
-  <sys name="CL-ShC - 1 - 1">
-   <jump>Thand</jump>
-  </sys>
   <sys name="Nyotekundu">
    <jump>Hammerfall</jump>
    <jump>Hornets' Path</jump>
@@ -127,8 +124,9 @@
    <asset>Zimwi</asset>
   </sys>
   <sys name="Barnard's Star">
-   <jump>Gl 3001</jump>
+   <jump>GJ 3001</jump>
    <jump>Gl 534.1</jump>
+   <jump>McLeod</jump>
    <jump>Sol</jump>
    <asset>Arion</asset>
    <asset>Barnard b</asset>
@@ -145,11 +143,6 @@
    <jump>Barnard's Star</jump>
    <jump>Wolf 359</jump>
   </sys>
-  <sys name="Ohashi">
-   <asset>Ohashi Border Station</asset>
-   <asset>Ohashi External Surveyor</asset>
-   <asset>Ohashi Internal Surveyor</asset>
-  </sys>
   <sys name="The Hub">
    <jump>Haro 6-47</jump>
    <jump>Kruger 60</jump>
@@ -159,10 +152,6 @@
    <asset>Roussette</asset>
    <asset>Torche</asset>
   </sys>
-  <sys name="CL 0002">
-   <jump>Mercat</jump>
-   <jump>Tepiamenit</jump>
-  </sys>
   <sys name="Avenir">
    <jump>Rho Indi</jump>
    <asset>Avenir</asset>
@@ -171,11 +160,11 @@
   </sys>
   <sys name="Thand">
    <jump>Banthory</jump>
-   <jump>CL-ShC - 1 - 1</jump>
    <jump>Gl 682</jump>
    <asset>Thand Border Station</asset>
   </sys>
   <sys name="Le Manege">
+   <jump>Bottleneck</jump>
    <jump>Outslide</jump>
    <jump>Pollux</jump>
    <jump>Savitri</jump>
@@ -199,6 +188,7 @@
    <asset>Wu</asset>
   </sys>
   <sys name="Hammerfall">
+   <jump>Bottleneck</jump>
    <jump>Hornets' Path</jump>
    <jump>Nyotekundu</jump>
    <asset>Ahn Trading Post</asset>
@@ -269,6 +259,7 @@
   </sys>
   <sys name="Stered-Egor">
    <jump>Crossover</jump>
+   <jump>Mipaka</jump>
   </sys>
   <sys name="Savitri">
    <jump>Anhui</jump>
@@ -296,6 +287,7 @@
    <jump>The Hub</jump>
   </sys>
   <sys name="Outslide">
+   <jump>Bottleneck</jump>
    <jump>Gl 849</jump>
    <jump>Le Manege</jump>
    <jump>Sparrow's Nest</jump>
@@ -350,12 +342,12 @@
   </sys>
   <sys name="GD 140">
    <jump>G 149-94</jump>
-   <jump>Mercat</jump>
    <asset>GD 140b</asset>
   </sys>
   <sys name="Mercat">
-   <jump>CL 0002</jump>
+   <jump>AD Leonis</jump>
    <jump>GD 140</jump>
+   <jump>GJ 3341</jump>
    <jump>Ziffel</jump>
    <asset>Lamia</asset>
    <asset>Mercat</asset>
@@ -401,7 +393,7 @@
    <jump>The Hub</jump>
   </sys>
   <sys name="Tepiamenit">
-   <jump>CL 0002</jump>
+   <jump>AD Leonis</jump>
    <jump>Gliese 1</jump>
    <asset>Ach</asset>
    <asset>Heqet</asset>
@@ -454,12 +446,8 @@
    <jump>The Hub</jump>
   </sys>
   <sys name="Hermit's Star">
-   <jump>Gl 3001</jump>
+   <jump>GJ 3001</jump>
    <jump>Luhman 16</jump>
-  </sys>
-  <sys name="Gl 3001">
-   <jump>Barnard's Star</jump>
-   <jump>Hermit's Star</jump>
   </sys>
   <sys name="Wolf 359">
    <jump>Gl 534.1</jump>
@@ -559,6 +547,7 @@
    <asset>Gl 876 e</asset>
   </sys>
   <sys name="GJ 9209">
+   <jump>Gl 185</jump>
    <jump>Heaven (Delta Pavonis)</jump>
    <jump>Rho Indi</jump>
    <asset>Odysseus</asset>
@@ -589,6 +578,52 @@
   <sys name="Van Maanen">
    <jump>Gl 3076</jump>
    <asset>Van Maanen Station</asset>
+  </sys>
+  <sys name="AD Leonis">
+   <jump>Mercat</jump>
+   <jump>Tepiamenit</jump>
+   <asset>Cillenus</asset>
+   <asset>Thamugadi</asset>
+  </sys>
+  <sys name="GJ 3341">
+   <jump>Anaon (Gl 326)</jump>
+   <jump>Mercat</jump>
+   <asset>Ajari</asset>
+  </sys>
+  <sys name="Bottleneck">
+   <jump>Hammerfall</jump>
+   <jump>Le Manege</jump>
+   <jump>Outslide</jump>
+   <asset>Apollo</asset>
+   <asset>Arethusa</asset>
+   <asset>Artemis</asset>
+   <asset>Bottled Spirit</asset>
+   <asset>Leto</asset>
+   <asset>Python</asset>
+  </sys>
+  <sys name="Mipaka">
+   <jump>Stered-Egor</jump>
+   <asset>Bahari</asset>
+   <asset>Lafleur's Field</asset>
+   <asset>Ziwa Kubwa</asset>
+  </sys>
+  <sys name="Gl 185">
+   <jump>GJ 9209</jump>
+  </sys>
+  <sys name="McLeod">
+   <jump>Barnard's Star</jump>
+   <asset>Ericson</asset>
+   <asset>McLeod Border Station</asset>
+  </sys>
+  <sys name="Anaon (Gl 326)">
+   <jump>GJ 3341</jump>
+   <asset>Mesmera</asset>
+   <asset>Ys</asset>
+  </sys>
+  <sys name="GJ 3001">
+   <jump>Barnard's Star</jump>
+   <jump>Hermit's Star</jump>
+   <asset>Rodan</asset>
   </sys>
  </specific>
 </outfit>

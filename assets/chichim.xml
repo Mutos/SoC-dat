@@ -21,10 +21,16 @@
    <land/>
    <refuel/>
    <bar/>
+   <missions/>
+   <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities/>
-  <description>(null)</description>
-  <bar>(null)</bar>
+  <description>In the border of Baartish worlds, Chi'Chim house a mining settlement, granted by High-Masters from the Corporation to a daneb of annoying Sshaad-pariah, in hope they would be tamed with a small concessions for themselves.
+The daneb thrived, and soon, The Sshaads of Chi'Chim exchange with their strange Humans neighbours from de Purple Trail, even socializing with them.
+Even if the they still have this reputation of being harsh scoundrel within the Sshaads, their moon house now a quite big co-colony with Humans and sshaads, thanks to some hived-danebs. </description>
+  <bar>A jolly group of "scoundrels'offsprings" drinking and hollering songs after the work at the mine.</bar>
  </general>
  <tech>
   <item>All Ships</item>
