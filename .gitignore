@@ -4,3 +4,4 @@ utils/convert-asteroids/*.svg
 utils/convert-asteroids/*.jpg
 utils/convert-asteroids/*.png
 *0.14
+assets-*
