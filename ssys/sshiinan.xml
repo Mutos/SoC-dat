@@ -28,6 +28,10 @@
    <autopos/>
    <hide>1.250000</hide>
   </jump>
+  <jump target="Shai'Dar">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
  </jumps>
  <asteroids>
   <asteroid>
