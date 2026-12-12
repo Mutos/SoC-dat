@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="CS 0041">
+<ssys name="Essh'Tar">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -7,16 +7,20 @@
   <nebula volatility="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>-3424.808000</x>
-  <y>-2294.160000</y>
+  <x>-3848.168000</x>
+  <y>-2520.528000</y>
  </pos>
  <assets/>
  <jumps>
-  <jump target="CS 0012">
+  <jump target="Ka'Alai">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Shae'n">
+  <jump target="Kikedi'bii">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Tsaahm es Lalerin">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

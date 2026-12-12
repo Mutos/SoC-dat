@@ -16,10 +16,6 @@
   <asset>Virtual Independent Area 3 Jumps</asset>
  </assets>
  <jumps>
-  <jump target="CS 0031">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
   <jump target="CS 0034">
    <autopos/>
    <hide>1.250000</hide>
@@ -29,6 +25,10 @@
    <hide>1.250000</hide>
   </jump>
   <jump target="Oslem">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Re'Giit">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

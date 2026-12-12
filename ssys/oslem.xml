@@ -15,11 +15,11 @@
   <asset>Virtual Independent Area 3 Jumps</asset>
  </assets>
  <jumps>
-  <jump target="CS 0030">
+  <jump target="Ee'A">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Ee'A">
+  <jump target="Lar'Linel">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

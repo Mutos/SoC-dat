@@ -14,19 +14,19 @@
   <asset>Dem'yut</asset>
  </assets>
  <jumps>
-  <jump target="CS 0013">
+  <jump target="Kal'esh">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="CS 0015">
+  <jump target="Lon'ett">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="CS 0016">
+  <jump target="Ossa'yee">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="CS 0044">
+  <jump target="Oti'mel">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
