@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="Irilia Clan - Main Routes 1/3">
+ <general>
+  <mass>0</mass>
+  <price>1000</price>
+  <description>Main trade routes between Irilia Clan worlds</description>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="Iri 0040">
+   <jump>Iri 0038</jump>
+   <jump>Iri 0100</jump>
+   <jump>Liliath</jump>
+  </sys>
+  <sys name="Iri 0102">
+   <jump>Halisht</jump>
+   <jump>Iri 0130</jump>
+  </sys>
+  <sys name="Irilia-10">
+   <jump>Iri 0004</jump>
+   <asset>Irilia-10</asset>
+  </sys>
+  <sys name="Irilia-8">
+   <jump>Iri 0099</jump>
+   <jump>Iri 0100</jump>
+   <asset>Irilia-8</asset>
+  </sys>
+  <sys name="Irilia-2">
+   <jump>Iri 0043</jump>
+   <asset>Irilia-2</asset>
+  </sys>
+  <sys name="Irilia-5">
+   <jump>Iri 0101</jump>
+   <jump>Iri 0129</jump>
+   <jump>Mathdrom</jump>
+   <asset>Irilia-5</asset>
+  </sys>
+  <sys name="Irilia-17">
+   <jump>Iri 0015</jump>
+   <jump>Iri 0039</jump>
+   <asset>Barum Oram</asset>
+   <asset>Irilia-17</asset>
+   <asset>Seynberg Kemae</asset>
+   <asset>Zum Oram</asset>
+  </sys>
+  <sys name="Irilia-13">
+   <jump>Omath</jump>
+   <jump>Thotham</jump>
+   <asset>Akeloth</asset>
+   <asset>Irilia-13</asset>
+  </sys>
+  <sys name="Irilia-6">
+   <jump>Iri 0067</jump>
+   <jump>Iri 0074</jump>
+   <jump>Iri 0128</jump>
+   <asset>Irilia-6</asset>
+  </sys>
+  <sys name="Artin">
+   <jump>Aethio</jump>
+   <jump>Tholin</jump>
+   <asset>Aerolith</asset>
+   <asset>Artin</asset>
+  </sys>
+  <sys name="Irilia-11">
+   <jump>Ertholin</jump>
+   <jump>Ghi'ma</jump>
+   <asset>Irilia-11</asset>
+  </sys>
+  <sys name="Irilia-4">
+   <jump>Erimorth</jump>
+   <jump>Thurulen</jump>
+   <jump>Yam'eth</jump>
+   <asset>Irilia-4</asset>
+   <asset>Skamh</asset>
+  </sys>
+  <sys name="Irilia-7">
+   <jump>Ash'togoum</jump>
+   <jump>Iri 0008</jump>
+   <asset>Irilia-7</asset>
+  </sys>
+  <sys name="Irilia-10">
+   <jump>Iri 0004</jump>
+   <asset>Irilia-10</asset>
+  </sys>
+  <sys name="Iri 0130">
+   <jump>Iri 0102</jump>
+   <jump>Iri 0104</jump>
+   <jump>Mathdrom</jump>
+  </sys>
+  <sys name="Iri 0104">
+   <jump>Iri 0099</jump>
+   <jump>Iri 0130</jump>
+  </sys>
+  <sys name="Iri 0099">
+   <jump>Iri 0104</jump>
+   <jump>Irilia-8</jump>
+   <jump>Mathdrom</jump>
+  </sys>
+  <sys name="Iri 0100">
+   <jump>Iri 0040</jump>
+   <jump>Irilia-8</jump>
+  </sys>
+  <sys name="Iri 0039">
+   <jump>Iri 0037</jump>
+   <jump>Iri 0038</jump>
+   <jump>Irilia-17</jump>
+  </sys>
+  <sys name="Iri 0008">
+   <jump>Iri 0006</jump>
+   <jump>Iri 0009</jump>
+   <jump>Iri 0012</jump>
+   <jump>Irilia-7</jump>
+  </sys>
+  <sys name="Iri 0009">
+   <jump>Iri 0008</jump>
+   <jump>Ta'bal</jump>
+  </sys>
+  <sys name="Iri 0006">
+   <jump>Ash'togoum</jump>
+   <jump>Iri 0008</jump>
+   <jump>Iri 0015</jump>
+   <jump>Iri 0016</jump>
+  </sys>
+  <sys name="Iri 0002">
+   <jump>Ash'togoum</jump>
+   <jump>Iri 0003</jump>
+  </sys>
+  <sys name="Iri 0003">
+   <jump>Iri 0002</jump>
+   <jump>Iri 0004</jump>
+   <jump>Jerim'ath</jump>
+  </sys>
+  <sys name="Iri 0004">
+   <jump>Iri 0003</jump>
+   <jump>Irilia-10</jump>
+  </sys>
+  <sys name="Iri 0016">
+   <jump>Iri 0006</jump>
+  </sys>
+  <sys name="Iri 00174">
+   <jump>Daleth</jump>
+  </sys>
+  <sys name="Iri 0020">
+   <jump>Iri 0018</jump>
+   <jump>Iri 0021</jump>
+   <jump>Thim Humae</jump>
+  </sys>
+  <sys name="Iri 0021">
+   <jump>Dosal</jump>
+   <jump>Erhi-Dosal</jump>
+   <jump>Iri 0020</jump>
+   <jump>Thim Humae</jump>
+  </sys>
+  <sys name="Iri 0018">
+   <jump>Dosal</jump>
+   <jump>Erhi-Dosal</jump>
+   <jump>Iri 0020</jump>
+   <jump>Thim Humae</jump>
+  </sys>
+  <sys name="Iri 0101">
+   <jump>Irilia-5</jump>
+   <jump>Mathdrom</jump>
+  </sys>
+  <sys name="Iri 0129">
+   <jump>Iri 0128</jump>
+   <jump>Irilia-5</jump>
+  </sys>
+  <sys name="Iri 0128">
+   <jump>Iri 0074</jump>
+   <jump>Iri 0129</jump>
+   <jump>Irilia-6</jump>
+  </sys>
+  <sys name="Iri 0066">
+   <jump>Iri 0065</jump>
+   <jump>Iri 0067</jump>
+  </sys>
+  <sys name="Iri 0065">
+   <jump>Iri 0066</jump>
+   <jump>Iri 0067</jump>
+   <jump>Iri 0076</jump>
+  </sys>
+  <sys name="Iri 0076">
+   <jump>Iri 0061</jump>
+   <jump>Iri 0064</jump>
+   <jump>Iri 0065</jump>
+  </sys>
+  <sys name="Iri 0061">
+   <jump>Aethio</jump>
+   <jump>Iri 0076</jump>
+  </sys>
+  <sys name="Irilia-3">
+   <jump>Mou'gouj</jump>
+   <jump>Thiren</jump>
+   <jump>Tholin</jump>
+   <asset>Ouj'horets</asset>
+   <asset>Ouj'horun</asset>
+   <asset>Wahoujjim</asset>
+  </sys>
+  <sys name="Iri 0043">
+   <jump>Iri 0044</jump>
+   <jump>Iri 0056</jump>
+   <jump>Irilia-2</jump>
+  </sys>
+  <sys name="Iri 0056">
+   <jump>Iri 0037</jump>
+   <jump>Iri 0043</jump>
+  </sys>
+  <sys name="Iri 0037">
+   <jump>Iri 0038</jump>
+   <jump>Iri 0039</jump>
+   <jump>Iri 0056</jump>
+  </sys>
+  <sys name="Iri 0038">
+   <jump>Iri 0037</jump>
+   <jump>Iri 0039</jump>
+   <jump>Iri 0040</jump>
+  </sys>
+  <sys name="Iri 0074">
+   <jump>Iri 0049</jump>
+   <jump>Iri 0128</jump>
+   <jump>Irilia-6</jump>
+  </sys>
+  <sys name="Iri 0049">
+   <jump>Anndrom</jump>
+   <jump>Iri 0074</jump>
+  </sys>
+  <sys name="Iri 0050">
+   <jump>Anndrom</jump>
+   <jump>Iri 0053</jump>
+  </sys>
+  <sys name="Iri 0053">
+   <jump>Altham</jump>
+   <jump>Iri 0050</jump>
+   <jump>Iri 0103</jump>
+  </sys>
+  <sys name="Iri 0044">
+   <jump>Altham</jump>
+   <jump>Iri 0043</jump>
+   <jump>Iri 0051</jump>
+  </sys>
+  <sys name="Iri 0103">
+   <jump>Iri 0053</jump>
+   <jump>Iri 0055</jump>
+  </sys>
+  <sys name="Iri 0055">
+   <jump>Iri 0051</jump>
+   <jump>Iri 0103</jump>
+   <jump>Iri-0103</jump>
+  </sys>
+  <sys name="Iri 0051">
+   <jump>Altham</jump>
+   <jump>Iri 0044</jump>
+   <jump>Iri 0055</jump>
+  </sys>
+  <sys name="Iri-0103">
+   <jump>Iri 0055</jump>
+   <jump>Iri 0107</jump>
+  </sys>
+  <sys name="Iri 0107">
+   <jump>Iri 0108</jump>
+   <jump>Iri-0103</jump>
+  </sys>
+  <sys name="Iri 0108">
+   <jump>Iri 0107</jump>
+   <jump>Omath</jump>
+  </sys>
+  <sys name="Irilia-17">
+   <jump>Iri 0015</jump>
+   <jump>Iri 0039</jump>
+   <asset>Barum Oram</asset>
+   <asset>Irilia-17</asset>
+   <asset>Seynberg Kemae</asset>
+   <asset>Zum Oram</asset>
+  </sys>
+  <sys name="Iri 0015">
+   <jump>Iri 0006</jump>
+   <jump>Irilia-17</jump>
+  </sys>
+  <sys name="Irilia-17">
+   <jump>Iri 0015</jump>
+   <jump>Iri 0039</jump>
+   <asset>Barum Oram</asset>
+   <asset>Irilia-17</asset>
+   <asset>Seynberg Kemae</asset>
+   <asset>Zum Oram</asset>
+  </sys>
+  <sys name="Iri 00177">
+   <jump>Daleth</jump>
+  </sys>
+  <sys name="Irilia-1">
+   <jump>Halisht</jump>
+   <jump>J'ahwom</jump>
+   <asset>Irilia-1</asset>
+  </sys>
+  <sys name="Thim Humae">
+   <jump>Althaim</jump>
+   <jump>Iri 0018</jump>
+   <jump>Iri 0020</jump>
+   <jump>Iri 0021</jump>
+   <asset>Joth'anel</asset>
+   <asset>Thim Humae</asset>
+   <asset>Thim ud Aragwedyr</asset>
+  </sys>
+  <sys name="Althaim">
+   <jump>Ash'togoum</jump>
+   <jump>Jerim'ath</jump>
+   <jump>Thim Humae</jump>
+   <asset>Freeport 1</asset>
+  </sys>
+  <sys name="Irilia-14">
+   <asset>Irilia-14</asset>
+  </sys>
+  <sys name="Iri 00174">
+   <jump>Daleth</jump>
+  </sys>
+  <sys name="Halisht">
+   <jump>Iri 0102</jump>
+   <jump>Irilia-1</jump>
+   <asset>Halisht</asset>
+   <asset>Halisht Relay</asset>
+  </sys>
+  <sys name="Thalinel">
+   <jump>Rim'oujj</jump>
+   <jump>Ta'bal</jump>
+   <asset>Thalinel</asset>
+   <asset>Thalinel Station</asset>
+  </sys>
+  <sys name="Daleth">
+   <jump>Iri 00174</jump>
+   <jump>Iri 00177</jump>
+   <asset>Daleth ud Eralth</asset>
+   <asset>Eral</asset>
+   <asset>Ereth</asset>
+   <asset>Ghanilan</asset>
+  </sys>
+  <sys name="Dosal">
+   <jump>Erhi-Dosal</jump>
+   <jump>Iri 0018</jump>
+   <jump>Iri 0021</jump>
+   <asset>Dosal</asset>
+   <asset>Dosal Relay</asset>
+  </sys>
+  <sys name="Iri 0012">
+   <jump>Erimorth</jump>
+   <jump>Iri 0008</jump>
+  </sys>
+  <sys name="Altham">
+   <jump>Iri 0044</jump>
+   <jump>Iri 0051</jump>
+   <jump>Iri 0053</jump>
+   <asset>Altham Etrel</asset>
+   <asset>Altham Irla</asset>
+   <asset>Holin Altham</asset>
+  </sys>
+  <sys name="Mathdrom">
+   <jump>Iri 0099</jump>
+   <jump>Iri 0101</jump>
+   <jump>Iri 0130</jump>
+   <jump>Irilia-5</jump>
+   <asset>Matholn'ejj</asset>
+   <asset>Matholnisht</asset>
+   <asset>Melaneth Cache</asset>
+  </sys>
+  <sys name="Liliath">
+   <jump>Iri 0040</jump>
+   <asset>Liliath Door</asset>
+  </sys>
+  <sys name="Thotham">
+   <jump>Irilia-13</jump>
+  </sys>
+  <sys name="Omath">
+   <jump>Iri 0108</jump>
+   <jump>Irilia-13</jump>
+  </sys>
+  <sys name="Iri 0067">
+   <jump>Iri 0065</jump>
+   <jump>Iri 0066</jump>
+   <jump>Iri 0068</jump>
+   <jump>Irilia-6</jump>
+  </sys>
+  <sys name="Mou'gouj">
+   <jump>Ghi'la</jump>
+   <jump>Irilia-3</jump>
+   <jump>Thiren</jump>
+  </sys>
+  <sys name="Ghi'la">
+   <jump>Ghi'ma</jump>
+   <jump>Mou'gouj</jump>
+  </sys>
+  <sys name="Ghi'ma">
+   <jump>Ertholin</jump>
+   <jump>Ghi'la</jump>
+   <jump>Irilia-11</jump>
+  </sys>
+  <sys name="Ertholin">
+   <jump>Da'handa</jump>
+   <jump>Ghi'ma</jump>
+   <jump>Irilia-11</jump>
+  </sys>
+  <sys name="Erhi-Dosal">
+   <jump>Dosal</jump>
+   <jump>Erimorth</jump>
+   <jump>Iri 0018</jump>
+   <jump>Iri 0021</jump>
+  </sys>
+  <sys name="Erimorth">
+   <jump>Erhi-Dosal</jump>
+   <jump>Iri 0012</jump>
+   <jump>Irilia-4</jump>
+  </sys>
+  <sys name="Tham">
+   <jump>Iri 0068</jump>
+   <jump>Iri 0072</jump>
+   <asset>Tham</asset>
+   <asset>Tham Relay</asset>
+  </sys>
+  <sys name="Iri 0068">
+   <jump>Iri 0067</jump>
+   <jump>Tham</jump>
+  </sys>
+  <sys name="Iri 0072">
+   <jump>Iri 0070</jump>
+   <jump>Tham</jump>
+  </sys>
+  <sys name="Iri 0070">
+   <jump>Iri 0064</jump>
+   <jump>Iri 0072</jump>
+  </sys>
+  <sys name="Iri 0064">
+   <jump>Iri 0070</jump>
+   <jump>Iri 0076</jump>
+  </sys>
+  <sys name="Anndrom">
+   <jump>Iri 0049</jump>
+   <jump>Iri 0050</jump>
+   <asset>Thenann</asset>
+   <asset>Thenann Relay</asset>
+  </sys>
+  <sys name="Tholin">
+   <jump>Artin</jump>
+   <jump>Irilia-3</jump>
+  </sys>
+  <sys name="Da'handa">
+   <jump>Ertholin</jump>
+   <jump>Yam'eth</jump>
+  </sys>
+  <sys name="Yam'eth">
+   <jump>Da'handa</jump>
+   <jump>Irilia-4</jump>
+  </sys>
+  <sys name="Ash'togoum">
+   <jump>Althaim</jump>
+   <jump>Iri 0002</jump>
+   <jump>Iri 0006</jump>
+   <jump>Irilia-7</jump>
+   <jump>Jerim'ath</jump>
+  </sys>
+  <sys name="Jerim'ath">
+   <jump>Althaim</jump>
+   <jump>Ash'togoum</jump>
+   <jump>Iri 0003</jump>
+  </sys>
+  <sys name="Ta'bal">
+   <jump>Iri 0009</jump>
+   <jump>Thalinel</jump>
+   <jump>Thurulen</jump>
+  </sys>
+  <sys name="Thurulen">
+   <jump>Irilia-4</jump>
+   <jump>Ta'bal</jump>
+  </sys>
+  <sys name="Aethio">
+   <jump>Artin</jump>
+   <jump>Iri 0061</jump>
+  </sys>
+  <sys name="Thiren">
+   <jump>Irilia-3</jump>
+   <jump>Mou'gouj</jump>
+   <jump>Oleneth</jump>
+  </sys>
+  <sys name="Oleneth">
+   <jump>J'ahwom</jump>
+   <jump>Thiren</jump>
+  </sys>
+  <sys name="J'ahwom">
+   <jump>Irilia-1</jump>
+   <jump>Oleneth</jump>
+   <jump>Rim'oujj</jump>
+  </sys>
+  <sys name="Rim'oujj">
+   <jump>J'ahwom</jump>
+   <jump>Thalinel</jump>
+  </sys>
+ </specific>
+</outfit>

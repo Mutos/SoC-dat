@@ -10,7 +10,7 @@
  </GFX>
  <presence>
   <faction>Instrumentality Company</faction>
-  <value>850.000000</value>
+  <value>300.000000</value>
   <range>5</range>
  </presence>
  <general>
@@ -40,7 +40,7 @@ It was once used as a lab for the Hiban company's gengineering experiments on Ss
 
 Now the planet is, like the Instrumentality itself, in majority hostile to Complementarism. However, a few joint settlements has been authorized as experiments and they begin to show results. Sshaads born from these settlements are sturdier and less subject to jungle attrition. Some high Masters even foresee that, if the trend is confirmed, the State itself, following its philosophy of natural selection, might accept Complementarism and the presence of Shapeshifters as a new asset in its evolution.
   </description>
-  <bar>None</bar>
+  <bar>Hardened and scaly scarred sshaads chattering in the local pub, with maybe one or two Shapeshifters-in-disguise among them.</bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="Seven Leagues Boots">
+ <general>
+  <mass>0</mass>
+  <price>1000</price>
+  <description>Road taken by Lyann Ness' and Sam to exfiltrate victims from the Hopper Connection.</description>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="Rencard (Gl 229)">
+   <jump>Kapteyns</jump>
+   <jump>New Earth (Eta Cassiopeia)</jump>
+   <asset>Oddball</asset>
+   <asset>Rencard Station</asset>
+   <asset>Spinner</asset>
+  </sys>
+  <sys name="Kapteyns">
+   <jump>Pathway</jump>
+   <jump>Rencard (Gl 229)</jump>
+   <asset>Cellarius</asset>
+   <asset>Clamp-21</asset>
+   <asset>Harmonia</asset>
+  </sys>
+  <sys name="Pathway">
+   <jump>39 Leonis</jump>
+   <jump>Heaven (Delta Pavonis)</jump>
+   <jump>Kapteyns</jump>
+   <asset>Crumb</asset>
+   <asset>Heaven's Gates</asset>
+  </sys>
+  <sys name="39 Leonis">
+   <jump>Pathway</jump>
+   <asset>39 Leo Bunch</asset>
+   <asset>No Life Station</asset>
+   <asset>Ventose</asset>
+  </sys>
+  <sys name="Heaven (Delta Pavonis)">
+   <jump>New Earth (Eta Cassiopeia)</jump>
+   <jump>Pathway</jump>
+   <asset>Antartica</asset>
+   <asset>Belter</asset>
+   <asset>Cuisine de l'Enfer</asset>
+   <asset>Heaven</asset>
+   <asset>Lilith</asset>
+   <asset>Markow's Place</asset>
+   <asset>Reve du Mineur</asset>
+   <asset>Venus 2</asset>
+  </sys>
+  <sys name="New Earth (Eta Cassiopeia)">
+   <jump>Fork (Gl 302)</jump>
+   <jump>Heaven (Delta Pavonis)</jump>
+   <jump>Rencard (Gl 229)</jump>
+   <jump>Tau3</jump>
+   <asset>Leviathan</asset>
+   <asset>New Earth</asset>
+   <asset>Soledad</asset>
+  </sys>
+  <sys name="Fork (Gl 302)">
+   <jump>New Earth (Eta Cassiopeia)</jump>
+   <asset>Circe</asset>
+   <asset>Fork I</asset>
+   <asset>Fork II</asset>
+   <asset>Fork III</asset>
+   <asset>Mehve</asset>
+   <asset>Tartan</asset>
+   <asset>Wul</asset>
+  </sys>
+  <sys name="Tau3">
+   <jump>New Earth (Eta Cassiopeia)</jump>
+   <jump>Teegarden</jump>
+   <asset>Anansi</asset>
+   <asset>Asase Ya</asset>
+   <asset>Nyame</asset>
+   <asset>Tau-3812</asset>
+   <asset>Tau-Sigma</asset>
+  </sys>
+  <sys name="Teegarden">
+   <jump>Hermes</jump>
+   <jump>Tau3</jump>
+   <asset>Garden Center</asset>
+   <asset>Tee b</asset>
+   <asset>Tee c</asset>
+   <asset>Tee d</asset>
+  </sys>
+  <sys name="Hermes">
+   <jump>Eldorado</jump>
+   <jump>Teegarden</jump>
+   <asset>Hephaistos</asset>
+   <asset>Hermes Border Station</asset>
+   <asset>Zeus</asset>
+  </sys>
+  <sys name="Eldorado">
+   <jump>Hermes</jump>
+   <jump>Uchu no Mori</jump>
+   <asset>Banshee War Museum</asset>
+  </sys>
+  <sys name="Uchu no Mori">
+   <jump>Akai Jigoku</jump>
+   <jump>Eldorado</jump>
+  </sys>
+  <sys name="Akai Jigoku">
+   <jump>Algol</jump>
+   <jump>Uchu no Mori</jump>
+   <asset>Nemesis</asset>
+   <asset>Tempest</asset>
+   <asset>Tempest LRS</asset>
+   <asset>Typhoon</asset>
+  </sys>
+  <sys name="Algol">
+   <jump>Akai Jigoku</jump>
+   <jump>Gl 250 A</jump>
+   <asset>Parma Central</asset>
+  </sys>
+  <sys name="Gl 250 A">
+   <jump>Algol</jump>
+   <jump>Shadow's Path</jump>
+   <asset>Cerberus Fortress</asset>
+  </sys>
+  <sys name="Shadow's Path">
+   <jump>Gl 250 A</jump>
+   <jump>Shadow Grave</jump>
+  </sys>
+  <sys name="Shadow Grave">
+   <jump>Devereau's Holds</jump>
+   <jump>Shadow's Path</jump>
+   <asset>Freeport 3</asset>
+   <asset>Shadow Grave</asset>
+  </sys>
+  <sys name="Devereau's Holds">
+   <jump>Shadow Grave</jump>
+   <asset>Devereau's Holds</asset>
+   <asset>Wai</asset>
+  </sys>
+ </specific>
+</outfit>

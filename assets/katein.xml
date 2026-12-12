@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="Ka'Tein">
+ <pos>
+  <x>2709.067960</x>
+  <y>-3556.454147</y>
+ </pos>
+ <GFX>
+  <space>Station-009-Outpost.png</space>
+  <exterior>forest2.png</exterior>
+ </GFX>
+ <general>
+  <class>A</class>
+  <population>250000</population>
+  <hide>0.250000</hide>
+  <services>
+   <land/>
+   <refuel/>
+   <bar/>
+   <missions/>
+   <commodity/>
+   <outfits/>
+   <shipyard/>
+  </services>
+  <description>(null)</description>
+  <bar>(null)</bar>
+ </general>
+</asset>

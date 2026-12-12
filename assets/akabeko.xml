@@ -8,11 +8,27 @@
   <space>G01.png</space>
   <exterior>desertic2.png</exterior>
  </GFX>
+ <presence>
+  <faction>Ashioto Cluster</faction>
+  <value>50.000000</value>
+  <range>1</range>
+ </presence>
  <general>
   <class>A</class>
-  <population>0</population>
+  <population>8000</population>
   <hide>0.250000</hide>
-  <services/>
+  <services>
+   <land/>
+   <refuel/>
+   <bar/>
+   <missions/>
+   <commodity/>
+   <outfits/>
+   <shipyard/>
+  </services>
+  <commodities/>
+  <description>Apart Ashioto itself, there is very few settled planets on the Ashioto Cluster, due to the troubled history of the sector. Thus, Akabeko is one of the rare other inhabited planets. But if this settlement trace back to the discovery of Ashioto, it is now not very populated, with only some thousands of souls living in its domes. Akabeko is indeed a harsh planet for Humans, and there is a legend telling that strange thing happened here...</description>
+  <bar>Locals, mainly scientists and geofarmers telling eerie tales to visitors. </bar>
  </general>
  <tech>
   <item>All Ships</item>

@@ -6,7 +6,7 @@
  </pos>
  <GFX>
   <space>M00.png</space>
-  <exterior>Outpost-Halisht-001-Base.png</exterior>
+  <exterior>aquatic3.png</exterior>
  </GFX>
  <presence>
   <faction>Red Quadrant League</faction>
@@ -27,8 +27,8 @@
    <shipyard/>
   </services>
   <commodities/>
-  <description>(null)</description>
-  <bar>(null)</bar>
+  <description>Shallow Reef is a watery planet, with no real continents. Nearly all its landmass seems to be the results of coral-lifeforms, who gives slowly form to reef-islands.  </description>
+  <bar>Puppeteers running with their bearers on the tideland or swimming in the eerie lagoons of Shallow Reef.</bar>
  </general>
  <tech>
   <item>All Ships</item>

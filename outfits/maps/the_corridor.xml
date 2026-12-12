@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="The Corridor">
+ <general>
+  <mass>0</mass>
+  <price>1000</price>
+  <description>This stream of jumps joins Rith and Pupeteer Spheres, mainly from Irilia on the rith side and the Thirteen Planets League in pupeteer space.</description>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="TPL 0170">
+   <jump>TPL 0171</jump>
+  </sys>
+  <sys name="TPL 0171">
+   <jump>TPL 0170</jump>
+   <jump>TPL 0173</jump>
+  </sys>
+  <sys name="TPL 0173">
+   <jump>TPL 0171</jump>
+   <jump>TPL 0182</jump>
+  </sys>
+  <sys name="TPL 0182">
+   <jump>TPL 0173</jump>
+   <jump>TPL 0183</jump>
+   <jump>TPL 0185</jump>
+  </sys>
+  <sys name="TPL 0185">
+   <jump>TPL 0182</jump>
+   <jump>TPL 0183</jump>
+  </sys>
+  <sys name="TPL 0183">
+   <jump>TPL 0182</jump>
+   <jump>TPL 0185</jump>
+   <jump>TPL-Iri - 1 - 1</jump>
+  </sys>
+  <sys name="TPL-Iri - 1 - 1">
+   <jump>Iri 0119</jump>
+   <jump>TPL 0183</jump>
+   <jump>The Corridor</jump>
+  </sys>
+  <sys name="The Corridor">
+   <jump>Lone Star</jump>
+   <jump>TPL-Iri - 1 - 1</jump>
+   <asset>The Corridor</asset>
+   <asset>The Protector</asset>
+  </sys>
+  <sys name="Iri 0119">
+   <jump>Iri 0213</jump>
+   <jump>Iri 0244</jump>
+   <jump>TPL-Iri - 1 - 1</jump>
+  </sys>
+  <sys name="Iri 0244">
+   <jump>Iri 0119</jump>
+   <jump>Kerloth</jump>
+  </sys>
+  <sys name="Erdil-1">
+   <jump>Irm 0053</jump>
+   <asset>Alarane</asset>
+   <asset>Erdil-1</asset>
+  </sys>
+  <sys name="Irm 0053">
+   <jump>Erdil-1</jump>
+   <jump>Kaledil</jump>
+  </sys>
+  <sys name="Irilia-16">
+   <jump>Iri 0209</jump>
+   <asset>Irilia-16</asset>
+  </sys>
+  <sys name="Iri 0209">
+   <jump>Iri 0210</jump>
+   <jump>Irilia-16</jump>
+  </sys>
+  <sys name="Iri 0210">
+   <jump>Iri 0209</jump>
+   <jump>Iri 0212</jump>
+  </sys>
+  <sys name="Iri 0212">
+   <jump>Iri 0210</jump>
+   <jump>Iri 0213</jump>
+  </sys>
+  <sys name="Iri 0213">
+   <jump>Iri 0119</jump>
+   <jump>Iri 0212</jump>
+  </sys>
+  <sys name="KR-TPL-IS - 1 - 3">
+   <jump>Lone Star</jump>
+   <jump>TPL 0043</jump>
+  </sys>
+  <sys name="Talking Waves">
+   <jump>TPL 0041</jump>
+   <asset>Talking Waves</asset>
+  </sys>
+  <sys name="TPL 0041">
+   <jump>TPL 0043</jump>
+   <jump>Talking Waves</jump>
+  </sys>
+  <sys name="TPL 0043">
+   <jump>KR-TPL-IS - 1 - 3</jump>
+   <jump>TPL 0041</jump>
+   <jump>TPL 0063</jump>
+  </sys>
+  <sys name="Kerloth">
+   <jump>Iri 0244</jump>
+   <jump>Therdil</jump>
+   <asset>Heth</asset>
+   <asset>Heth no Dirnae</asset>
+   <asset>Kerloth Transfer Station</asset>
+  </sys>
+  <sys name="TPL 0063">
+   <jump>TPL 0043</jump>
+   <jump>TPL 0064</jump>
+  </sys>
+  <sys name="TPL 0064">
+   <jump>Flow of Life</jump>
+   <jump>TPL 0063</jump>
+  </sys>
+  <sys name="Flow of Life">
+   <jump>TPL 0064</jump>
+   <asset>Flow of Life</asset>
+  </sys>
+  <sys name="Hathildrom">
+   <asset>Hathil</asset>
+   <asset>Sohath</asset>
+  </sys>
+  <sys name="Lone Star">
+   <jump>KR-TPL-IS - 1 - 3</jump>
+   <jump>Lonely Way</jump>
+   <jump>The Corridor</jump>
+   <asset>Lone Star</asset>
+  </sys>
+  <sys name="Lonely Way">
+   <jump>Icefall</jump>
+   <jump>Lone Star</jump>
+  </sys>
+  <sys name="Icefall">
+   <jump>Lonely Way</jump>
+   <asset>Ice Piercer</asset>
+   <asset>Waterfall Deep  </asset>
+  </sys>
+  <sys name="Kaledil">
+   <jump>Irm 0053</jump>
+   <jump>Thim Kaledil</jump>
+   <asset>Kaledil Tradeport</asset>
+   <asset>Onagg</asset>
+   <asset>Uadskun ud Kaledil</asset>
+  </sys>
+  <sys name="Thim Kaledil">
+   <jump>Kaledil</jump>
+   <jump>Tavv'tembu</jump>
+  </sys>
+  <sys name="Tavv'tembu">
+   <jump>Thim Kaledil</jump>
+   <jump>Thim Tembu</jump>
+   <asset>Ghalem</asset>
+   <asset>Ramoth</asset>
+   <asset>Tavv'tembu Border Station</asset>
+  </sys>
+  <sys name="Thim Tembu">
+   <jump>Tavv'tembu</jump>
+   <jump>Therdil</jump>
+  </sys>
+  <sys name="Therdil">
+   <jump>Kerloth</jump>
+   <jump>Thim Tembu</jump>
+  </sys>
+ </specific>
+</outfit>

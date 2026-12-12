@@ -27,8 +27,9 @@
    <shipyard/>
   </services>
   <commodities/>
-  <description>(null)</description>
-  <bar>(null)</bar>
+  <description>Tshiaa'Han was the second planet of Esshin systems to be Tshiaa'rshformed. This complex process took longer than on Tshiaa'Shaan. Now, although still a little cold, this planet is perfectly liveable for Sshaads, and thanks to ist active geothermy, house millions of danebs. 
+Contrary to Tshiaa'rsh, the planet is still under Baartish's masters juridiction, leading to some social tension between the differenst worlds of Esshin.</description>
+  <bar>Locals Sshaads relaxing in sulfurous thermal bathes, and sunbathing in the the blue sands of the planet.</bar>
  </general>
  <tech>
   <item>All Ships</item>

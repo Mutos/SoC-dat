@@ -8,201 +8,362 @@
  </general>
  <specific type="map">
   <sys name="Elnat">
-   <jump>CS 0052</jump>
    <jump>CS 0054</jump>
-   <jump>CS 0055</jump>
+   <jump>O'Shaa</jump>
+   <jump>Raam'Lik</jump>
    <asset>Elnat</asset>
    <asset>Elnat Relay</asset>
   </sys>
   <sys name="Eeraniinal">
-   <jump>CS 0050</jump>
-   <jump>CS 0052</jump>
+   <jump>Aareli</jump>
+   <jump>At'ma</jump>
+   <jump>El'Aaerin</jump>
+   <jump>Raam'Lik</jump>
    <asset>Eeraniinal Border Station</asset>
   </sys>
   <sys name="Lalerin">
-   <jump>CS 0045</jump>
-   <jump>CS 0048</jump>
    <jump>CS 0049</jump>
+   <jump>Ka'Alai</jump>
+   <jump>Rim'Seii</jump>
+   <asset>Gro'Lor</asset>
    <asset>Ishaal</asset>
    <asset>Lalerin</asset>
   </sys>
-  <sys name="Doors of Lalerin">
-   <jump>CS 0045</jump>
-   <jump>CS 0046</jump>
-   <asset>Doors of Lalerin</asset>
-   <asset>Lalerin Border Station</asset>
-  </sys>
   <sys name="Ssaalin">
    <jump>CS 0024</jump>
-   <jump>CS 0027</jump>
+   <jump>Shaa'peliin</jump>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
   </sys>
-  <sys name="Ren'sh">
-   <jump>CS 0002</jump>
-   <jump>CS 0005</jump>
+  <sys name="Ren'shiin">
+   <jump>Iia'Pliin</jump>
+   <jump>Ioo'Iiat</jump>
+   <asset>Reedal Ebii Trading Station</asset>
    <asset>Ren'sh</asset>
    <asset>Traanil</asset>
   </sys>
-  <sys name="Alshiinal">
-   <jump>CS 0002</jump>
-   <jump>CS 0003</jump>
-   <jump>CS 0017</jump>
-   <asset>Alshiinal Border Station</asset>
-   <asset>Asteroids Cluster 001696</asset>
-   <asset>Asteroids Cluster 185358</asset>
-   <asset>Asteroids Cluster 670816</asset>
-  </sys>
-  <sys name="CS 0005">
-   <jump>CS 0003</jump>
-   <jump>CS 0004</jump>
-   <jump>Ren'sh</jump>
-  </sys>
-  <sys name="CS 0003">
-   <jump>Alshiinal</jump>
-   <jump>CS 0005</jump>
-  </sys>
-  <sys name="CS 0002">
-   <jump>Alshiinal</jump>
-   <jump>Ren'sh</jump>
-  </sys>
-  <sys name="CS 0004">
-   <jump>CS 0005</jump>
-   <jump>CS 0010</jump>
-  </sys>
   <sys name="CS 0010">
-   <jump>CS 0004</jump>
+   <jump>CS 0015</jump>
+   <jump>Tee'niak</jump>
   </sys>
   <sys name="CS 0016">
+   <jump>CS 0015</jump>
    <jump>CS 0047</jump>
+   <jump>Sa'r-Ar'tliin</jump>
   </sys>
   <sys name="CS 0047">
    <jump>CS 0016</jump>
    <jump>CS 0046</jump>
   </sys>
   <sys name="CS 0046">
-   <jump>CS 0045</jump>
    <jump>CS 0047</jump>
-   <jump>Doors of Lalerin</jump>
-  </sys>
-  <sys name="CS 0045">
-   <jump>CS 0046</jump>
-   <jump>Doors of Lalerin</jump>
-   <jump>Lalerin</jump>
+   <jump>Ka'Alai</jump>
+   <jump>Tsaahm es Lalerin</jump>
   </sys>
   <sys name="CS 0054">
-   <jump>CS 0040</jump>
+   <jump>At'Shoem</jump>
    <jump>CS 0049</jump>
    <jump>Elnat</jump>
   </sys>
   <sys name="CS 0049">
-   <jump>CS 0040</jump>
+   <jump>At'Shoem</jump>
    <jump>CS 0054</jump>
    <jump>Lalerin</jump>
-  </sys>
-  <sys name="CS 0048">
-   <jump>CS 0029</jump>
-   <jump>Lalerin</jump>
-  </sys>
-  <sys name="CS 0029">
-   <jump>CS 0028</jump>
-   <jump>CS 0040</jump>
-   <jump>CS 0048</jump>
-  </sys>
-  <sys name="CS 0028">
-   <jump>CS 0027</jump>
-   <jump>CS 0029</jump>
-  </sys>
-  <sys name="CS 0027">
-   <jump>CS 0028</jump>
-   <jump>Ssaalin</jump>
-  </sys>
-  <sys name="CS 0040">
-   <jump>CS 0029</jump>
-   <jump>CS 0049</jump>
-   <jump>CS 0054</jump>
-  </sys>
-  <sys name="CS 0055">
-   <jump>CS 0036</jump>
-   <jump>Elnat</jump>
   </sys>
   <sys name="CS 0036">
    <jump>CS 0035</jump>
-   <jump>CS 0055</jump>
+   <jump>O'Shaa</jump>
   </sys>
   <sys name="CS 0035">
-   <jump>CS 0033</jump>
    <jump>CS 0036</jump>
-  </sys>
-  <sys name="CS 0033">
-   <jump>CS 0032</jump>
-   <jump>CS 0035</jump>
-  </sys>
-  <sys name="CS 0032">
-   <jump>CS 0030</jump>
-   <jump>CS 0033</jump>
+   <jump>Ee'A</jump>
   </sys>
   <sys name="CS 0030">
    <jump>CS 0025</jump>
-   <jump>CS 0032</jump>
+   <jump>CS 0031</jump>
+   <jump>Oslem</jump>
   </sys>
   <sys name="CS 0025">
    <jump>CS 0024</jump>
    <jump>CS 0030</jump>
   </sys>
   <sys name="CS 0024">
-   <jump>CS 0022</jump>
    <jump>CS 0025</jump>
+   <jump>Rli'eetl</jump>
    <jump>Ssaalin</jump>
   </sys>
-  <sys name="CS 0017">
-   <jump>Alshiinal</jump>
-   <jump>CS 0008</jump>
-  </sys>
-  <sys name="CS 0008">
-   <jump>CS 0017</jump>
-   <jump>CS 0018</jump>
-  </sys>
-  <sys name="CS 0018">
-   <jump>CS 0008</jump>
-   <jump>CS 0020</jump>
-  </sys>
-  <sys name="CS 0020">
-   <jump>CS 0018</jump>
-   <jump>CS 0021</jump>
-  </sys>
   <sys name="CS 0021">
-   <jump>CS 0020</jump>
-   <jump>CS 0022</jump>
+   <jump>Rli'eetl</jump>
+   <jump>Stii'eenssh</jump>
   </sys>
-  <sys name="CS 0022">
+  <sys name="CS 0042">
+   <jump>CS 0043</jump>
+   <jump>Rli'eetl</jump>
+  </sys>
+  <sys name="CS 0023">
+   <jump>CS 0043</jump>
+   <jump>Rli'eetl</jump>
+  </sys>
+  <sys name="CS 0043">
+   <jump>CS 0023</jump>
+   <jump>CS 0042</jump>
+   <jump>CS 0057</jump>
+  </sys>
+  <sys name="O'Shaa">
+   <jump>CS 0036</jump>
+   <jump>Elnat</jump>
+   <asset>Kao'Shaa</asset>
+   <asset>Ol'Amash</asset>
+   <asset>Ol'al</asset>
+   <asset>Shaa'Dan</asset>
+   <asset>Shaa'Sson</asset>
+  </sys>
+  <sys name="El'Aaerin">
+   <jump>Eeraniinal</jump>
+   <jump>Ioh'Sen</jump>
+   <jump>To'Tol</jump>
+  </sys>
+  <sys name="To'Tol">
+   <jump>CS 0031</jump>
+   <jump>El'Aaerin</jump>
+   <jump>Ioh'Sen</jump>
+  </sys>
+  <sys name="CS 0031">
+   <jump>CS 0030</jump>
+   <jump>Ee'A</jump>
+   <jump>To'Tol</jump>
+  </sys>
+  <sys name="Ioh'Sen">
+   <jump>CS 0057</jump>
+   <jump>El'Aaerin</jump>
+   <jump>To'Tol</jump>
+  </sys>
+  <sys name="CS 0057">
+   <jump>CS 0043</jump>
+   <jump>Ioh'Sen</jump>
+  </sys>
+  <sys name="Stii'eenssh">
+   <jump>CS 0021</jump>
+   <jump>Oto'lk</jump>
+  </sys>
+  <sys name="Oto'lk">
+   <jump>Nii'miak</jump>
+   <jump>Shaeaku'</jump>
+   <jump>Stii'eenssh</jump>
+  </sys>
+  <sys name="Nii'miak">
+   <jump>Art'ig</jump>
+   <jump>Oto'lk</jump>
+   <jump>Yam'Iiat</jump>
+  </sys>
+  <sys name="Shaeaku'">
+   <jump>'Ha'Rto'ash</jump>
+   <jump>Oto'lk</jump>
+   <asset>Ol'Gash</asset>
+  </sys>
+  <sys name="'Ha'Rto'ash">
+   <jump>Dhreb</jump>
+   <jump>Shaeaku'</jump>
+   <asset>Hey'ett</asset>
+   <asset>Kin'ett</asset>
+   <asset>Koh'alish</asset>
+   <asset>Rumett'</asset>
+   <asset>Sperah</asset>
+  </sys>
+  <sys name="Dhreb">
+   <jump>'Ha'Rto'ash</jump>
+   <jump>Shaeb</jump>
+   <jump>Yaheb</jump>
+   <asset>Aquarelle</asset>
+   <asset>Claire</asset>
+   <asset>Ecume</asset>
+   <asset>Obscure</asset>
+   <asset>Tempera</asset>
+  </sys>
+  <sys name="Shaeb">
+   <jump>Arama</jump>
+   <jump>Dhreb</jump>
+  </sys>
+  <sys name="Yaheb">
+   <jump>Arama</jump>
+   <jump>Dhreb</jump>
+  </sys>
+  <sys name="Arama">
+   <jump>Shaeb</jump>
+   <jump>Yaheb</jump>
+   <asset>Blue Water</asset>
+   <asset>Bone Pearl</asset>
+   <asset>Eer'TsaahM-2</asset>
+   <asset>Garden's Wall</asset>
+   <asset>Hyena Pup</asset>
+   <asset>Jade</asset>
+   <asset>Jasp</asset>
+   <asset>Mim'Sa</asset>
+   <asset>Moonless</asset>
+   <asset>Onyx</asset>
+   <asset>Rhombus-1</asset>
+   <asset>Rhombus-2</asset>
+   <asset>The Watcher</asset>
+  </sys>
+  <sys name="Alsh'iiom">
+   <jump>Art'ig</jump>
+   <jump>Ioo'Iiat</jump>
+   <jump>Kar'am</jump>
+   <asset>Alshiinal Border Station</asset>
+  </sys>
+  <sys name="Tee'niak">
+   <jump>CS 0010</jump>
+   <jump>Iia'Pliin</jump>
+   <jump>Yam'Iiat</jump>
+  </sys>
+  <sys name="CS 0015">
+   <jump>CS 0010</jump>
+   <jump>CS 0016</jump>
+   <jump>Sa'r-Ar'tliin</jump>
+  </sys>
+  <sys name="Shae'n">
+   <jump>CS 0012</jump>
+   <jump>Yam'Iiat</jump>
+   <asset>Irshinaal</asset>
+   <asset>Osh'En</asset>
+  </sys>
+  <sys name="CS 0012">
+   <jump>CS 0013</jump>
+   <jump>Shae'n</jump>
+  </sys>
+  <sys name="CS 0013">
+   <jump>CS 0012</jump>
+   <jump>Sa'r-Ar'tliin</jump>
+   <jump>Yo'Ardsh</jump>
+  </sys>
+  <sys name="Yo'Ardsh">
+   <jump>CS 0013</jump>
+   <jump>Seii'yeel</jump>
+   <jump>Shaa'peliin</jump>
+  </sys>
+  <sys name="Shaa'peliin">
+   <jump>Ssaalin</jump>
+   <jump>Yo'Ardsh</jump>
+  </sys>
+  <sys name="Seii'yeel">
+   <jump>At'Shoem</jump>
+   <jump>Rim'Seii</jump>
+   <jump>Yo'Ardsh</jump>
+  </sys>
+  <sys name="Rim'Seii">
+   <jump>Lalerin</jump>
+   <jump>Seii'yeel</jump>
+  </sys>
+  <sys name="Tsaahm es Lalerin">
+   <jump>CS 0046</jump>
+   <jump>Ka'Alai</jump>
+   <asset>Aniinal</asset>
+   <asset>Doors of Lalerin Station</asset>
+   <asset>E'zral</asset>
+   <asset>NehS Tsaahm</asset>
+   <asset>Ram'az</asset>
+  </sys>
+  <sys name="Ka'Alai">
+   <jump>CS 0046</jump>
+   <jump>Lalerin</jump>
+   <jump>Tsaahm es Lalerin</jump>
+  </sys>
+  <sys name="Raam'Lik">
+   <jump>Aareli</jump>
+   <jump>Eeraniinal</jump>
+   <jump>Elnat</jump>
+  </sys>
+  <sys name="Aareli">
+   <jump>Eeraniinal</jump>
+   <jump>Eltth-Ssaan</jump>
+   <jump>Raam'Lik</jump>
+   <asset>Black Rose</asset>
+   <asset>Eb'Aareli</asset>
+   <asset>Thim Aareli</asset>
+  </sys>
+  <sys name="Eltth-Ssaan">
+   <jump>Aareli</jump>
+   <asset>Attei</asset>
+   <asset>Doub'n</asset>
+   <asset>Eltth</asset>
+   <asset>Lughur</asset>
+   <asset>Nana'k</asset>
+   <asset>Nonetti</asset>
+   <asset>Os'ma</asset>
+   <asset>Ot'tei</asset>
+   <asset>Shaii</asset>
+   <asset>Ssaan</asset>
+  </sys>
+  <sys name="Miners' Crossroad">
+   <jump>At'ma</jump>
+   <asset>Ariisha Elsaii</asset>
+   <asset>Candlelight</asset>
+  </sys>
+  <sys name="At'ma">
+   <jump>Eeraniinal</jump>
+   <jump>Miners' Crossroad</jump>
+  </sys>
+  <sys name="Rli'eetl">
    <jump>CS 0021</jump>
    <jump>CS 0023</jump>
    <jump>CS 0024</jump>
    <jump>CS 0042</jump>
   </sys>
-  <sys name="CS 0042">
-   <jump>CS 0022</jump>
-   <jump>CS 0043</jump>
+  <sys name="Oslem">
+   <jump>CS 0030</jump>
+   <jump>Ee'A</jump>
+   <asset>Laok'At</asset>
   </sys>
-  <sys name="CS 0023">
-   <jump>CS 0022</jump>
-   <jump>CS 0043</jump>
+  <sys name="Ee'A">
+   <jump>CS 0031</jump>
+   <jump>CS 0034</jump>
+   <jump>CS 0035</jump>
+   <jump>Oslem</jump>
+   <asset>Ee'A Ebii</asset>
+   <asset>Tal'ia</asset>
   </sys>
-  <sys name="CS 0043">
-   <jump>CS 0023</jump>
-   <jump>CS 0042</jump>
+  <sys name="CS 0034">
+   <jump>CS 0039</jump>
+   <jump>Ee'A</jump>
   </sys>
-  <sys name="CS 0050">
-   <jump>CS 0037</jump>
-   <jump>Eeraniinal</jump>
+  <sys name="CS 0039">
+   <jump>At'Shoem</jump>
+   <jump>CS 0034</jump>
   </sys>
-  <sys name="CS 0037">
-   <jump>CS 0050</jump>
+  <sys name="At'Shoem">
+   <jump>CS 0039</jump>
+   <jump>CS 0049</jump>
+   <jump>CS 0054</jump>
+   <jump>Seii'yeel</jump>
+   <asset>Grii'Mun</asset>
   </sys>
-  <sys name="CS 0052">
-   <jump>Eeraniinal</jump>
-   <jump>Elnat</jump>
+  <sys name="Art'ig">
+   <jump>Alsh'iiom</jump>
+   <jump>Nii'miak</jump>
+  </sys>
+  <sys name="Yam'Iiat">
+   <jump>Nii'miak</jump>
+   <jump>Shae'n</jump>
+   <jump>Tee'niak</jump>
+  </sys>
+  <sys name="Kar'am">
+   <jump>Alsh'iiom</jump>
+   <jump>Iia'Pliin</jump>
+  </sys>
+  <sys name="Ioo'Iiat">
+   <jump>Alsh'iiom</jump>
+   <jump>Ren'shiin</jump>
+  </sys>
+  <sys name="Iia'Pliin">
+   <jump>Kar'am</jump>
+   <jump>Ren'shiin</jump>
+   <jump>Tee'niak</jump>
+  </sys>
+  <sys name="Sa'r-Ar'tliin">
+   <jump>CS 0013</jump>
+   <jump>CS 0015</jump>
+   <jump>CS 0016</jump>
+   <asset>Dem'yut</asset>
   </sys>
  </specific>
 </outfit>

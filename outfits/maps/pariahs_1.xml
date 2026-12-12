@@ -7,33 +7,25 @@
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
-  <sys name="Tshiaa'rint">
-   <jump>BI 0106</jump>
-   <asset>Tshiaa'rint</asset>
-  </sys>
   <sys name="Shoosoln">
-   <jump>BI 0075</jump>
-   <jump>BI 0105</jump>
+   <jump>Ak'etl</jump>
+   <jump>Ri'shet</jump>
    <asset>Hraasrnor</asset>
    <asset>Oliirth</asset>
    <asset>Shoosoln</asset>
   </sys>
-  <sys name="Esshiin">
-   <jump>BI 0078</jump>
-   <jump>BI 0081</jump>
-   <asset>Tshiaa'rsh</asset>
-  </sys>
   <sys name="Baartish">
-   <jump>BI 0023</jump>
-   <jump>BI 0025</jump>
+   <jump>Giu'tlak</jump>
+   <jump>K'Shalalin</jump>
    <asset>Baartish</asset>
+   <asset>Eris'Snell</asset>
    <asset>Eshiil-Inaal</asset>
    <asset>Irselissh</asset>
    <asset>Tshonaal</asset>
   </sys>
   <sys name="Arcadia">
-   <jump>PT 0020</jump>
    <jump>PT 0028</jump>
+   <jump>Qoppa</jump>
    <asset>Arcadia</asset>
   </sys>
   <sys name="Gamma 8">
@@ -44,122 +36,41 @@
    <asset>Gamma World</asset>
   </sys>
   <sys name="Gl 250 A">
-   <jump>HnH-Gam - 1 - 2</jump>
-   <jump>HnH-SC - 1 - 1</jump>
+   <jump>Aoi Nami</jump>
+   <jump>Shadow's Path</jump>
    <asset>Cerberus Fortress</asset>
   </sys>
   <sys name="Shadow Grave">
    <jump>Al-Wahid's Bluff</jump>
-   <jump>HnH-SC - 1 - 1</jump>
-   <asset>Asteroids Cluster 086411</asset>
-   <asset>Asteroids Cluster 087545</asset>
-   <asset>Asteroids Cluster 154454</asset>
-   <asset>Asteroids Cluster 287623</asset>
-   <asset>Asteroids Cluster 457888</asset>
-   <asset>Asteroids Cluster 466578</asset>
-   <asset>Asteroids Cluster 487654</asset>
-   <asset>Asteroids Cluster 642781</asset>
-   <asset>Asteroids Cluster 804508</asset>
-   <asset>Asteroids Cluster 873140</asset>
-   <asset>Asteroids Cluster 987130</asset>
+   <jump>Shadow's Path</jump>
    <asset>Freeport 3</asset>
    <asset>Shadow Grave</asset>
   </sys>
   <sys name="Shadow Grave">
    <jump>Al-Wahid's Bluff</jump>
-   <jump>HnH-SC - 1 - 1</jump>
-   <asset>Asteroids Cluster 086411</asset>
-   <asset>Asteroids Cluster 087545</asset>
-   <asset>Asteroids Cluster 154454</asset>
-   <asset>Asteroids Cluster 287623</asset>
-   <asset>Asteroids Cluster 457888</asset>
-   <asset>Asteroids Cluster 466578</asset>
-   <asset>Asteroids Cluster 487654</asset>
-   <asset>Asteroids Cluster 642781</asset>
-   <asset>Asteroids Cluster 804508</asset>
-   <asset>Asteroids Cluster 873140</asset>
-   <asset>Asteroids Cluster 987130</asset>
+   <jump>Shadow's Path</jump>
    <asset>Freeport 3</asset>
    <asset>Shadow Grave</asset>
   </sys>
-  <sys name="BI 0106">
-   <jump>BI 0105</jump>
-   <jump>Tshiaa'rint</jump>
-  </sys>
-  <sys name="BI 0105">
-   <jump>BI 0106</jump>
-   <jump>Shoosoln</jump>
-  </sys>
-  <sys name="BI 0075">
-   <jump>BI 0074</jump>
-   <jump>Shoosoln</jump>
-  </sys>
-  <sys name="BI 0074">
-   <jump>BI 0075</jump>
-   <jump>BI 0082</jump>
-  </sys>
   <sys name="BI 0082">
-   <jump>BI 0074</jump>
-   <jump>BI 0081</jump>
-  </sys>
-  <sys name="BI 0081">
-   <jump>BI 0078</jump>
-   <jump>BI 0082</jump>
-   <jump>Esshiin</jump>
-  </sys>
-  <sys name="BI 0078">
-   <jump>BI 0028</jump>
-   <jump>BI 0081</jump>
-   <jump>Esshiin</jump>
-  </sys>
-  <sys name="BI 0028">
-   <jump>BI 0023</jump>
-   <jump>BI 0078</jump>
-  </sys>
-  <sys name="BI 0023">
-   <jump>BI 0028</jump>
-   <jump>Baartish</jump>
-  </sys>
-  <sys name="BI-PT - 1 - 1">
-   <jump>Neu Hamburg</jump>
-   <jump>Nolaas</jump>
-  </sys>
-  <sys name="Bi 0019">
-   <jump>BI 0025</jump>
-   <jump>Nolaas</jump>
-  </sys>
-  <sys name="BI 0025">
-   <jump>Baartish</jump>
-   <jump>Bi 0019</jump>
+   <jump>Eshii-Laliin</jump>
+   <jump>Ram'Rit</jump>
   </sys>
   <sys name="PT 0041">
    <jump>Neu Hamburg</jump>
    <jump>PT 0031</jump>
   </sys>
   <sys name="PT 0031">
-   <jump>PT 0024</jump>
    <jump>PT 0041</jump>
-  </sys>
-  <sys name="PT 0024">
-   <jump>PT 0022</jump>
-   <jump>PT 0031</jump>
-   <asset>Asteroids Cluster 476219</asset>
-   <asset>Asteroids Cluster 587210</asset>
-   <asset>Asteroids Cluster 820176</asset>
-   <asset>Furnace</asset>
-   <asset>Hell's Kitchen Outpost</asset>
+   <jump>Purple Grill</jump>
   </sys>
   <sys name="PT 0022">
    <jump>PT 0021</jump>
-   <jump>PT 0024</jump>
+   <jump>Purple Grill</jump>
   </sys>
   <sys name="PT 0021">
-   <jump>PT 0020</jump>
    <jump>PT 0022</jump>
-  </sys>
-  <sys name="PT 0020">
-   <jump>Arcadia</jump>
-   <jump>PT 0021</jump>
+   <jump>Qoppa</jump>
   </sys>
   <sys name="PT 0028">
    <jump>Arcadia</jump>
@@ -195,25 +106,7 @@
   </sys>
   <sys name="Gamma 3">
    <jump>Gamma 8</jump>
-   <jump>HnH-Gam - 1 - 1</jump>
-  </sys>
-  <sys name="HnH-Gam - 1 - 1">
-   <jump>Gamma 3</jump>
-   <jump>HnH-Gam - 1 - 2</jump>
-  </sys>
-  <sys name="HnH-Gam - 1 - 2">
-   <jump>Gl 250 A</jump>
-   <jump>HnH-Gam - 1 - 1</jump>
-   <asset>Asteroids Cluster 422363</asset>
-   <asset>Asteroids Cluster 468500</asset>
-   <asset>Asteroids Cluster 600531</asset>
-   <asset>Asteroids Cluster 722501</asset>
-   <asset>Asteroids Cluster 735168</asset>
-   <asset>Asteroids Cluster 934794</asset>
-  </sys>
-  <sys name="HnH-SC - 1 - 1">
-   <jump>Gl 250 A</jump>
-   <jump>Shadow Grave</jump>
+   <jump>Kujira no Sangosho</jump>
   </sys>
   <sys name="SC 0003">
    <jump>SC 0004</jump>
@@ -221,131 +114,196 @@
   </sys>
   <sys name="SC 0004">
    <jump>SC 0003</jump>
-   <jump>SC 0007</jump>
-  </sys>
-  <sys name="SC 0007">
-   <jump>SC 0004</jump>
-   <jump>SC 0009</jump>
-  </sys>
-  <sys name="SC 0009">
-   <jump>Edge</jump>
-   <jump>SC 0007</jump>
+   <jump>Te'Kand</jump>
   </sys>
   <sys name="RQL 0044">
    <jump>Edge</jump>
-   <jump>RQL 0041</jump>
-  </sys>
-  <sys name="RQL 0041">
-   <jump>CS-TPL-TQL - 1 - 2</jump>
-   <jump>RQL 0044</jump>
-   <asset>Asteroids Cluster 158970</asset>
-   <asset>Asteroids Cluster 298921</asset>
-   <asset>Asteroids Cluster 303172</asset>
-   <asset>Asteroids Cluster 306378</asset>
-   <asset>Asteroids Cluster 474433</asset>
-   <asset>Asteroids Cluster 531526</asset>
-   <asset>Asteroids Cluster 535144</asset>
-   <asset>Asteroids Cluster 585337</asset>
-   <asset>Asteroids Cluster 643332</asset>
-   <asset>Asteroids Cluster 755768</asset>
-   <asset>Asteroids Cluster 770592</asset>
-   <asset>Asteroids Cluster 859251</asset>
-   <asset>Asteroids Cluster 968726</asset>
-   <asset>Asteroids Cluster 996884</asset>
-   <asset>Savage Lands Border Station</asset>
+   <jump>Savage Lands</jump>
   </sys>
   <sys name="CS-TPL-TQL - 1 - 2">
-   <jump>Ind 0004</jump>
-   <jump>RQL 0041</jump>
+   <jump>O'A-Ik'Ti</jump>
+   <jump>Savage Lands</jump>
   </sys>
-  <sys name="Ind 0004">
-   <jump>CS-TPL-TQL - 1 - 2</jump>
-   <jump>Eshii-K'tin</jump>
-  </sys>
-  <sys name="Ind 0007"/>
   <sys name="Eshii-K'tin">
-   <jump>Ind 0004</jump>
-   <jump>KC-CS - 1 - 3</jump>
-   <asset>Asteroids Cluster 286755</asset>
-   <asset>Asteroids Cluster 515382</asset>
-   <asset>Asteroids Cluster 635869</asset>
-   <asset>Asteroids Cluster 725317</asset>
-   <asset>Asteroids Cluster 747433</asset>
-   <asset>Asteroids Cluster 821909</asset>
-   <asset>Asteroids Cluster 932316</asset>
-   <asset>Asteroids Cluster 999041</asset>
-   <asset>Giant</asset>
+   <jump>Kiish-Kel</jump>
+   <jump>O'A-Ik'Ti</jump>
+   <asset>G'Int</asset>
    <asset>K'tin Trade Center</asset>
   </sys>
   <sys name="Eeraniinal">
-   <jump>KC-CS - 1 - 2</jump>
+   <jump>K'Armin</jump>
    <asset>Eeraniinal Border Station</asset>
-  </sys>
-  <sys name="KC-CS - 1 - 2">
-   <jump>Eeraniinal</jump>
-   <jump>KC-CS - 1 - 3</jump>
-  </sys>
-  <sys name="KC-CS - 1 - 3">
-   <jump>Eshii-K'tin</jump>
-   <jump>KC-CS - 1 - 2</jump>
   </sys>
   <sys name="Brinn">
    <jump>Gamma 11</jump>
    <jump>PT 0063</jump>
-   <asset>Asteroids Cluster 156457</asset>
-   <asset>Asteroids Cluster 410955</asset>
-   <asset>Asteroids Cluster 573745</asset>
-   <asset>Asteroids Cluster 645525</asset>
-   <asset>Asteroids Cluster 892542</asset>
    <asset>Brinn Border Station</asset>
   </sys>
   <sys name="Edge">
    <jump>RQL 0044</jump>
-   <jump>SC 0009</jump>
-   <asset>Asteroids Cluster 134767</asset>
-   <asset>Asteroids Cluster 311495</asset>
-   <asset>Asteroids Cluster 401076</asset>
-   <asset>Asteroids Cluster 402506</asset>
-   <asset>Asteroids Cluster 539742</asset>
-   <asset>Asteroids Cluster 541504</asset>
-   <asset>Asteroids Cluster 687418</asset>
-   <asset>Asteroids Cluster 734821</asset>
-   <asset>Asteroids Cluster 834809</asset>
-   <asset>Asteroids Cluster 872101</asset>
-   <asset>Asteroids Cluster 992192</asset>
+   <jump>Thousand Fathoms</jump>
    <asset>Edge</asset>
-   <asset>Edge Border Station</asset>
+   <asset>Edge-1 Border Station</asset>
    <asset>K'Talth</asset>
   </sys>
   <sys name="Shadow">
    <jump>Al-Wahid's Bluff</jump>
    <jump>SC 0003</jump>
-   <asset>Asteroids Cluster 256554</asset>
-   <asset>Asteroids Cluster 548788</asset>
    <asset>Shadow Base</asset>
   </sys>
   <sys name="Al-Wahid's Bluff">
    <jump>Shadow</jump>
    <jump>Shadow Grave</jump>
-   <asset>Asteroids Cluster 225487</asset>
-   <asset>Asteroids Cluster 645457</asset>
    <asset>Freeport 5</asset>
    <asset>Nour</asset>
    <asset>Salam</asset>
   </sys>
   <sys name="Neu Hamburg">
-   <jump>BI-PT - 1 - 1</jump>
    <jump>PT 0041</jump>
+   <jump>Tsaahm E'gam</jump>
    <asset>Neu Hamburg Border Station</asset>
   </sys>
-  <sys name="Nolaas">
-   <jump>BI-PT - 1 - 1</jump>
-   <jump>Bi 0019</jump>
-   <asset>Asteroids Cluster 280136</asset>
-   <asset>Asteroids Cluster 286412</asset>
-   <asset>Asteroids Cluster 612078</asset>
+  <sys name="Nessuis">
+   <jump>Kleglet</jump>
+   <asset>Chain</asset>
+   <asset>Circle</asset>
+   <asset>Convergence</asset>
+   <asset>Lonely</asset>
+   <asset>Together</asset>
+   <asset>Tshiaa'rint</asset>
+  </sys>
+  <sys name="Kleglet">
+   <jump>Esh'elt</jump>
+   <jump>Nessuis</jump>
+  </sys>
+  <sys name="Esh'elt">
+   <jump>Ak'etl</jump>
+   <jump>Kleglet</jump>
+  </sys>
+  <sys name="Ak'etl">
+   <jump>Esh'elt</jump>
+   <jump>Shoosoln</jump>
+   <asset>Tat'etl's Orb</asset>
+  </sys>
+  <sys name="Ri'shet">
+   <jump>Eshii-Laliin</jump>
+   <jump>Shoosoln</jump>
+  </sys>
+  <sys name="Eshii-Laliin">
+   <jump>BI 0082</jump>
+   <jump>Ri'shet</jump>
+   <asset>Isht'ish</asset>
+   <asset>Lee-Laliin</asset>
+  </sys>
+  <sys name="Ram'Rit">
+   <jump>Al'Fagal</jump>
+   <jump>BI 0082</jump>
+   <jump>Esshin</jump>
+   <asset>Ram'oot</asset>
+  </sys>
+  <sys name="Esshin">
+   <jump>Al'Fagal</jump>
+   <jump>Ram'Rit</jump>
+   <asset>A'Dom</asset>
+   <asset>Aan'Tsch'</asset>
+   <asset>Aii'el</asset>
+   <asset>Biisha'neb</asset>
+   <asset>Do'Gam</asset>
+   <asset>I'An</asset>
+   <asset>Iker'Ebii</asset>
+   <asset>K'Aareli</asset>
+   <asset>Kar'g Et'dal</asset>
+   <asset>Ol'Gam</asset>
+   <asset>Tsch'Ishin</asset>
+   <asset>Tshiaa'Han</asset>
+   <asset>Tshiaa'Shaan</asset>
+   <asset>Tshiaa'Tshasha</asset>
+   <asset>Tshiaa'rsh</asset>
+   <asset>Ub'Ul</asset>
+   <asset>Ul'Hul</asset>
+  </sys>
+  <sys name="Al'Fagal">
+   <jump>Esshin</jump>
+   <jump>K'Shalalin</jump>
+   <jump>Ram'Rit</jump>
+   <asset>Kiu'ron</asset>
+  </sys>
+  <sys name="K'Shalalin">
+   <jump>Al'Fagal</jump>
+   <jump>Baartish</jump>
+  </sys>
+  <sys name="Giu'tlak">
+   <jump>Baartish</jump>
+   <jump>Ona't</jump>
+  </sys>
+  <sys name="Ona't">
+   <jump>Eshii-Niishin</jump>
+   <jump>Giu'tlak</jump>
+  </sys>
+  <sys name="Eshii-Niishin">
+   <jump>Ona't</jump>
+   <jump>Tsaahm E'gam</jump>
    <asset>Niishin Border Station</asset>
    <asset>Nolaas</asset>
+  </sys>
+  <sys name="Tsaahm E'gam">
+   <jump>Eshii-Niishin</jump>
+   <jump>Neu Hamburg</jump>
+  </sys>
+  <sys name="Purple Grill">
+   <jump>PT 0022</jump>
+   <jump>PT 0031</jump>
+   <asset>Asteroid Field</asset>
+   <asset>Furnace</asset>
+   <asset>Purple Grill Outpost</asset>
+  </sys>
+  <sys name="Qoppa">
+   <jump>Arcadia</jump>
+   <jump>PT 0021</jump>
+   <asset>Gladius</asset>
+   <asset>Qoppa</asset>
+  </sys>
+  <sys name="Kujira no Sangosho">
+   <jump>Aoi Nami</jump>
+   <jump>Gamma 3</jump>
+  </sys>
+  <sys name="Aoi Nami">
+   <jump>Gl 250 A</jump>
+   <jump>Kujira no Sangosho</jump>
+  </sys>
+  <sys name="Shadow's Path">
+   <jump>Gl 250 A</jump>
+   <jump>Shadow Grave</jump>
+  </sys>
+  <sys name="Te'Kand">
+   <jump>SC 0004</jump>
+   <jump>Thousand Fathoms</jump>
+   <asset>Sh'Tar</asset>
+   <asset>T'Lenth</asset>
+   <asset>T'Tar</asset>
+   <asset>Te'Thalat</asset>
+   <asset>To'dd</asset>
+  </sys>
+  <sys name="Thousand Fathoms">
+   <jump>Edge</jump>
+   <jump>Te'Kand</jump>
+  </sys>
+  <sys name="Savage Lands">
+   <jump>CS-TPL-TQL - 1 - 2</jump>
+   <jump>RQL 0044</jump>
+   <asset>Savage Lands Border Station</asset>
+  </sys>
+  <sys name="O'A-Ik'Ti">
+   <jump>CS-TPL-TQL - 1 - 2</jump>
+   <jump>Eshii-K'tin</jump>
+  </sys>
+  <sys name="Kiish-Kel">
+   <jump>Eshii-K'tin</jump>
+   <jump>K'Armin</jump>
+  </sys>
+  <sys name="K'Armin">
+   <jump>Eeraniinal</jump>
+   <jump>Kiish-Kel</jump>
   </sys>
  </specific>
 </outfit>

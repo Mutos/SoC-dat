@@ -16,11 +16,11 @@
   <asset>Virtual Independent Area 3 Jumps</asset>
  </assets>
  <jumps>
-  <jump target="CS 0024">
+  <jump target="Shaa'peliin">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Shaa'peliin">
+  <jump target="Tati-Natin">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

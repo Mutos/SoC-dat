@@ -27,8 +27,9 @@
    <shipyard/>
   </services>
   <commodities/>
-  <description>(null)</description>
-  <bar>(null)</bar>
+  <description>Ol'Gash is a snowball planet, housing a Complementarist co-colony of Sshaads, Shapeshifters and Humans, living on dome-city or in ice galleries. More than that, inhabitants of this cold world have adpted themself to the cold climate : Ol'Gash Sshaads tend to have a fluffy coat of feathers, Humans are really hairy, and Shapeshifters are mimiquing them.
+Each years, they organize a great festival with an ice sculpture contest.</description>
+  <bar>Tourists and fuzzy-fluffy locals enjoying a hot drink in a cafe entirelly carved in ice.</bar>
  </general>
  <tech>
   <item>All Ships</item>

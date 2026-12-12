@@ -8,84 +8,39 @@
  </general>
  <specific type="map">
   <sys name="Jaltha">
-   <jump>Ary 0069</jump>
+   <jump>Jehp-Thi'ak-1</jump>
    <jump>Thim Baartish</jump>
    <asset>Eral ud Nal</asset>
    <asset>Jaltha</asset>
    <asset>Jaltha nel Nalth</asset>
   </sys>
-  <sys name="Thim Baartish">
-   <jump>Gizzard</jump>
-   <jump>Jaltha</jump>
+  <sys name="Jehp-Thi'ak-2">
+   <jump>Ergal it Nel</jump>
+   <jump>Jehp-Thi'ak-1</jump>
   </sys>
-  <sys name="Gizzard">
-   <jump>Heart of the Long Link</jump>
-   <jump>Thim Baartish</jump>
-   <asset>Gizzard Mining Prison</asset>
+  <sys name="Ergal it Nel">
+   <jump>Jehp-Thi'ak-2</jump>
+   <jump>Jehp-Thi'ak-4</jump>
+   <asset>Ergajith Border Station</asset>
+   <asset>Ergal ud Kajath</asset>
+   <asset>Kajath</asset>
+   <asset>Rakh ud Ergal</asset>
   </sys>
-  <sys name="Heart of the Long Link">
-   <jump>BI-Ary-Shc - 1 - 1</jump>
-   <jump>Gizzard</jump>
-   <jump>Tsaahm Arythem</jump>
+  <sys name="Jehp-Thi'ak-4">
+   <jump>Akthaim</jump>
+   <jump>Ergal it Nel</jump>
+   <jump>Jehp-Ozynn-1</jump>
+   <jump>Jehp-Thi'ak Thaim</jump>
   </sys>
-  <sys name="Tsaahm Arythem">
-   <jump>BI 0156</jump>
-   <jump>BI 0217</jump>
-   <jump>BI-Ary-Shc - 1 - 1</jump>
-   <jump>Heart of the Long Link</jump>
-  </sys>
-  <sys name="BI 0217">
-   <jump>Biimis nal Estiis</jump>
-   <jump>Tsaahm Arythem</jump>
-  </sys>
-  <sys name="Biimis nal Estiis">
-   <jump>BI 0217</jump>
-   <jump>Sha'shing</jump>
-   <asset>Biimis Border Station</asset>
-   <asset>Estiis Base</asset>
-  </sys>
-  <sys name="Sha'shing">
-   <jump>BI 0158</jump>
-   <jump>Biimis nal Estiis</jump>
-  </sys>
-  <sys name="BI 0158">
-   <jump>BI 0157</jump>
-   <jump>Sha'shing</jump>
-  </sys>
-  <sys name="BI 0157">
-   <jump>Alinal</jump>
-   <jump>BI 0133</jump>
-   <jump>BI 0158</jump>
-  </sys>
-  <sys name="Alinal">
-   <jump>BI 0116</jump>
-   <jump>BI 0133</jump>
-   <jump>BI 0157</jump>
-   <asset>Alinal Surveyor Outpost</asset>
-   <asset>Alshain</asset>
-   <asset>Athanor</asset>
-  </sys>
-  <sys name="BI 0116">
-   <jump>Alinal</jump>
-   <jump>Bi 0115</jump>
-  </sys>
-  <sys name="Bi 0115">
-   <jump>BI 0112</jump>
-   <jump>BI 0116</jump>
-  </sys>
-  <sys name="BI 0112">
-   <jump>BI 0108</jump>
-   <jump>Bi 0115</jump>
-  </sys>
-  <sys name="BI 0108">
-   <jump>BI 0112</jump>
-   <jump>Lanilt'sh</jump>
-  </sys>
-  <sys name="Lanilt'sh">
-   <jump>BI 0108</jump>
+  <sys name="Akthaim">
+   <jump>Jehp-Ozynn-1</jump>
+   <jump>Jehp-Thi'ak-4</jump>
    <jump>Maetel</jump>
-   <asset>Lanilt'sh</asset>
-   <asset>Lanilt'sh Border Station</asset>
+   <asset>Akthis</asset>
+   <asset>Irath</asset>
+   <asset>Kakhlis</asset>
+   <asset>Kokith</asset>
+   <asset>L'muth</asset>
   </sys>
   <sys name="Maetel">
    <jump>Ak'ri</jump>
@@ -101,129 +56,96 @@
    <jump>Maetel</jump>
    <asset>Iralii Border Station</asset>
   </sys>
-  <sys name="Akthaim">
-   <jump>Ary-ShC - 1 - 1</jump>
-   <jump>Ary-ShC - 1 - 2</jump>
+  <sys name="Lanilt'sh">
    <jump>Maetel</jump>
+   <jump>Tsaa'di-2</jump>
+   <asset>Lanilt'sh</asset>
+   <asset>Lanilt'sh Border Station</asset>
   </sys>
-  <sys name="Ary-ShC - 1 - 1">
-   <jump>Akthaim</jump>
-   <jump>Ary-ShC - 1 - 2</jump>
-   <jump>BI-Ary-Shc - 1 - 1</jump>
-   <jump>Ergal it Nel</jump>
+  <sys name="Tsaa'di-2">
+   <jump>Lanilt'sh</jump>
+   <jump>Tsaa'di-3</jump>
   </sys>
-  <sys name="BI-Ary-Shc - 1 - 1">
-   <jump>Ary-ShC - 1 - 1</jump>
-   <jump>Heart of the Long Link</jump>
+  <sys name="Tsaa'di-3">
+   <jump>Tsaa'di-2</jump>
+   <jump>Tsaa'di-4</jump>
+  </sys>
+  <sys name="Tsaa'di-4">
+   <jump>Tsaa'di-3</jump>
+   <jump>Tsaa'di-5</jump>
+  </sys>
+  <sys name="Tsaa'di-5">
+   <jump>Alinal</jump>
+   <jump>Tsaa'di-4</jump>
+  </sys>
+  <sys name="Alinal">
+   <jump>Tsaa'di-5</jump>
+   <jump>Tsaa'di-7</jump>
+   <asset>Alinal Surveyor Outpost</asset>
+   <asset>Alshain</asset>
+   <asset>Athanor</asset>
+  </sys>
+  <sys name="Tsaa'di-7">
+   <jump>Alinal</jump>
+   <jump>Tsaa'di-8</jump>
+  </sys>
+  <sys name="Tsaa'di-8">
+   <jump>Sha'shing</jump>
+   <jump>Tsaa'di-7</jump>
+  </sys>
+  <sys name="Sha'shing">
+   <jump>Biimis nal Estiis</jump>
+   <jump>Tsaa'di-8</jump>
+  </sys>
+  <sys name="Biimis nal Estiis">
+   <jump>A' Tsaa'Di</jump>
+   <jump>Sha'shing</jump>
+   <asset>Biimis Border Station</asset>
+   <asset>Estiis Base</asset>
+  </sys>
+  <sys name="A' Tsaa'Di">
+   <jump>Biimis nal Estiis</jump>
    <jump>Tsaahm Arythem</jump>
   </sys>
-  <sys name="Ergal it Nel">
-   <jump>Ary 0071</jump>
-   <jump>Ary-ShC - 1 - 1</jump>
-   <asset>Ergajith Border Station</asset>
-   <asset>Ergal ud Kajath</asset>
-   <asset>Kajath</asset>
-   <asset>Rakh ud Ergal</asset>
+  <sys name="Tsaahm Arythem">
+   <jump>A' Tsaa'Di</jump>
+   <jump>Heart of the Long Link</jump>
+   <jump>Jehp-Thi'ak Thaim</jump>
   </sys>
-  <sys name="Ary 0071">
-   <jump>Ary 0066</jump>
-   <jump>Ergal it Nel</jump>
+  <sys name="Heart of the Long Link">
+   <jump>Gizzard</jump>
+   <jump>Jehp-Thi'ak Thaim</jump>
+   <jump>Tsaahm Arythem</jump>
   </sys>
-  <sys name="Ary 0066">
-   <jump>Ary 0067</jump>
-   <jump>Ary 0071</jump>
+  <sys name="Jehp-Thi'ak Thaim">
+   <jump>Heart of the Long Link</jump>
+   <jump>Jehp-Thi'ak-4</jump>
+   <jump>Tsaahm Arythem</jump>
   </sys>
-  <sys name="Ary 0067">
-   <jump>Ary 0066</jump>
-   <jump>Ary 0069</jump>
+  <sys name="Gizzard">
+   <jump>Heart of the Long Link</jump>
+   <jump>Thim Baartish</jump>
+   <asset>Gizzard Mining Prison</asset>
   </sys>
-  <sys name="Ary 0069">
-   <jump>Ary 0067</jump>
+  <sys name="Thim Baartish">
+   <jump>Gizzard</jump>
    <jump>Jaltha</jump>
   </sys>
-  <sys name="BI 0156">
-   <jump>Leenan</jump>
-   <jump>Tsaahm Arythem</jump>
+  <sys name="Jehp-Thi'ak-1">
+   <jump>Jaltha</jump>
+   <jump>Jehp-Thi'ak-2</jump>
   </sys>
-  <sys name="Leenan">
-   <jump>BI 0155</jump>
-   <jump>BI 0156</jump>
-   <asset>Ainal</asset>
-   <asset>Leenan Outpost</asset>
-  </sys>
-  <sys name="BI 0155">
-   <jump>BI 0132</jump>
-   <jump>BI 0146</jump>
-   <jump>Leenan</jump>
-  </sys>
-  <sys name="BI 0146">
-   <jump>BI 0145</jump>
-   <jump>BI 0155</jump>
-  </sys>
-  <sys name="BI 0145">
-   <jump>BI 0140</jump>
-   <jump>BI 0146</jump>
-  </sys>
-  <sys name="BI 0140">
-   <jump>Aareli nal Ergal</jump>
-   <jump>BI 0145</jump>
-  </sys>
-  <sys name="Aareli nal Ergal">
-   <jump>BI 0140</jump>
-   <asset>Aareli</asset>
-   <asset>Ashilles</asset>
-   <asset>Ergal</asset>
-   <asset>Tshak'kala Station</asset>
-  </sys>
-  <sys name="BI 0132">
-   <jump>BI 0135</jump>
-   <jump>BI 0155</jump>
-  </sys>
-  <sys name="BI 0135">
-   <jump>BI 0132</jump>
-   <jump>BI 0134</jump>
-  </sys>
-  <sys name="BI 0134">
-   <jump>BI 0133</jump>
-   <jump>BI 0135</jump>
-  </sys>
-  <sys name="BI 0133">
-   <jump>Alinal</jump>
-   <jump>BI 0134</jump>
-   <jump>BI 0157</jump>
-  </sys>
-  <sys name="Ary-ShC - 1 - 2">
+  <sys name="Jehp-Ozynn-1">
    <jump>Akthaim</jump>
-   <jump>Ary-ShC - 1 - 1</jump>
    <jump>Enshiin</jump>
+   <jump>Jehp-Thi'ak-4</jump>
   </sys>
   <sys name="Enshiin">
-   <jump>Ary-ShC - 1 - 2</jump>
-   <jump>ShC 0056</jump>
+   <jump>Jehp-Ozynn-1</jump>
    <asset>Enshiin Border Station</asset>
-  </sys>
-  <sys name="ShC 0056">
-   <jump>Enshiin</jump>
-   <jump>ShC 0054</jump>
-  </sys>
-  <sys name="ShC 0054">
-   <jump>Eshii-Irn</jump>
-   <jump>ShC 0056</jump>
-  </sys>
-  <sys name="Eshii-Irn">
-   <jump>Sh'Rak</jump>
-   <jump>ShC 0054</jump>
-   <asset>Irna'K</asset>
-   <asset>Ud Irn</asset>
-  </sys>
-  <sys name="Sh'Rak">
-   <jump>Ak'ri</jump>
-   <jump>Eshii-Irn</jump>
-   <asset>Sh'Rak Border Station</asset>
   </sys>
   <sys name="Ak'ri">
    <jump>Maetel</jump>
-   <jump>Sh'Rak</jump>
    <asset>Irnaali</asset>
    <asset>Nali</asset>
    <asset>Shar'b Derelict Border Station</asset>

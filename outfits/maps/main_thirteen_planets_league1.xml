@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="Thirteen Planets League - Main Routes 1/2">
+ <general>
+  <mass>0</mass>
+  <price>1000</price>
+  <description>Main trade routes between Thirteen Planets League worlds</description>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="Ocean">
+   <jump>TPL 0119</jump>
+   <jump>TPL 0123</jump>
+   <asset>Ocean</asset>
+   <asset>Ocean's Cloud</asset>
+  </sys>
+  <sys name="High Reaches">
+   <jump>TPL 0024</jump>
+   <jump>TPL 0026</jump>
+   <jump>TPL 0094</jump>
+   <jump>TPL 0113</jump>
+   <asset>Fire in the Sky</asset>
+   <asset>High Reaches</asset>
+  </sys>
+  <sys name="Svenia">
+   <jump>TPL 0052</jump>
+   <jump>TPL 0091</jump>
+   <asset>Bob and Diego's</asset>
+   <asset>Svenia</asset>
+  </sys>
+  <sys name="Talking Waves">
+   <jump>TPL 0032</jump>
+   <jump>TPL 0033</jump>
+   <jump>TPL 0041</jump>
+   <asset>Talking Waves</asset>
+  </sys>
+  <sys name="Star Melodies">
+   <jump>TPL 0075</jump>
+   <jump>TPL 0078</jump>
+   <asset>Star Melodies</asset>
+  </sys>
+  <sys name="Flow of Life">
+   <jump>TPL 0064</jump>
+   <jump>TPL 0066</jump>
+   <asset>Flow of Life</asset>
+  </sys>
+  <sys name="Thundering Mountains">
+   <jump>TPL 0138</jump>
+   <jump>TPL 0147</jump>
+   <jump>TPL 0148</jump>
+   <asset>Thundering Mountains</asset>
+  </sys>
+  <sys name="The Ring">
+   <jump>Node-1</jump>
+   <asset>Bubble</asset>
+   <asset>Ring Bazaar</asset>
+   <asset>The Ring</asset>
+  </sys>
+  <sys name="TPL 0032">
+   <jump>TPL 0031</jump>
+   <jump>TPL 0052</jump>
+   <jump>Talking Waves</jump>
+  </sys>
+  <sys name="TPL 0052">
+   <jump>Svenia</jump>
+   <jump>TPL 0032</jump>
+  </sys>
+  <sys name="TPL 0094">
+   <jump>High Reaches</jump>
+   <jump>TPL 0093</jump>
+   <jump>TPL 0096</jump>
+  </sys>
+  <sys name="TPL 0093">
+   <jump>TPL 0092</jump>
+   <jump>TPL 0094</jump>
+   <jump>Void's Expanse</jump>
+  </sys>
+  <sys name="TPL 0092">
+   <jump>TPL 0091</jump>
+   <jump>TPL 0093</jump>
+   <jump>Void's Expanse</jump>
+  </sys>
+  <sys name="TPL 0091">
+   <jump>Svenia</jump>
+   <jump>TPL 0092</jump>
+  </sys>
+  <sys name="TPL 0042">
+   <jump>TPL 0041</jump>
+   <jump>TPL 0063</jump>
+   <jump>TPl 0045</jump>
+  </sys>
+  <sys name="TPL 0046">
+   <jump>TPL 0047</jump>
+   <jump>TPL 0059</jump>
+   <jump>TPl 0045</jump>
+  </sys>
+  <sys name="TPL 0047">
+   <jump>TPL 0046</jump>
+   <jump>TPl 0048</jump>
+  </sys>
+  <sys name="TPl 0048">
+   <jump>TPL 0047</jump>
+   <jump>TPL 0049</jump>
+  </sys>
+  <sys name="TPL 0049">
+   <jump>Child of the Eclipse</jump>
+   <jump>TPl 0048</jump>
+  </sys>
+  <sys name="TPL 0063">
+   <jump>TPL 0042</jump>
+   <jump>TPL 0064</jump>
+  </sys>
+  <sys name="TPL 0064">
+   <jump>Flow of Life</jump>
+   <jump>TPL 0063</jump>
+   <jump>TPL 0066</jump>
+  </sys>
+  <sys name="TPL 0123">
+   <jump>Ocean</jump>
+   <jump>TPL 0020</jump>
+  </sys>
+  <sys name="TPL 0020">
+   <jump>TPL 0027</jump>
+   <jump>TPL 0028</jump>
+   <jump>TPL 0123</jump>
+  </sys>
+  <sys name="TPL 0027">
+   <jump>TPL 0020</jump>
+   <jump>TPL 0025</jump>
+   <jump>TPL 0028</jump>
+  </sys>
+  <sys name="TPL 0025">
+   <jump>TPL 0024</jump>
+   <jump>TPL 0026</jump>
+   <jump>TPL 0027</jump>
+  </sys>
+  <sys name="TPL 0026">
+   <jump>High Reaches</jump>
+   <jump>TPL 0025</jump>
+  </sys>
+  <sys name="TPL 0119">
+   <jump>Ocean</jump>
+   <jump>TPL 0118</jump>
+   <jump>TPL 0121</jump>
+  </sys>
+  <sys name="TPL 0121">
+   <jump>TPL 0118</jump>
+   <jump>TPL 0119</jump>
+   <jump>TPL 0125</jump>
+  </sys>
+  <sys name="TPL 0125">
+   <jump>TPL 0121</jump>
+   <jump>TPL 0127</jump>
+  </sys>
+  <sys name="TPL 0127">
+   <jump>TPL 0125</jump>
+   <jump>TPL 0128</jump>
+  </sys>
+  <sys name="TPL 0128">
+   <jump>TPL 0113</jump>
+   <jump>TPL 0127</jump>
+  </sys>
+  <sys name="TPL 0113">
+   <jump>High Reaches</jump>
+   <jump>TPL 0128</jump>
+  </sys>
+  <sys name="TPL 0019">
+   <jump>TPL 0024</jump>
+  </sys>
+  <sys name="TPL 0066">
+   <jump>Flow of Life</jump>
+   <jump>TPL 0064</jump>
+   <jump>TPL 0065</jump>
+  </sys>
+  <sys name="TPL 0065">
+   <jump>TPL 0066</jump>
+   <jump>TPL 0069</jump>
+   <jump>TPL 0070</jump>
+  </sys>
+  <sys name="TPL 0070">
+   <jump>TPL 0065</jump>
+   <jump>TPL 0079</jump>
+  </sys>
+  <sys name="TPL 0079">
+   <jump>TPL 0070</jump>
+   <jump>TPL 0078</jump>
+  </sys>
+  <sys name="TPL 0078">
+   <jump>Star Melodies</jump>
+   <jump>TPL 0079</jump>
+  </sys>
+  <sys name="TPL 0082">
+   <jump>ORB-Ti-8</jump>
+   <jump>TPL 0081</jump>
+  </sys>
+  <sys name="TPL 0081">
+   <jump>ORB-Ti-8</jump>
+   <jump>TPL 0082</jump>
+   <jump>The Crossroads</jump>
+  </sys>
+  <sys name="TPL 0074">
+   <jump>TPL 0075</jump>
+   <jump>TPL 0080</jump>
+   <jump>The Crossroads</jump>
+  </sys>
+  <sys name="TPL 0075">
+   <jump>Star Melodies</jump>
+   <jump>TPL 0074</jump>
+   <jump>TPL 0077</jump>
+  </sys>
+  <sys name="TPL 0087">
+   <jump>Setting Sun</jump>
+   <jump>TPL 0090</jump>
+   <jump>The Doorstep</jump>
+  </sys>
+  <sys name="TPL 0090">
+   <jump>TPL 0087</jump>
+   <jump>TPL 0100</jump>
+  </sys>
+  <sys name="TPL 0100">
+   <jump>TPL 0090</jump>
+   <jump>TPL 0099</jump>
+  </sys>
+  <sys name="TPL 0099">
+   <jump>TPL 0098</jump>
+   <jump>TPL 0100</jump>
+  </sys>
+  <sys name="TPL 0098">
+   <jump>TPL 0099</jump>
+   <jump>TPL 0101</jump>
+   <jump>Void's Expanse</jump>
+  </sys>
+  <sys name="TPL 0147">
+   <jump>TPL 0077</jump>
+   <jump>TPL 0148</jump>
+   <jump>Thundering Mountains</jump>
+  </sys>
+  <sys name="TPL 0077">
+   <jump>TPL 0075</jump>
+   <jump>TPL 0147</jump>
+  </sys>
+  <sys name="TPL 0148">
+   <jump>TPL 0147</jump>
+   <jump>TPL 0149</jump>
+   <jump>Thundering Mountains</jump>
+  </sys>
+  <sys name="TPL 0149">
+   <jump>TPL 0148</jump>
+   <jump>TPL 0150</jump>
+  </sys>
+  <sys name="TPL 0150">
+   <jump>TPL 0145</jump>
+   <jump>TPL 0149</jump>
+  </sys>
+  <sys name="TPL 0145">
+   <jump>TPL 0138</jump>
+   <jump>TPL 0150</jump>
+  </sys>
+  <sys name="TPL 0138">
+   <jump>TPL 0137</jump>
+   <jump>TPL 0145</jump>
+   <jump>Thundering Mountains</jump>
+  </sys>
+  <sys name="TPL 0136">
+   <jump>TPL 0133</jump>
+   <jump>TPL 0137</jump>
+  </sys>
+  <sys name="TPL 0137">
+   <jump>TPL 0136</jump>
+   <jump>TPL 0138</jump>
+  </sys>
+  <sys name="TPL 0133">
+   <jump>TPL 0124</jump>
+   <jump>TPL 0134</jump>
+   <jump>TPL 0136</jump>
+  </sys>
+  <sys name="TPL 0124">
+   <jump>TPL 0088</jump>
+   <jump>TPL 0089</jump>
+   <jump>TPL 0133</jump>
+   <jump>TPL 0134</jump>
+  </sys>
+  <sys name="TPL 0088">
+   <jump>TPL 0089</jump>
+   <jump>TPL 0124</jump>
+   <jump>The Doorstep</jump>
+  </sys>
+  <sys name="TPL 0041">
+   <jump>TPL 0042</jump>
+   <jump>Talking Waves</jump>
+  </sys>
+  <sys name="TPL 0024">
+   <jump>High Reaches</jump>
+   <jump>TPL 0019</jump>
+   <jump>TPL 0025</jump>
+   <jump>TPL 0096</jump>
+  </sys>
+  <sys name="TPL 0096">
+   <jump>Starlight Shower</jump>
+   <jump>TPL 0024</jump>
+   <jump>TPL 0094</jump>
+  </sys>
+  <sys name="TPL 0033">
+   <jump>TPL 0044</jump>
+   <jump>Talking Waves</jump>
+  </sys>
+  <sys name="TPL 0044">
+   <jump>TPL 0033</jump>
+   <jump>TPL 0072</jump>
+  </sys>
+  <sys name="TPL 0072">
+   <jump>TPL 0044</jump>
+   <jump>TPL 0068</jump>
+  </sys>
+  <sys name="TPL 0068">
+   <jump>TPL 0069</jump>
+   <jump>TPL 0071</jump>
+   <jump>TPL 0072</jump>
+  </sys>
+  <sys name="TPL 0069">
+   <jump>TPL 0065</jump>
+   <jump>TPL 0068</jump>
+  </sys>
+  <sys name="TPL 0028">
+   <jump>TPL 0020</jump>
+   <jump>TPL 0027</jump>
+  </sys>
+  <sys name="TPL 0059">
+   <jump>TPL 0046</jump>
+   <jump>TPl 0045</jump>
+  </sys>
+  <sys name="TPl 0045">
+   <jump>TPL 0042</jump>
+   <jump>TPL 0046</jump>
+   <jump>TPL 0059</jump>
+  </sys>
+  <sys name="Void's Expanse">
+   <jump>TPL 0092</jump>
+   <jump>TPL 0093</jump>
+   <jump>TPL 0098</jump>
+   <asset>Void's Expanse</asset>
+  </sys>
+  <sys name="The Doorstep">
+   <jump>ORB-Ti-8</jump>
+   <jump>Shine</jump>
+   <jump>TPL 0087</jump>
+   <jump>TPL 0088</jump>
+   <asset>Cresina</asset>
+   <asset>Melina</asset>
+   <asset>Shesinda</asset>
+   <asset>Talinsa</asset>
+   <asset>Teshinda</asset>
+  </sys>
+  <sys name="The Crossroads">
+   <jump>TPL 0071</jump>
+   <jump>TPL 0074</jump>
+   <jump>TPL 0080</jump>
+   <jump>TPL 0081</jump>
+   <asset>Crossroads Relay</asset>
+  </sys>
+  <sys name="Starlight Shower">
+   <jump>TPL 0096</jump>
+   <asset>Northern Lights</asset>
+   <asset>Starlight Winds</asset>
+  </sys>
+  <sys name="TPL 0118">
+   <jump>Giggling Sands</jump>
+   <jump>TPL 0108</jump>
+   <jump>TPL 0119</jump>
+   <jump>TPL 0121</jump>
+  </sys>
+  <sys name="Giggling Sands">
+   <jump>TPL 0116</jump>
+   <jump>TPL 0118</jump>
+   <asset>Giggling Sands</asset>
+  </sys>
+  <sys name="TPL 0031">
+   <jump>TPL 0030</jump>
+   <jump>TPL 0032</jump>
+  </sys>
+  <sys name="TPL 0030">
+   <jump>TPL 0031</jump>
+   <jump>TPL-RQL - 1 - 4</jump>
+  </sys>
+  <sys name="TPL-RQL - 1 - 4">
+   <jump>RQL 0057</jump>
+   <jump>TPL 0030</jump>
+  </sys>
+  <sys name="RQL 0057">
+   <jump>Node-1</jump>
+   <jump>TPL-RQL - 1 - 4</jump>
+  </sys>
+  <sys name="Node-1">
+   <jump>RQL 0057</jump>
+   <jump>The Ring</jump>
+  </sys>
+  <sys name="TPL 0134">
+   <jump>TPL 0124</jump>
+   <jump>TPL 0133</jump>
+   <jump>TPL 0151</jump>
+  </sys>
+  <sys name="TPL 0151">
+   <jump>TPL 0080</jump>
+   <jump>TPL 0134</jump>
+  </sys>
+  <sys name="TPL 0080">
+   <jump>TPL 0074</jump>
+   <jump>TPL 0151</jump>
+   <jump>The Crossroads</jump>
+  </sys>
+  <sys name="TPL 0071">
+   <jump>TPL 0068</jump>
+   <jump>The Crossroads</jump>
+  </sys>
+  <sys name="ORB-Ti-8">
+   <jump>Setting Sun</jump>
+   <jump>TPL 0081</jump>
+   <jump>TPL 0082</jump>
+   <jump>The Doorstep</jump>
+  </sys>
+  <sys name="Setting Sun">
+   <jump>ORB-Ti-8</jump>
+   <jump>TPL 0087</jump>
+   <jump>TPL 0101</jump>
+   <asset>Pink Dawn</asset>
+   <asset>Setting Sun</asset>
+  </sys>
+  <sys name="TPL 0101">
+   <jump>Setting Sun</jump>
+   <jump>TPL 0098</jump>
+  </sys>
+  <sys name="Shine">
+   <jump>The Doorstep</jump>
+   <asset>Cradle's Warder</asset>
+   <asset>Fierce</asset>
+   <asset>K'Rinn's Blessing</asset>
+   <asset>Pupeteers' Earth</asset>
+   <asset>Pupeteers' Second Earth</asset>
+   <asset>Pupeteers' Third Earth</asset>
+   <asset>Purr-1 Station</asset>
+   <asset>Starting Block</asset>
+   <asset>The Cradle</asset>
+   <asset>The Tormentor's Kitchen</asset>
+   <asset>Yellow Clouds</asset>
+  </sys>
+  <sys name="TPL 0089">
+   <jump>TPL 0088</jump>
+   <jump>TPL 0102</jump>
+   <jump>TPL 0124</jump>
+  </sys>
+  <sys name="TPL 0102">
+   <jump>Silver Strands</jump>
+   <jump>TPL 0089</jump>
+  </sys>
+  <sys name="Silver Strands">
+   <jump>SB-H-25</jump>
+   <jump>TPL 0102</jump>
+   <asset>Silver Strands</asset>
+  </sys>
+  <sys name="SB-H-25">
+   <jump>Silver Strands</jump>
+   <jump>TPL 0106</jump>
+  </sys>
+  <sys name="TPL 0106">
+   <jump>SB-H-25</jump>
+   <jump>TPL 0108</jump>
+  </sys>
+  <sys name="TPL 0108">
+   <jump>TPL 0106</jump>
+   <jump>TPL 0116</jump>
+   <jump>TPL 0118</jump>
+  </sys>
+  <sys name="TPL 0116">
+   <jump>Giggling Sands</jump>
+   <jump>TPL 0108</jump>
+  </sys>
+  <sys name="Child of the Eclipse">
+   <jump>TPL 0049</jump>
+   <asset>Child of the Eclipse</asset>
+   <asset>Freedom Portal</asset>
+   <asset>SkyRuler</asset>
+  </sys>
+ </specific>
+</outfit>

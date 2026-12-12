@@ -7,41 +7,90 @@
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
+  <sys name="Nessuis">
+   <jump>Art'uis</jump>
+   <jump>Ash'Ogal</jump>
+   <jump>Kleglet</jump>
+   <jump>Ne'Get</jump>
+   <jump>T'satl</jump>
+   <asset>Chain</asset>
+   <asset>Circle</asset>
+   <asset>Convergence</asset>
+   <asset>Lonely</asset>
+   <asset>Together</asset>
+   <asset>Tshiaa'rint</asset>
+  </sys>
+  <sys name="Ash'Ogal">
+   <jump>Ess'Rit</jump>
+   <jump>Nessuis</jump>
+   <asset>Ol'Osh es OrehS</asset>
+   <asset>Or'niel es Gi'DohR</asset>
+  </sys>
+  <sys name="Ess'Rit">
+   <jump>Art'uis</jump>
+   <jump>Ash'Ogal</jump>
+   <asset>Al'Ess'Rit</asset>
+   <asset>Ka'Ess'Rit</asset>
+   <asset>Od'Ess'Rit</asset>
+   <asset>Rit'Ess'Rit</asset>
+   <asset>Ro'da</asset>
+  </sys>
+  <sys name="Art'uis">
+   <jump>Ess'Rit</jump>
+   <jump>Kleglet</jump>
+   <jump>Nessuis</jump>
+  </sys>
+  <sys name="Kleglet">
+   <jump>Art'uis</jump>
+   <jump>Esh'elt</jump>
+   <jump>Ess'atl</jump>
+   <jump>Na'netl</jump>
+   <jump>Nessuis</jump>
+  </sys>
+  <sys name="Esh'elt">
+   <jump>Ak'etl</jump>
+   <jump>Ess'atl</jump>
+   <jump>Kleglet</jump>
+   <jump>Na'netl</jump>
+  </sys>
+  <sys name="Ak'etl">
+   <jump>Esh'elt</jump>
+   <jump>Ess'atl</jump>
+   <jump>Na'netl</jump>
+   <jump>Shoosoln</jump>
+   <asset>Tat'etl's Orb</asset>
+  </sys>
   <sys name="Shoosoln">
+   <jump>Ak'etl</jump>
    <asset>Hraasrnor</asset>
    <asset>Oliirth</asset>
    <asset>Shoosoln</asset>
   </sys>
-  <sys name="Tshiaa'rint">
-   <jump>BI 0106</jump>
-   <jump>BI 0185</jump>
-   <jump>BI 0190</jump>
-   <jump>BI 0191</jump>
-   <asset>Tshiaa'rint</asset>
+  <sys name="Ess'atl">
+   <jump>Ak'etl</jump>
+   <jump>Esh'elt</jump>
+   <jump>Kleglet</jump>
+   <jump>T'satl</jump>
+   <jump>Top'etl</jump>
   </sys>
-  <sys name="BI 0190">
-   <jump>BI 0106</jump>
-   <jump>BI 0189</jump>
-   <jump>Tshiaa'rint</jump>
+  <sys name="Top'etl">
+   <jump>Ess'atl</jump>
+   <jump>T'satl</jump>
   </sys>
-  <sys name="BI 0106">
-   <jump>BI 0190</jump>
-   <jump>Tshiaa'rint</jump>
+  <sys name="T'satl">
+   <jump>Ess'atl</jump>
+   <jump>Ne'Get</jump>
+   <jump>Nessuis</jump>
+   <jump>Top'etl</jump>
   </sys>
-  <sys name="BI 0185">
-   <jump>Tshiaa'rint</jump>
+  <sys name="Ne'Get">
+   <jump>Nessuis</jump>
+   <jump>T'satl</jump>
   </sys>
-  <sys name="BI 0191">
-   <jump>BI 0189</jump>
-   <jump>BI 0210</jump>
-   <jump>Tshiaa'rint</jump>
-  </sys>
-  <sys name="BI 0210">
-   <jump>BI 0191</jump>
-  </sys>
-  <sys name="BI 0189">
-   <jump>BI 0190</jump>
-   <jump>BI 0191</jump>
+  <sys name="Na'netl">
+   <jump>Ak'etl</jump>
+   <jump>Esh'elt</jump>
+   <jump>Kleglet</jump>
   </sys>
  </specific>
 </outfit>

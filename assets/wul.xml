@@ -9,7 +9,7 @@
   <exterior>station04.png</exterior>
  </GFX>
  <presence>
-  <faction>Independent</faction>
+  <faction>Spacers</faction>
   <value>50.000000</value>
   <range>1</range>
  </presence>

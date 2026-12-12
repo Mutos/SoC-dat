@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="Cillenus">
+ <pos>
+  <x>-998.374998</x>
+  <y>-1016.863424</y>
+ </pos>
+ <GFX>
+  <space>J05.png</space>
+  <exterior>mining5.png</exterior>
+ </GFX>
+ <general>
+  <class>A</class>
+  <population>0</population>
+  <hide>0.250000</hide>
+  <services/>
+ </general>
+</asset>

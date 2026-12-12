@@ -23,7 +23,7 @@
   <asset>Talos-1</asset>
  </assets>
  <jumps>
-  <jump target="Gl 3001">
+  <jump target="GJ 3001">
    <pos x="-13177.896527" y="-374.756729"/>
    <hide>1.250000</hide>
   </jump>

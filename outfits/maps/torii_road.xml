@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="Torii Road">
+ <general>
+  <mass>0</mass>
+  <price>1000</price>
+  <description>Secondary road taken by the Harmand Irregulars to join the Alliance.</description>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="Tikk'Nal">
+   <jump>AC-KC - 1 - 3</jump>
+   <jump>AC-KC - 1 - 5</jump>
+   <asset>Tikk'Nal Free Traders</asset>
+  </sys>
+  <sys name="Ashioto">
+   <jump>Maru</jump>
+   <asset>Ashita</asset>
+   <asset>Ashura</asset>
+   <asset>Eguen</asset>
+   <asset>Kintsugi Zone</asset>
+   <asset>Norbel</asset>
+   <asset>Okami</asset>
+   <asset>Purgatoire</asset>
+   <asset>Purgatoire EWS Buoy #1</asset>
+   <asset>Purgatoire EWS Buoy #2</asset>
+   <asset>Purgatoire EWS Buoy #3</asset>
+   <asset>Shimi</asset>
+   <asset>Toki no Namida</asset>
+   <asset>Umiushi's RMB</asset>
+   <asset>Yashima</asset>
+  </sys>
+  <sys name="Maru">
+   <jump>Ashioto</jump>
+   <jump>Torii T'Kal</jump>
+   <asset>Ahra</asset>
+  </sys>
+  <sys name="Torii T'Kal">
+   <jump>AC-KC - 1 - 2</jump>
+   <jump>Maru</jump>
+   <asset>Torii T'Kal Station</asset>
+  </sys>
+  <sys name="AC-KC - 1 - 2">
+   <jump>AC-KC - 1 - 3</jump>
+   <jump>Torii T'Kal</jump>
+  </sys>
+  <sys name="AC-KC - 1 - 3">
+   <jump>AC-KC - 1 - 2</jump>
+   <jump>Tikk'Nal</jump>
+  </sys>
+  <sys name="AC-KC - 1 - 5">
+   <jump>RkL 1753</jump>
+   <jump>Tikk'Nal</jump>
+  </sys>
+  <sys name="RkL 1753">
+   <jump>AC-KC - 1 - 5</jump>
+   <jump>KT 24 - Han'Tenelin</jump>
+  </sys>
+  <sys name="KT 24 - Han'Tenelin">
+   <jump>KC-HnH - 1 - 2</jump>
+   <jump>RkL 1753</jump>
+   <asset>Han'Tenelin</asset>
+  </sys>
+  <sys name="KC-HnH - 1 - 2">
+   <jump>KC-HnH - 1 - 1</jump>
+   <jump>KT 24 - Han'Tenelin</jump>
+  </sys>
+  <sys name="KC-HnH - 1 - 1">
+   <jump>Hoshi no Kushi</jump>
+   <jump>KC-HnH - 1 - 2</jump>
+  </sys>
+  <sys name="Hoshi no Kushi">
+   <jump>Dwarves' Tunnels</jump>
+   <jump>KC-HnH - 1 - 1</jump>
+  </sys>
+  <sys name="Dwarves' Tunnels">
+   <jump>Hoshi no Kushi</jump>
+   <jump>Uchu no Mori</jump>
+   <asset>Dwarves' Tunnels</asset>
+   <asset>Godjaveri Staryards</asset>
+   <asset>Runners' Station</asset>
+  </sys>
+  <sys name="Uchu no Mori">
+   <jump>Dwarves' Tunnels</jump>
+   <jump>Eldorado</jump>
+  </sys>
+  <sys name="Eldorado">
+   <jump>Hermes</jump>
+   <jump>Uchu no Mori</jump>
+   <asset>Banshee War Museum</asset>
+  </sys>
+  <sys name="Hermes">
+   <jump>Eldorado</jump>
+   <jump>Zeta 2 Reticuli</jump>
+   <asset>Hephaistos</asset>
+   <asset>Hermes Border Station</asset>
+   <asset>Zeus</asset>
+  </sys>
+  <sys name="Zeta 2 Reticuli">
+   <jump>Alphecca</jump>
+   <jump>Hermes</jump>
+   <asset>Lithene</asset>
+   <asset>Nicophar</asset>
+   <asset>Nufar</asset>
+  </sys>
+  <sys name="Alphecca">
+   <jump>Zeta 1 Reticuli</jump>
+   <jump>Zeta 2 Reticuli</jump>
+   <asset>Astarte</asset>
+  </sys>
+  <sys name="Zeta 1 Reticuli">
+   <jump>Alphecca</jump>
+   <jump>GJ 3021</jump>
+   <asset>Yana</asset>
+  </sys>
+  <sys name="GJ 3021">
+   <jump>Spider's Web</jump>
+   <jump>Zeta 1 Reticuli</jump>
+   <asset>Chantico</asset>
+  </sys>
+  <sys name="Spider's Web">
+   <jump>Eta Leporis</jump>
+   <jump>GJ 3021</jump>
+   <asset>Aranea</asset>
+   <asset>Freiheit Raumstation</asset>
+  </sys>
+  <sys name="Eta Leporis">
+   <jump>Sanctuary</jump>
+   <jump>Spider's Web</jump>
+  </sys>
+  <sys name="Sanctuary">
+   <jump>Eta Leporis</jump>
+   <asset>Mahavikra Flight School</asset>
+   <asset>Sanctuary</asset>
+  </sys>
+ </specific>
+</outfit>

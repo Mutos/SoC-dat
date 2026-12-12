@@ -4,7 +4,7 @@
   <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
-  <description/>
+  <description>Exfiltration's road of one of the lasts survivors of Highwoods Hive</description>
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
@@ -41,20 +41,20 @@
    <jump>Tsaa'lisht</jump>
   </sys>
   <sys name="Tsaa'lisht">
-   <jump>Bi 0198</jump>
+   <jump>Ek'ualt</jump>
    <jump>Otii'n</jump>
    <asset>Tsaa'lisht</asset>
   </sys>
-  <sys name="Bi 0198">
-   <jump>BI 0200</jump>
+  <sys name="Ek'ualt">
+   <jump>Na'Ren</jump>
    <jump>Tsaa'lisht</jump>
   </sys>
-  <sys name="BI 0200">
-   <jump>Bi 0198</jump>
+  <sys name="Na'Ren">
+   <jump>Ek'ualt</jump>
    <jump>Ssi'Fer</jump>
   </sys>
   <sys name="Ssi'Fer">
-   <jump>BI 0200</jump>
+   <jump>Na'Ren</jump>
    <jump>Ssu'Eltth</jump>
   </sys>
   <sys name="Ssu'Eltth">
@@ -99,6 +99,7 @@
   </sys>
   <sys name="Lalerin">
    <jump>Ka'Alai</jump>
+   <jump>Rim'Seii</jump>
    <asset>Gro'Lor</asset>
    <asset>Ishaal</asset>
    <asset>Lalerin</asset>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="Greenhill">
+ <pos>
+  <x>-1755.976449</x>
+  <y>2143.579149</y>
+ </pos>
+ <GFX>
+  <space>Station-001-Comm-Hub.png</space>
+  <exterior>uninhabited-jungle.png</exterior>
+ </GFX>
+ <presence>
+  <faction>Alliance</faction>
+  <value>50.000000</value>
+  <range>0</range>
+ </presence>
+ <general>
+  <class>A</class>
+  <population>20000</population>
+  <hide>0.250000</hide>
+  <services>
+   <land/>
+   <refuel/>
+   <bar/>
+   <missions/>
+   <commodity/>
+   <outfits/>
+  </services>
+  <commodities/>
+  <description>Well known for its accroball team, Greenhill is a forested spacedom standing in a Lagrangian orbit of Wayne's World.</description>
+  <bar>Supporters drinking beers while watching the last accroball match.</bar>
+ </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
+</asset>
