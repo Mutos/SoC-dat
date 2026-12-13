@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="Iri 0120 (KT 76)">
+<ssys name="Jeram - KT 76">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -10,17 +10,20 @@
   <x>1166.488000</x>
   <y>-403.728000</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Anathoram</asset>
+  <asset>Ulmeth</asset>
+ </assets>
  <jumps>
   <jump target="E'Kdal">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Iri 0119 (KT 38)">
+  <jump target="Irilia-12 - KT 134">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Irilia-12 (KT-134)">
+  <jump target="Theiram - KT 38">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
