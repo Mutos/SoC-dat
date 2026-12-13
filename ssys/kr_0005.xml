@@ -12,11 +12,11 @@
  </pos>
  <assets/>
  <jumps>
-  <jump target="KR 0003">
+  <jump target="G'Kelsch">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="KR 0031">
+  <jump target="KR 0003">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
