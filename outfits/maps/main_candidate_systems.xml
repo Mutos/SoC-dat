@@ -30,8 +30,8 @@
    <asset>Lalerin</asset>
   </sys>
   <sys name="Ssaalin">
-   <jump>CS 0024</jump>
    <jump>Shaa'peliin</jump>
+   <jump>Tati-Natin</jump>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
   </sys>
@@ -41,24 +41,6 @@
    <asset>Reedal Ebii Trading Station</asset>
    <asset>Ren'sh</asset>
    <asset>Traanil</asset>
-  </sys>
-  <sys name="CS 0010">
-   <jump>CS 0015</jump>
-   <jump>Tee'niak</jump>
-  </sys>
-  <sys name="CS 0016">
-   <jump>CS 0015</jump>
-   <jump>CS 0047</jump>
-   <jump>Sa'r-Ar'tliin</jump>
-  </sys>
-  <sys name="CS 0047">
-   <jump>CS 0016</jump>
-   <jump>CS 0046</jump>
-  </sys>
-  <sys name="CS 0046">
-   <jump>CS 0047</jump>
-   <jump>Ka'Alai</jump>
-   <jump>Tsaahm es Lalerin</jump>
   </sys>
   <sys name="CS 0054">
    <jump>At'Shoem</jump>
@@ -77,24 +59,6 @@
   <sys name="CS 0035">
    <jump>CS 0036</jump>
    <jump>Ee'A</jump>
-  </sys>
-  <sys name="CS 0030">
-   <jump>CS 0025</jump>
-   <jump>CS 0031</jump>
-   <jump>Oslem</jump>
-  </sys>
-  <sys name="CS 0025">
-   <jump>CS 0024</jump>
-   <jump>CS 0030</jump>
-  </sys>
-  <sys name="CS 0024">
-   <jump>CS 0025</jump>
-   <jump>Rli'eetl</jump>
-   <jump>Ssaalin</jump>
-  </sys>
-  <sys name="CS 0021">
-   <jump>Rli'eetl</jump>
-   <jump>Stii'eenssh</jump>
   </sys>
   <sys name="CS 0042">
    <jump>CS 0043</jump>
@@ -124,14 +88,9 @@
    <jump>To'Tol</jump>
   </sys>
   <sys name="To'Tol">
-   <jump>CS 0031</jump>
    <jump>El'Aaerin</jump>
    <jump>Ioh'Sen</jump>
-  </sys>
-  <sys name="CS 0031">
-   <jump>CS 0030</jump>
-   <jump>Ee'A</jump>
-   <jump>To'Tol</jump>
+   <jump>Re'Giit</jump>
   </sys>
   <sys name="Ioh'Sen">
    <jump>CS 0057</jump>
@@ -143,7 +102,6 @@
    <jump>Ioh'Sen</jump>
   </sys>
   <sys name="Stii'eenssh">
-   <jump>CS 0021</jump>
    <jump>Oto'lk</jump>
   </sys>
   <sys name="Oto'lk">
@@ -152,7 +110,7 @@
    <jump>Stii'eenssh</jump>
   </sys>
   <sys name="Nii'miak">
-   <jump>Art'ig</jump>
+   <jump>Ar'Tig</jump>
    <jump>Oto'lk</jump>
    <jump>Yam'Iiat</jump>
   </sys>
@@ -206,38 +164,24 @@
    <asset>The Watcher</asset>
   </sys>
   <sys name="Alsh'iiom">
-   <jump>Art'ig</jump>
+   <jump>Ar'Tig</jump>
    <jump>Ioo'Iiat</jump>
    <jump>Kar'am</jump>
    <asset>Alshiinal Border Station</asset>
   </sys>
   <sys name="Tee'niak">
-   <jump>CS 0010</jump>
    <jump>Iia'Pliin</jump>
+   <jump>Shaa'Shaiin</jump>
    <jump>Yam'Iiat</jump>
-  </sys>
-  <sys name="CS 0015">
-   <jump>CS 0010</jump>
-   <jump>CS 0016</jump>
-   <jump>Sa'r-Ar'tliin</jump>
   </sys>
   <sys name="Shae'n">
-   <jump>CS 0012</jump>
+   <jump>Ai'Let'en</jump>
+   <jump>Tor'eiin</jump>
    <jump>Yam'Iiat</jump>
    <asset>Irshinaal</asset>
-   <asset>Osh'En</asset>
-  </sys>
-  <sys name="CS 0012">
-   <jump>CS 0013</jump>
-   <jump>Shae'n</jump>
-  </sys>
-  <sys name="CS 0013">
-   <jump>CS 0012</jump>
-   <jump>Sa'r-Ar'tliin</jump>
-   <jump>Yo'Ardsh</jump>
   </sys>
   <sys name="Yo'Ardsh">
-   <jump>CS 0013</jump>
+   <jump>Lon'ett</jump>
    <jump>Seii'yeel</jump>
    <jump>Shaa'peliin</jump>
   </sys>
@@ -255,7 +199,7 @@
    <jump>Seii'yeel</jump>
   </sys>
   <sys name="Tsaahm es Lalerin">
-   <jump>CS 0046</jump>
+   <jump>Essh'Tar</jump>
    <jump>Ka'Alai</jump>
    <asset>Aniinal</asset>
    <asset>Doors of Lalerin Station</asset>
@@ -264,7 +208,7 @@
    <asset>Ram'az</asset>
   </sys>
   <sys name="Ka'Alai">
-   <jump>CS 0046</jump>
+   <jump>Essh'Tar</jump>
    <jump>Lalerin</jump>
    <jump>Tsaahm es Lalerin</jump>
   </sys>
@@ -304,21 +248,20 @@
    <jump>Miners' Crossroad</jump>
   </sys>
   <sys name="Rli'eetl">
-   <jump>CS 0021</jump>
    <jump>CS 0023</jump>
-   <jump>CS 0024</jump>
    <jump>CS 0042</jump>
+   <jump>Tati-Natin</jump>
   </sys>
   <sys name="Oslem">
-   <jump>CS 0030</jump>
    <jump>Ee'A</jump>
+   <jump>Lar'Linel</jump>
    <asset>Laok'At</asset>
   </sys>
   <sys name="Ee'A">
-   <jump>CS 0031</jump>
    <jump>CS 0034</jump>
    <jump>CS 0035</jump>
    <jump>Oslem</jump>
+   <jump>Re'Giit</jump>
    <asset>Ee'A Ebii</asset>
    <asset>Tal'ia</asset>
   </sys>
@@ -336,10 +279,6 @@
    <jump>CS 0054</jump>
    <jump>Seii'yeel</jump>
    <asset>Grii'Mun</asset>
-  </sys>
-  <sys name="Art'ig">
-   <jump>Alsh'iiom</jump>
-   <jump>Nii'miak</jump>
   </sys>
   <sys name="Yam'Iiat">
    <jump>Nii'miak</jump>
@@ -360,10 +299,70 @@
    <jump>Tee'niak</jump>
   </sys>
   <sys name="Sa'r-Ar'tliin">
-   <jump>CS 0013</jump>
-   <jump>CS 0015</jump>
-   <jump>CS 0016</jump>
+   <jump>Kal'esh</jump>
+   <jump>Lon'ett</jump>
+   <jump>Oti'mel</jump>
    <asset>Dem'yut</asset>
+  </sys>
+  <sys name="Ar'Tig">
+   <jump>Alsh'iiom</jump>
+   <jump>Nii'miak</jump>
+  </sys>
+  <sys name="Shaa'Shaiin">
+   <jump>Kal'esh</jump>
+   <jump>Tee'niak</jump>
+  </sys>
+  <sys name="Kal'esh">
+   <jump>Oti'mel</jump>
+   <jump>Sa'r-Ar'tliin</jump>
+   <jump>Shaa'Shaiin</jump>
+  </sys>
+  <sys name="Oti'mel">
+   <jump>Kal'esh</jump>
+   <jump>Kikedi'bii</jump>
+   <jump>Sa'r-Ar'tliin</jump>
+  </sys>
+  <sys name="Kikedi'bii">
+   <jump>Essh'Tar</jump>
+   <jump>Oti'mel</jump>
+  </sys>
+  <sys name="Essh'Tar">
+   <jump>Ka'Alai</jump>
+   <jump>Kikedi'bii</jump>
+   <jump>Tsaahm es Lalerin</jump>
+  </sys>
+  <sys name="Re'Giit">
+   <jump>Ee'A</jump>
+   <jump>Lar'Linel</jump>
+   <jump>To'Tol</jump>
+  </sys>
+  <sys name="Lar'Linel">
+   <jump>Oslem</jump>
+   <jump>Re'Giit</jump>
+   <jump>Sii'Peliin</jump>
+  </sys>
+  <sys name="Sii'Peliin">
+   <jump>Lar'Linel</jump>
+   <jump>Tati-Natin</jump>
+  </sys>
+  <sys name="Tati-Natin">
+   <jump>Rli'eetl</jump>
+   <jump>Sii'Peliin</jump>
+   <jump>Ssaalin</jump>
+  </sys>
+  <sys name="Tor'eiin">
+   <jump>Ai'Let'en</jump>
+   <jump>Lon'ett</jump>
+   <jump>Shae'n</jump>
+  </sys>
+  <sys name="Lon'ett">
+   <jump>Sa'r-Ar'tliin</jump>
+   <jump>Tor'eiin</jump>
+   <jump>Yo'Ardsh</jump>
+  </sys>
+  <sys name="Ai'Let'en">
+   <jump>Shae'n</jump>
+   <jump>Tor'eiin</jump>
   </sys>
  </specific>
 </outfit>
