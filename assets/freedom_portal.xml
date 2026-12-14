@@ -31,14 +31,14 @@
    <commodity>Human Food</commodity>
    <commodity>K'Rinn Food</commodity>
    <commodity>Rith Food</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
   </commodities>
   <description>This station is the door to Child of the Eclipse for Free Adrimai aspiring to relocate on the friendly pupeteer planet.
   </description>
-  <bar>(null)</bar>
+  <bar>Free Adrimai celebrating liberty with locals of all species.</bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>
