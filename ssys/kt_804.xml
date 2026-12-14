@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="KC-HnH - 1 - 2">
+<ssys name="KT 804">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -12,11 +12,11 @@
  </pos>
  <assets/>
  <jumps>
-  <jump target="KC-HnH - 1 - 1">
+  <jump target="KT 24 - Han'Tenelin">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="KT 24 - Han'Tenelin">
+  <jump target="RkL 1018">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

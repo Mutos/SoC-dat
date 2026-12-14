@@ -16,10 +16,6 @@
   <asset>Virtual Truce Local</asset>
  </assets>
  <jumps>
-  <jump target="Iri 0119 (KT 38)">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
   <jump target="Iri-KR-KC - 1 - 1">
    <autopos/>
    <hide>1.250000</hide>
@@ -29,6 +25,10 @@
    <hide>1.250000</hide>
   </jump>
   <jump target="Ka'Ralt Corridor">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Theiram - KT 38">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
