@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="Mari">
+ <pos>
+  <x>-3235.474531</x>
+  <y>2711.635797</y>
+ </pos>
+ <GFX>
+  <space>M01.png</space>
+  <exterior>station03.png</exterior>
+ </GFX>
+ <general>
+  <class>A</class>
+  <population>0</population>
+  <hide>0.250000</hide>
+  <services/>
+ </general>
+</asset>
