@@ -9,7 +9,7 @@
   <exterior>uninhabited-rocky-airless-00.png</exterior>
  </GFX>
  <presence>
-  <faction>Free Traders</faction>
+  <faction>Spacers</faction>
   <value>25.000000</value>
   <range>0</range>
  </presence>
@@ -24,6 +24,7 @@
    <missions/>
    <commodity/>
    <outfits/>
+   <shipyard/>
   </services>
   <commodities/>
   <description>(null)</description>
