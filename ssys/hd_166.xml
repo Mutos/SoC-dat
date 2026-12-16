@@ -10,7 +10,9 @@
   <x>-383.528000</x>
   <y>-198.096000</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Ko'kol</asset>
+ </assets>
  <jumps>
   <jump target="RkL 1753">
    <autopos/>

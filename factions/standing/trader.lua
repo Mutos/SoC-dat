@@ -1,6 +1,6 @@
 
 
-include "dat/factions/standing/_common/skel.lua"
+require "factions/standing/skel.lua"
 
 
 _fcap_kill     = 0 -- Kill cap
@@ -12,5 +12,5 @@ _fthis         = faction.get("Trader")
 
 
 function faction_hit( current, amount, source, secondary )
-	 return default_hit(current, amount, source, secondary)
+    return default_hit(current, amount, source, secondary)
 end

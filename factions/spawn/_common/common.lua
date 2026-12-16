@@ -10,13 +10,13 @@
 -- ==========================================================================
 --
 -- Debug facility
-include "debug/debug.lua"
+require "debug/debug.lua"
 
 -- Define variable to contain functions
 scom = {}
 
 -- Defines ships data as scom members
-include("dat/factions/spawn/_common/ships.lua")
+require "factions/spawn/_common/ships.lua"
 --
 -- ==========================================================================
 
@@ -150,7 +150,7 @@ end
 --
 function scom.spawn( pilots, faction, ai )
 	local strPrefix = string.format( "common.lua:scom.spawn()" )
-	local boolDebug = true
+	local boolDebug = false
 
 	dbg.stdOutput( strPrefix, -1, "entering", boolDebug )
 

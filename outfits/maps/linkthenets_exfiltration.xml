@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Link-the-Nets' exfiltration">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Exfiltration's road of one of the lasts survivors of Highwoods Hive</description>
@@ -103,24 +104,7 @@
    <asset>Ishaal</asset>
    <asset>Lalerin</asset>
   </sys>
-  <sys name="Rim'Seii">
-   <jump>Lalerin</jump>
-   <jump>Seii'yeel</jump>
-  </sys>
-  <sys name="Seii'yeel">
-   <jump>Rim'Seii</jump>
-   <jump>Yo'Ardsh</jump>
-  </sys>
-  <sys name="Yo'Ardsh">
-   <jump>Seii'yeel</jump>
-   <jump>Shaa'peliin</jump>
-  </sys>
-  <sys name="Shaa'peliin">
-   <jump>Ssaalin</jump>
-   <jump>Yo'Ardsh</jump>
-  </sys>
   <sys name="Ssaalin">
-   <jump>Shaa'peliin</jump>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
   </sys>
