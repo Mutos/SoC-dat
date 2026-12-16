@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="PA 0083">
+<ssys name="Gl 523">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -10,7 +10,9 @@
   <x>-115.688000</x>
   <y>-1875.984000</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Gl 523 b</asset>
+ </assets>
  <jumps>
   <jump target="Belenos">
    <autopos/>

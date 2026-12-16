@@ -18,15 +18,15 @@
    <autopos/>
    <hide>1.250000</hide>
   </jump>
+  <jump target="Gl 523">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
   <jump target="Nu Octantis">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
   <jump target="PA 0081">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="PA 0083">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

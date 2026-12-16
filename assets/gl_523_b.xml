@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="Gl 523 b">
+ <pos>
+  <x>2449.346662</x>
+  <y>-2529.216662</y>
+ </pos>
+ <GFX>
+  <space>Planet-003-cold.png</space>
+  <exterior>station04.png</exterior>
+ </GFX>
+ <general>
+  <class>A</class>
+  <population>0</population>
+  <hide>0.250000</hide>
+  <services/>
+ </general>
+</asset>
