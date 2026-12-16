@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="Red loop jump route">
+ <general>
+  <mass>0</mass>
+  <price>1000</price>
+  <description>Map of the Red-Loop jump route.</description>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="Le Manege">
+   <jump>Outslide</jump>
+   <asset>Curacao</asset>
+   <asset>Le Manege</asset>
+  </sys>
+  <sys name="Outslide">
+   <jump>Gl 849</jump>
+   <jump>Le Manege</jump>
+  </sys>
+  <sys name="Gl 849">
+   <jump>Gl 687</jump>
+   <jump>Outslide</jump>
+   <asset>Gl 849 b</asset>
+   <asset>Gl 849 c</asset>
+  </sys>
+  <sys name="Gl 687">
+   <jump>DX Cancri</jump>
+   <jump>Gl 849</jump>
+   <asset>Gl 687 b</asset>
+   <asset>Gl 687 c</asset>
+  </sys>
+  <sys name="DX Cancri">
+   <jump>Gl 682</jump>
+   <jump>Gl 687</jump>
+  </sys>
+  <sys name="Gl 682">
+   <jump>Alma</jump>
+   <jump>DX Cancri</jump>
+   <asset>Gl 682 b</asset>
+   <asset>Gl 682 c</asset>
+  </sys>
+  <sys name="Alma">
+   <jump>G 149-94</jump>
+   <jump>Gl 682</jump>
+   <asset>Armut</asset>
+   <asset>Erik (CPD-69 177 b)</asset>
+   <asset>Quarpiz</asset>
+   <asset>Urluq</asset>
+  </sys>
+  <sys name="G 149-94">
+   <jump>Alma</jump>
+   <jump>GD 140</jump>
+  </sys>
+  <sys name="GD 140">
+   <jump>G 149-94</jump>
+   <asset>GD 140b</asset>
+  </sys>
+  <sys name="Mercat">
+   <jump>AD Leonis</jump>
+   <jump>GD 140</jump>
+   <asset>Lamia</asset>
+   <asset>Mercat</asset>
+  </sys>
+  <sys name="AD Leonis">
+   <jump>Mercat</jump>
+   <jump>Tepiamenit</jump>
+   <asset>Cillenus</asset>
+   <asset>Thamugadi</asset>
+  </sys>
+  <sys name="Tepiamenit">
+   <jump>AD Leonis</jump>
+   <jump>Gliese 1</jump>
+   <asset>Ach</asset>
+   <asset>Heqet</asset>
+   <asset>Temet</asset>
+  </sys>
+  <sys name="Gliese 1">
+   <jump>Tepiamenit</jump>
+   <jump>Trappist-1</jump>
+  </sys>
+  <sys name="Trappist-1">
+   <jump>Gliese 1</jump>
+   <asset>Chimay</asset>
+   <asset>Chouffe</asset>
+   <asset>Gueuze</asset>
+   <asset>Kriek</asset>
+   <asset>La Trappe</asset>
+   <asset>Lambic</asset>
+   <asset>Orval</asset>
+   <asset>Rochefort</asset>
+   <asset>Speculoos Station</asset>
+   <asset>Waterzooi</asset>
+   <asset>Westmalle</asset>
+   <asset>Westvleteren</asset>
+   <asset>Zundert</asset>
+  </sys>
+ </specific>
+</outfit>
