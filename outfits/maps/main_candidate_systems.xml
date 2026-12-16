@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Candidate Systems - Main Routes">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Candidate Systems worlds</description>
@@ -196,6 +197,7 @@
   </sys>
   <sys name="Rim'Seii">
    <jump>Lalerin</jump>
+   <jump>Ossa'yee</jump>
    <jump>Seii'yeel</jump>
   </sys>
   <sys name="Tsaahm es Lalerin">
@@ -301,6 +303,7 @@
   <sys name="Sa'r-Ar'tliin">
    <jump>Kal'esh</jump>
    <jump>Lon'ett</jump>
+   <jump>Ossa'yee</jump>
    <jump>Oti'mel</jump>
    <asset>Dem'yut</asset>
   </sys>
@@ -363,6 +366,10 @@
   <sys name="Ai'Let'en">
    <jump>Shae'n</jump>
    <jump>Tor'eiin</jump>
+  </sys>
+  <sys name="Ossa'yee">
+   <jump>Rim'Seii</jump>
+   <jump>Sa'r-Ar'tliin</jump>
   </sys>
  </specific>
 </outfit>
