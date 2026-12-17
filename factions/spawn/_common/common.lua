@@ -106,7 +106,7 @@ function scom.choose( stable )
 
 	dbg.stdOutput( strPrefix, -1, "entering", boolDebug )
 
-	-- dbg.stdOutput( strPrefix, 1, string.format( "strFaction = \"%s\"", strFaction ), boolDebug )
+	dbg.stdOutput( strPrefix, 1, string.format( "strFaction = \"%s\"", strFaction ), boolDebug )
 
 	if stable == nil then
 		dbg.stdOutput( strPrefix, 1, "No spawn function passed, (stable == nil)", boolDebug )
@@ -150,7 +150,7 @@ end
 --
 function scom.spawn( pilots, faction, ai )
 	local strPrefix = string.format( "common.lua:scom.spawn()" )
-	local boolDebug = false
+	local boolDebug = true
 
 	dbg.stdOutput( strPrefix, -1, "entering", boolDebug )
 
