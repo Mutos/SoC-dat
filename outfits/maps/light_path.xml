@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="The Path of Light">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>This small route is the main path for Free Adrimai seeking to flee the Rith Sphere and settle on the famed pupeteer world named Son of the Eclipse.</description>
@@ -9,10 +10,10 @@
  <specific type="map">
   <sys name="Irilia-15">
    <jump>Iri 0214</jump>
-   <asset>Ermel-15</asset>
    <asset>Irilia-15</asset>
-   <asset>Ortir-15</asset>
-   <asset>Raltir-15</asset>
+   <asset>Irn Ermel</asset>
+   <asset>Irn Ortir</asset>
+   <asset>Irn Raltir</asset>
   </sys>
   <sys name="Iri 0214">
    <jump>Drih Dromae</jump>
@@ -62,15 +63,9 @@
   </sys>
   <sys name="Skaeth">
    <jump>Iri 0242</jump>
-   <jump>Iri-TPL - 1 - 1</jump>
    <asset>Skaeth Border Station</asset>
   </sys>
-  <sys name="Iri-TPL - 1 - 1">
-   <jump>Child of the Eclipse</jump>
-   <jump>Skaeth</jump>
-  </sys>
   <sys name="Child of the Eclipse">
-   <jump>Iri-TPL - 1 - 1</jump>
    <asset>Child of the Eclipse</asset>
    <asset>Freedom Portal</asset>
    <asset>SkyRuler</asset>

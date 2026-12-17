@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Ashioto Cluster - Main Routes">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Ashioto Cluster worlds.</description>
@@ -131,8 +132,8 @@
   <sys name="Ananuca">
    <jump>Titawin</jump>
    <jump>Tonbo no haka</jump>
-   <asset>Gl 367 c</asset>
-   <asset>Gl 367 d</asset>
+   <asset>Azorella</asset>
+   <asset>Copihue</asset>
    <asset>Tahay</asset>
   </sys>
   <sys name="Gl 1132">

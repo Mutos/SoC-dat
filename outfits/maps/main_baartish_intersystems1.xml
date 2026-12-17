@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Baartish Intersystems - Main Routes 1/2">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Baartish Intersystems worlds</description>
@@ -74,11 +75,6 @@
    <jump>Ast'irsh</jump>
    <jump>BI 0029</jump>
   </sys>
-  <sys name="Bi 0019">
-   <jump>BI 0018</jump>
-   <jump>Eshii-Niishin</jump>
-   <jump>Giu'tlak</jump>
-  </sys>
   <sys name="BI 0017">
    <jump>Ari'Essh</jump>
    <jump>BI 0009</jump>
@@ -88,7 +84,6 @@
   <sys name="BI 0018">
    <jump>Ari'Essh</jump>
    <jump>BI 0017</jump>
-   <jump>Bi 0019</jump>
   </sys>
   <sys name="BI 0012">
    <jump>BI 0007</jump>
@@ -260,7 +255,6 @@
   </sys>
   <sys name="Giu'tlak">
    <jump>Baartish</jump>
-   <jump>Bi 0019</jump>
   </sys>
   <sys name="Kaa'liit">
    <jump>BI 0087</jump>
@@ -380,7 +374,6 @@
    <asset>Ro'klon</asset>
   </sys>
   <sys name="Eshii-Niishin">
-   <jump>Bi 0019</jump>
    <jump>Duu'ett</jump>
    <jump>Toba'al</jump>
    <jump>Tsaahm E'gam</jump>

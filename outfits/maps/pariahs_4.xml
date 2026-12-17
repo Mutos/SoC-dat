@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Space Pariahs - Part 4/4 - Pariahs">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Route of Vole's motley crew from the well-known "Space Pariah" novel after the destruction of the former Eeraniinal trading station.</description>
@@ -27,7 +28,6 @@
    <jump>Ind 0008</jump>
   </sys>
   <sys name="Eshii-K'tin">
-   <jump>O'A-Ik'Ti</jump>
    <asset>G'Int</asset>
    <asset>K'tin Trade Center</asset>
   </sys>
@@ -51,12 +51,7 @@
   </sys>
   <sys name="Achernar (K'igin)">
    <jump>Ind 0001</jump>
-   <jump>O'A-Ik'Ti</jump>
    <asset>L'Linal't 0012</asset>
-  </sys>
-  <sys name="O'A-Ik'Ti">
-   <jump>Achernar (K'igin)</jump>
-   <jump>Eshii-K'tin</jump>
   </sys>
   <sys name="TPL 0096">
    <jump>Starlight Shower</jump>

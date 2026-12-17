@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Irilia Clan - Main Routes 2/3">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Irilia Clan worlds</description>
@@ -11,9 +12,9 @@
    <jump>Iri 0038</jump>
    <jump>Liliath</jump>
   </sys>
-  <sys name="Irilia-2">
-   <jump>Iri 0043</jump>
-   <asset>Irilia-2</asset>
+  <sys name="Irilia-23">
+   <asset>High-Woods Memento</asset>
+   <asset>Irilia-23</asset>
   </sys>
   <sys name="Irilia-9">
    <jump>Nord'ith</jump>
@@ -39,10 +40,10 @@
    <jump>Iri 0184</jump>
    <jump>Iri 0185</jump>
    <jump>Iri 0214</jump>
-   <asset>Ermel-15</asset>
    <asset>Irilia-15</asset>
-   <asset>Ortir-15</asset>
-   <asset>Raltir-15</asset>
+   <asset>Irn Ermel</asset>
+   <asset>Irn Ortir</asset>
+   <asset>Irn Raltir</asset>
   </sys>
   <sys name="Irilia-16">
    <jump>Iri 0191</jump>
@@ -53,7 +54,6 @@
   <sys name="Iri 0043">
    <jump>Iri 0044</jump>
    <jump>Iri 0056</jump>
-   <jump>Irilia-2</jump>
   </sys>
   <sys name="Iri 0056">
    <jump>Iri 0035</jump>
@@ -150,9 +150,6 @@
   <sys name="Iri 0134">
    <jump>Iri 0133</jump>
    <jump>Iri 0135</jump>
-  </sys>
-  <sys name="Iri 0120 (KT 76)">
-   <jump>Iri 0119 (KT 38)</jump>
   </sys>
   <sys name="Iri 0112">
    <jump>Iri 0110</jump>
@@ -252,9 +249,6 @@
   </sys>
   <sys name="Iri 0213">
    <jump>Iri 0212</jump>
-  </sys>
-  <sys name="Iri 0119 (KT 38)">
-   <jump>Iri 0120 (KT 76)</jump>
   </sys>
   <sys name="Iri 0193">
    <jump>Iri 0187</jump>

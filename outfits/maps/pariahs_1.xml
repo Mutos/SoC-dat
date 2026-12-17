@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Space Pariahs - Part 1/4 - Pop">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Route made by Pop the Shapeshifter from the well-known "Space Pariah" novel.</description>
@@ -110,7 +111,6 @@
   </sys>
   <sys name="SC 0003">
    <jump>SC 0004</jump>
-   <jump>Shadow</jump>
   </sys>
   <sys name="SC 0004">
    <jump>SC 0003</jump>
@@ -121,12 +121,10 @@
    <jump>Savage Lands</jump>
   </sys>
   <sys name="CS-TPL-TQL - 1 - 2">
-   <jump>O'A-Ik'Ti</jump>
    <jump>Savage Lands</jump>
   </sys>
   <sys name="Eshii-K'tin">
    <jump>Kiish-Kel</jump>
-   <jump>O'A-Ik'Ti</jump>
    <asset>G'Int</asset>
    <asset>K'tin Trade Center</asset>
   </sys>
@@ -146,13 +144,13 @@
    <asset>Edge-1 Border Station</asset>
    <asset>K'Talth</asset>
   </sys>
-  <sys name="Shadow">
+  <sys name="Shadow Grave">
    <jump>Al-Wahid's Bluff</jump>
-   <jump>SC 0003</jump>
-   <asset>Shadow Base</asset>
+   <jump>Shadow's Path</jump>
+   <asset>Freeport 3</asset>
+   <asset>Shadow Grave</asset>
   </sys>
   <sys name="Al-Wahid's Bluff">
-   <jump>Shadow</jump>
    <jump>Shadow Grave</jump>
    <asset>Freeport 5</asset>
    <asset>Nour</asset>
@@ -292,10 +290,6 @@
    <jump>CS-TPL-TQL - 1 - 2</jump>
    <jump>RQL 0044</jump>
    <asset>Savage Lands Border Station</asset>
-  </sys>
-  <sys name="O'A-Ik'Ti">
-   <jump>CS-TPL-TQL - 1 - 2</jump>
-   <jump>Eshii-K'tin</jump>
   </sys>
   <sys name="Kiish-Kel">
    <jump>Eshii-K'tin</jump>

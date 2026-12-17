@@ -1,20 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="K'Rinn Council - Main Routes">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between K'Rinn Council worlds</description>
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
-  <sys name="Irilia-12 (KT-134)">
-   <jump>Iri 0120 (KT 76)</jump>
-   <jump>RkL 3639</jump>
-   <jump>RkL 3891</jump>
-   <asset>Elinth</asset>
-   <asset>Irilia-12</asset>
-   <asset>KT-134 Station</asset>
-  </sys>
   <sys name="T'Riil'Ka">
    <jump>KT 64</jump>
    <jump>KT 69</jump>
@@ -146,21 +139,15 @@
    <jump>KT 32</jump>
   </sys>
   <sys name="KT 64">
-   <jump>KT 80</jump>
    <jump>T'Riil'Ka</jump>
   </sys>
-  <sys name="KT 80">
-   <jump>KT 162</jump>
-   <jump>KT 64</jump>
-   <jump>KT 86</jump>
-   <jump>RkL 2534</jump>
+  <sys name="KT 804">
+   <jump>KT 24 - Han'Tenelin</jump>
   </sys>
   <sys name="KT 86">
-   <jump>KT 80</jump>
    <jump>Mar'K'Rinn'Ra (KT 26)</jump>
   </sys>
   <sys name="KT 49">
-   <jump>KT 3</jump>
    <jump>KT 37</jump>
    <jump>Uktalm (KT 121)</jump>
   </sys>
@@ -170,7 +157,6 @@
    <asset>R'itlel Border Station</asset>
   </sys>
   <sys name="RkL 5491">
-   <jump>KT 3</jump>
    <jump>KT 66</jump>
   </sys>
   <sys name="KT 66">
@@ -180,7 +166,6 @@
   </sys>
   <sys name="RkL 2534">
    <jump>KT 66</jump>
-   <jump>KT 80</jump>
    <jump>T'Riil'Ka</jump>
   </sys>
   <sys name="RkL 4167">
@@ -189,7 +174,6 @@
    <jump>T'Riil'Ka</jump>
   </sys>
   <sys name="RkL 3891">
-   <jump>Irilia-12 (KT-134)</jump>
    <jump>RkL 4167</jump>
   </sys>
   <sys name="RkL 3528">
@@ -212,7 +196,6 @@
    <jump>RkL 3639</jump>
   </sys>
   <sys name="RkL 3639">
-   <jump>Irilia-12 (KT-134)</jump>
    <jump>KT 106</jump>
    <jump>KT 132</jump>
   </sys>
@@ -229,6 +212,7 @@
    <jump>KT 23</jump>
    <jump>RkL 1825</jump>
    <asset>K'Til'n 0004</asset>
+   <asset>Ka'Tein</asset>
    <asset>T'Tamen</asset>
    <asset>T'Timor</asset>
   </sys>
@@ -292,13 +276,7 @@
    <jump>Lin'Rankt (KT 116)</jump>
    <asset>Teel'Inet</asset>
   </sys>
-  <sys name="Iri 0120 (KT 76)">
-   <jump>E'Kdal</jump>
-   <jump>Iri 0119 (KT 38)</jump>
-   <jump>Irilia-12 (KT-134)</jump>
-  </sys>
   <sys name="KT 85">
-   <jump>KT 25</jump>
    <jump>RkL 4167</jump>
    <jump>T'Riil'Ka</jump>
   </sys>
@@ -310,8 +288,6 @@
    <asset>T'Talin</asset>
   </sys>
   <sys name="Iri-KR-KC - 1 - 4">
-   <jump>KT 25</jump>
-   <jump>KT 3</jump>
    <jump>Ka'Ralt Crossing</jump>
   </sys>
   <sys name="KT 57">
@@ -369,7 +345,6 @@
    <asset>Hades</asset>
    <asset>Inferno</asset>
   </sys>
-  <sys name="KC-HnH - 1 - 1"/>
   <sys name="BI-KC - 1 - 1">
    <jump>KT 24 - Han'Tenelin</jump>
   </sys>
@@ -384,7 +359,6 @@
    <jump>Sector 52 (KT 52)</jump>
   </sys>
   <sys name="Ka'Ralt Crossing">
-   <jump>Iri 0119 (KT 38)</jump>
    <jump>Iri-KR-KC - 1 - 4</jump>
    <asset>K'Tint</asset>
    <asset>K'Tint Nilal</asset>
@@ -400,11 +374,6 @@
    <jump>KT 35</jump>
    <jump>KT 93</jump>
    <asset>Anel'f Border Station</asset>
-  </sys>
-  <sys name="Iri 0119 (KT 38)">
-   <jump>E'Kdal</jump>
-   <jump>Iri 0120 (KT 76)</jump>
-   <jump>Ka'Ralt Crossing</jump>
   </sys>
   <sys name="Lin'Rankt (KT 116)">
    <jump>KT 269</jump>
@@ -445,6 +414,7 @@
   </sys>
   <sys name="KT 24 - Han'Tenelin">
    <jump>BI-KC - 1 - 1</jump>
+   <jump>KT 804</jump>
    <jump>RkL 1753</jump>
    <asset>Han'Tenelin</asset>
   </sys>
@@ -453,18 +423,15 @@
    <asset>Liklik'Ta</asset>
    <asset>Uk'Llin</asset>
   </sys>
-  <sys name="KT 25">
-   <jump>Iri-KR-KC - 1 - 4</jump>
-   <jump>KT 85</jump>
+  <sys name="KT 258">
+   <jump>Ek'In</jump>
+   <jump>K'Tinaalt (KT 59)</jump>
+   <jump>RkL 3521</jump>
+   <asset>K'Til'n 0001</asset>
+   <asset>T'Talin</asset>
   </sys>
-  <sys name="KT 3">
-   <jump>Iri-KR-KC - 1 - 4</jump>
-   <jump>KT 49</jump>
-   <jump>RkL 5491</jump>
-  </sys>
+  <sys name="KT 302"/>
   <sys name="E'Kdal">
-   <jump>Iri 0119 (KT 38)</jump>
-   <jump>Iri 0120 (KT 76)</jump>
    <asset>Sikt</asset>
   </sys>
   <sys name="RkL 3951">
@@ -476,9 +443,7 @@
    <jump>RkL 3951</jump>
    <jump>T'Riil'Ka</jump>
   </sys>
-  <sys name="KT 162">
-   <jump>KT 80</jump>
-  </sys>
+  <sys name="KT 162"/>
   <sys name="Canterbury">
    <jump>KT 143</jump>
    <jump>KT 66</jump>

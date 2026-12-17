@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Free Adrimai exfiltration routes - Irilia sector">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>In this zone, the Free Adrim have built an influence they use to exfiltrate refugees from the Rith Sphere.</description>
@@ -44,7 +45,6 @@
    <asset>Ortir-9</asset>
    <asset>Raltir-9</asset>
   </sys>
-  <sys name="Iri 0120 (KT 76)"/>
   <sys name="Irilia-13">
    <jump>Ornath</jump>
    <jump>Thotham</jump>
@@ -117,10 +117,10 @@
   <sys name="Irilia-15">
    <jump>Iri 0185</jump>
    <jump>Iri 0214</jump>
-   <asset>Ermel-15</asset>
    <asset>Irilia-15</asset>
-   <asset>Ortir-15</asset>
-   <asset>Raltir-15</asset>
+   <asset>Irn Ermel</asset>
+   <asset>Irn Ortir</asset>
+   <asset>Irn Raltir</asset>
   </sys>
   <sys name="Iri 0185">
    <jump>Iri 0187</jump>
@@ -255,8 +255,8 @@
    <asset>Kerloth Transfer Station</asset>
   </sys>
   <sys name="Skaeth">
-   <jump>Iri 0242</jump>
    <jump>Door of the Eclipse</jump>
+   <jump>Iri 0242</jump>
    <jump>Starfall</jump>
    <asset>Skaeth Border Station</asset>
   </sys>
@@ -384,12 +384,12 @@
    <jump>Thim Mogdi'agh Barum</jump>
   </sys>
   <sys name="Thim Mogdi'agh Barum">
-   <jump>Thim Mogdi'agh Zum</jump>
    <jump>TPL 0056</jump>
+   <jump>Thim Mogdi'agh Zum</jump>
   </sys>
   <sys name="TPL 0056">
-   <jump>Thim Mogdi'agh Barum</jump>
    <jump>TPL 0057</jump>
+   <jump>Thim Mogdi'agh Barum</jump>
   </sys>
   <sys name="TPL 0057">
    <jump>TPL 0055</jump>
@@ -404,13 +404,13 @@
    <jump>TPL 0060</jump>
   </sys>
   <sys name="TPL 0060">
-   <jump>TPL 0061</jump>
    <jump>Starfall</jump>
+   <jump>TPL 0061</jump>
   </sys>
   <sys name="Starfall">
+   <jump>Door of the Eclipse</jump>
    <jump>Skaeth</jump>
    <jump>TPL 0060</jump>
-   <jump>Door of the Eclipse</jump>
   </sys>
   <sys name="Talking Waves">
    <jump>TPL 0041</jump>

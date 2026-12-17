@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Planetarist Alliance - Main Routes">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Planetarist Alliance worlds</description>
@@ -18,6 +19,7 @@
    <jump>Mir</jump>
    <jump>Vikra</jump>
    <jump>Zeta 2 Reticuli</jump>
+   <asset>Lande-Chasles</asset>
    <asset>Nouvelle Mars</asset>
   </sys>
   <sys name="Rocheville">
@@ -26,13 +28,11 @@
    <asset>Rocheville Border Station</asset>
   </sys>
   <sys name="Woodsfield">
-   <jump>Gl 48</jump>
    <jump>PA 0058</jump>
    <jump>Scholzs Star</jump>
    <asset>Amarynn</asset>
   </sys>
   <sys name="Nouvelle-Hong-Kong">
-   <jump>Thalin</jump>
    <asset>Nouvelle-Hong-Kong</asset>
    <asset>Nouvelle-Shenzen</asset>
   </sys>
@@ -87,11 +87,6 @@
   <sys name="PA 0019">
    <jump>LP 33-191</jump>
    <jump>Starsling</jump>
-  </sys>
-  <sys name="PA 0022">
-   <jump>Gl 480</jump>
-   <jump>LP 33-191</jump>
-   <jump>Nobara</jump>
   </sys>
   <sys name="PA 0026">
    <jump>Nobara</jump>
@@ -196,9 +191,7 @@
    <asset>Ryuu Border Station</asset>
   </sys>
   <sys name="Inferno">
-   <jump>Gl 48</jump>
    <jump>Gl 514</jump>
-   <jump>Thalin</jump>
    <asset>Dlanhergh Toll imh Derr</asset>
    <asset>Hades</asset>
    <asset>Inferno</asset>
@@ -247,10 +240,10 @@
    <asset>Coronis</asset>
    <asset>Dagon</asset>
   </sys>
-  <sys name="Gl 48">
-   <jump>Inferno</jump>
-   <jump>Woodsfield</jump>
-   <asset>Cloacina</asset>
+  <sys name="Gl 480">
+   <jump>Devereau's Holds</jump>
+   <jump>Nobara</jump>
+   <asset>Zagreus</asset>
   </sys>
   <sys name="Gl 514">
    <jump>Bursztyn</jump>
@@ -270,7 +263,7 @@
    <jump>Ardilla</jump>
    <jump>Rith no Doa</jump>
    <jump>Sora no Shikyuu</jump>
-   <jump>Thalin</jump>
+   <asset>Greenhill</asset>
    <asset>Wayne's World</asset>
   </sys>
   <sys name="Mahandah">
@@ -304,7 +297,6 @@
   </sys>
   <sys name="LP 33-191">
    <jump>PA 0019</jump>
-   <jump>PA 0022</jump>
    <jump>Sanctuary</jump>
    <asset>Furole</asset>
   </sys>
@@ -409,7 +401,6 @@
    <jump>Devereau's Holds</jump>
    <jump>Gl 480</jump>
    <jump>Koishi</jump>
-   <jump>PA 0022</jump>
    <jump>PA 0026</jump>
    <asset>Oscar</asset>
    <asset>Rosiere</asset>
@@ -423,7 +414,6 @@
   <sys name="Gl 480">
    <jump>Devereau's Holds</jump>
    <jump>Nobara</jump>
-   <jump>PA 0022</jump>
    <asset>Zagreus</asset>
   </sys>
   <sys name="Mir">
@@ -445,11 +435,9 @@
    <asset>Murlene</asset>
    <asset>Orian's Reef</asset>
   </sys>
-  <sys name="Thalin">
-   <jump>Inferno</jump>
-   <jump>Nouvelle-Hong-Kong</jump>
-   <jump>Wayne's World</jump>
-   <asset>Thalin</asset>
+  <sys name="Thalinel">
+   <asset>Thalinel</asset>
+   <asset>Thalinel Station</asset>
   </sys>
   <sys name="Musashi">
    <jump>PA 0096</jump>

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Space Pariahs - Part 3/4 - Ma">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Route of Ma the Pupeteer from the well-known "Space Pariah" novel.</description>
@@ -92,7 +93,6 @@
   </sys>
   <sys name="SC 0002">
    <jump>Orkaria</jump>
-   <jump>Shadow</jump>
   </sys>
   <sys name="Shadow Grave">
    <jump>Al-Wahid's Bluff</jump>
@@ -101,13 +101,8 @@
    <asset>Shadow Grave</asset>
   </sys>
   <sys name="Ssaalin">
-   <jump>CS 0024</jump>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
-  </sys>
-  <sys name="CS 0024">
-   <jump>Rli'eetl</jump>
-   <jump>Ssaalin</jump>
   </sys>
   <sys name="CS 0042">
    <jump>CS 0043</jump>
@@ -117,36 +112,12 @@
    <jump>CS 0042</jump>
    <jump>Ta'ndow</jump>
   </sys>
-  <sys name="CS 0021">
-   <jump>Rli'eetl</jump>
-   <jump>Stii'eenssh</jump>
-  </sys>
   <sys name="Ren'shiin">
    <jump>Iia'Pliin</jump>
    <jump>Ioo'Iiat</jump>
    <asset>Reedal Ebii Trading Station</asset>
    <asset>Ren'sh</asset>
    <asset>Traanil</asset>
-  </sys>
-  <sys name="CS 0010">
-   <jump>CS 0015</jump>
-   <jump>Tee'niak</jump>
-  </sys>
-  <sys name="CS 0015">
-   <jump>CS 0010</jump>
-   <jump>CS 0016</jump>
-  </sys>
-  <sys name="CS 0016">
-   <jump>CS 0015</jump>
-   <jump>CS 0047</jump>
-  </sys>
-  <sys name="CS 0047">
-   <jump>CS 0016</jump>
-   <jump>CS 0046</jump>
-  </sys>
-  <sys name="CS 0046">
-   <jump>CS 0047</jump>
-   <jump>Ka'Alai</jump>
   </sys>
   <sys name="Lalerin">
    <jump>CS 0049</jump>
@@ -183,7 +154,6 @@
   </sys>
   <sys name="Teufelfeuer">
    <jump>Al-Wahid's Bluff</jump>
-   <jump>Shadow</jump>
    <jump>Shadow Grave</jump>
    <jump>Ta'ndow</jump>
    <asset>FeuerRing</asset>
@@ -191,7 +161,6 @@
   </sys>
   <sys name="Al-Wahid's Bluff">
    <jump>Elathon</jump>
-   <jump>Shadow</jump>
    <jump>Shadow Grave</jump>
    <jump>Teufelfeuer</jump>
    <asset>Freeport 5</asset>
@@ -266,12 +235,9 @@
    <asset>Shaa'Sson</asset>
   </sys>
   <sys name="Rli'eetl">
-   <jump>CS 0021</jump>
-   <jump>CS 0024</jump>
    <jump>CS 0042</jump>
   </sys>
   <sys name="Stii'eenssh">
-   <jump>CS 0021</jump>
    <jump>Oto'lk</jump>
   </sys>
   <sys name="Oto'lk">
@@ -279,15 +245,9 @@
    <jump>Stii'eenssh</jump>
   </sys>
   <sys name="Nii'miak">
-   <jump>Art'ig</jump>
    <jump>Oto'lk</jump>
   </sys>
-  <sys name="Art'ig">
-   <jump>Alsh'iiom</jump>
-   <jump>Nii'miak</jump>
-  </sys>
   <sys name="Alsh'iiom">
-   <jump>Art'ig</jump>
    <jump>Ioo'Iiat</jump>
    <asset>Alshiinal Border Station</asset>
   </sys>
@@ -300,11 +260,9 @@
    <jump>Tee'niak</jump>
   </sys>
   <sys name="Tee'niak">
-   <jump>CS 0010</jump>
    <jump>Iia'Pliin</jump>
   </sys>
   <sys name="Ka'Alai">
-   <jump>CS 0046</jump>
    <jump>Lalerin</jump>
   </sys>
   <sys name="At'Shoem">
@@ -316,11 +274,11 @@
    <jump>Eeraniinal</jump>
    <jump>Elnat</jump>
   </sys>
-  <sys name="Shadow">
+  <sys name="Shadow Grave">
    <jump>Al-Wahid's Bluff</jump>
-   <jump>SC 0002</jump>
    <jump>Teufelfeuer</jump>
-   <asset>Shadow Base</asset>
+   <asset>Freeport 3</asset>
+   <asset>Shadow Grave</asset>
   </sys>
  </specific>
 </outfit>
