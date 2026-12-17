@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Shoden Clusters - Main Routes">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Shoden Clusters worlds</description>
@@ -148,7 +149,6 @@
   <sys name="Lizzen">
    <jump>Sh'Rak</jump>
    <jump>ShC 0055</jump>
-   <jump>ShC 0061</jump>
    <asset>Lizzen IV</asset>
   </sys>
   <sys name="ShC 0055">
@@ -275,9 +275,6 @@
    <jump>ShC 0049</jump>
    <jump>ShC 0059</jump>
    <jump>ShC 0060</jump>
-  </sys>
-  <sys name="ShC 0061">
-   <jump>Lizzen</jump>
   </sys>
   <sys name="ShC 0038">
    <jump>ShC 0035</jump>

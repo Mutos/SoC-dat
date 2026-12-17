@@ -31,4 +31,8 @@
 Beware who dare enters in Shoden's territory !</description>
   <bar>Hardened and cyborgized Shodens fighters, waiting for trespassers, and guarding prisonners.</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>

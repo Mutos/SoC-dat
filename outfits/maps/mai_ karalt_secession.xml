@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Ka'Ralt Secession - Main Routes">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Ka'Ralt Secession worlds</description>
@@ -23,7 +24,6 @@
   <sys name="KR 0002">
    <jump>KR 0003</jump>
    <jump>KR 0015</jump>
-   <jump>Ka'Ralt</jump>
   </sys>
   <sys name="KR 0015">
    <jump>KR 0002</jump>
@@ -47,7 +47,6 @@
   <sys name="KR 0006">
    <jump>KR 0007</jump>
    <jump>KR 0011</jump>
-   <jump>Ka'Ralt</jump>
   </sys>
   <sys name="KR 0017">
    <jump>KR 0015</jump>
@@ -130,12 +129,10 @@
    <asset>K'Tint</asset>
    <asset>K'Tint Nilal</asset>
   </sys>
-  <sys name="Ka'Ralt">
-   <jump>KR 0002</jump>
-   <jump>KR 0006</jump>
-   <jump>Ka'Dal</jump>
-   <asset>Ka'Ralt</asset>
-   <asset>Ren'Lin</asset>
+  <sys name="Ka'Ralt Crossing">
+   <jump>Ka'Ralt Corridor</jump>
+   <asset>K'Tint</asset>
+   <asset>K'Tint Nilal</asset>
   </sys>
   <sys name="T'Kell's Reaches">
    <jump>KR 0017</jump>
@@ -157,7 +154,6 @@
   </sys>
   <sys name="Ka'Dal">
    <jump>KR 0003</jump>
-   <jump>Ka'Ralt</jump>
    <jump>Ka'Ralt Corridor</jump>
   </sys>
   <sys name="KR 0003">
@@ -167,10 +163,6 @@
   </sys>
   <sys name="KR 0005">
    <jump>KR 0003</jump>
-   <jump>KR 0031</jump>
-  </sys>
-  <sys name="KR 0031">
-   <jump>KR 0005</jump>
   </sys>
   <sys name="Ka'R'Nk">
    <jump>KR 0012</jump>

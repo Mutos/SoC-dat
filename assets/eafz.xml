@@ -10,8 +10,8 @@
  </GFX>
  <presence>
   <faction>Confederated Sshaad Stars</faction>
-  <value>0.000000</value>
-  <range>0</range>
+  <value>50.000000</value>
+  <range>1</range>
  </presence>
  <general>
   <class>A</class>

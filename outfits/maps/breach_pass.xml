@@ -3,7 +3,7 @@
  <general>
   <mass>0</mass>
   <price>1000</price>
-  <description/>
+  <description>Breach Pass Road</description>
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">

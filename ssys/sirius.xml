@@ -10,7 +10,9 @@
   <x>-2097.928000</x>
   <y>-364.216000</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Micromegas</asset>
+ </assets>
  <jumps>
   <jump target="Argelanders Star">
    <autopos/>

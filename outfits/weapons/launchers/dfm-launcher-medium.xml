@@ -14,5 +14,8 @@
   <amount>50</amount>
   <delay>0.3</delay>
   <reload_time>10</reload_time>
+  <lockon>1</lockon>
+  <arc>10</arc>
+  <ew_target>3</ew_target>
  </specific>
 </outfit>

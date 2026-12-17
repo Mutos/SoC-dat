@@ -14,6 +14,7 @@
   <spfx_armour>ExpM</spfx_armour>
   <duration blowup="armour">1.5</duration>
   <thrust>1200</thrust>
+  <turn>45</turn>
   <speed>1800</speed>
   <damage>
    <type>impact</type>
@@ -21,6 +22,5 @@
    <physical>15</physical>
    <disable>0</disable>
   </damage>
-  <ai>dumb</ai>
  </specific>
 </outfit>

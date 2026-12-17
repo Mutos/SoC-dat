@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Irilia Clan - Main Routes 3/3">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Irilia Clan worlds</description>
@@ -145,10 +146,10 @@
   </sys>
   <sys name="Irilia-15">
    <jump>Iri 0214</jump>
-   <asset>Ermel-15</asset>
    <asset>Irilia-15</asset>
-   <asset>Ortir-15</asset>
-   <asset>Raltir-15</asset>
+   <asset>Irn Ermel</asset>
+   <asset>Irn Ortir</asset>
+   <asset>Irn Raltir</asset>
   </sys>
   <sys name="Iri 0214">
    <jump>Drih Dromae</jump>
@@ -191,10 +192,10 @@
    <asset>Drih Skarae</asset>
    <asset>Irol</asset>
   </sys>
-  <sys name="Irilia-1">
-   <jump>Halisht</jump>
-   <jump>J'ahwom</jump>
-   <asset>Irilia-1</asset>
+  <sys name="Irilia-12 - KT 134">
+   <asset>Elinth</asset>
+   <asset>Irilia-12</asset>
+   <asset>KT-134 Station</asset>
   </sys>
   <sys name="Skaeth">
    <jump>Iri 0242</jump>
@@ -227,7 +228,6 @@
    <asset>Ghanilan</asset>
   </sys>
   <sys name="Halisht">
-   <jump>Irilia-1</jump>
    <asset>Halisht</asset>
    <asset>Halisht Relay</asset>
   </sys>
@@ -325,7 +325,6 @@
    <jump>Thiren</jump>
   </sys>
   <sys name="J'ahwom">
-   <jump>Irilia-1</jump>
    <jump>Oleneth</jump>
    <jump>Rim'oujj</jump>
   </sys>
