@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="Daneb-Ishaal">
+ <pos>
+  <x>5121.293971</x>
+  <y>-3032.615413</y>
+ </pos>
+ <GFX>
+  <space>station-agriculture.png</space>
+  <exterior>scrapped_station.png</exterior>
+ </GFX>
+ <presence>
+  <faction>Candidate Systems</faction>
+  <value>200.000000</value>
+  <range>9</range>
+ </presence>
+ <general>
+  <class>A</class>
+  <population>360000</population>
+  <hide>0.250000</hide>
+  <services>
+   <land/>
+   <refuel/>
+   <bar/>
+   <missions/>
+   <commodity/>
+   <outfits/>
+   <shipyard/>
+  </services>
+  <commodities/>
+  <description>Here is Daneb-Ishaal, the ever-moving capital of the Candidates Systems.
+Each years, it house the main meeting of the Council of Systems, moving thanks to its slingshot-module.
+It's a very cosmopolite place, since among the Sshaads states, the Candidates Systems is nearly the only one too have more co-colonies than the others, hence the multi-species council.</description>
+  <bar>The bar of the Council is more than ever crowded with a very cosmopolite crowd of people, exchanging cheerfully about all sorts of subjetcs : mainly Sshaads, Shapeshifters and Humans of all horizons, and even representents of all the three others species, too ! </bar>
+ </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
+</asset>
