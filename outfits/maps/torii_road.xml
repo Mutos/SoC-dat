@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Torii Road">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Secondary road taken by the Harmand Irregulars to join the Alliance.</description>
@@ -8,9 +9,8 @@
  </general>
  <specific type="map">
   <sys name="Tikk'Nal">
-   <jump>AC-KC - 1 - 3</jump>
-   <jump>AC-KC - 1 - 5</jump>
    <asset>Tikk'Nal Free Traders</asset>
+   <asset>Tk'Takk</asset>
   </sys>
   <sys name="Ashioto">
    <jump>Maru</jump>
@@ -35,42 +35,18 @@
    <asset>Ahra</asset>
   </sys>
   <sys name="Torii T'Kal">
-   <jump>AC-KC - 1 - 2</jump>
    <jump>Maru</jump>
    <asset>Torii T'Kal Station</asset>
   </sys>
-  <sys name="AC-KC - 1 - 2">
-   <jump>AC-KC - 1 - 3</jump>
-   <jump>Torii T'Kal</jump>
-  </sys>
-  <sys name="AC-KC - 1 - 3">
-   <jump>AC-KC - 1 - 2</jump>
-   <jump>Tikk'Nal</jump>
-  </sys>
-  <sys name="AC-KC - 1 - 5">
-   <jump>RkL 1753</jump>
-   <jump>Tikk'Nal</jump>
-  </sys>
   <sys name="RkL 1753">
-   <jump>AC-KC - 1 - 5</jump>
    <jump>KT 24 - Han'Tenelin</jump>
   </sys>
   <sys name="KT 24 - Han'Tenelin">
-   <jump>KC-HnH - 1 - 2</jump>
    <jump>RkL 1753</jump>
    <asset>Han'Tenelin</asset>
   </sys>
-  <sys name="KC-HnH - 1 - 2">
-   <jump>KC-HnH - 1 - 1</jump>
-   <jump>KT 24 - Han'Tenelin</jump>
-  </sys>
-  <sys name="KC-HnH - 1 - 1">
-   <jump>Hoshi no Kushi</jump>
-   <jump>KC-HnH - 1 - 2</jump>
-  </sys>
   <sys name="Hoshi no Kushi">
    <jump>Dwarves' Tunnels</jump>
-   <jump>KC-HnH - 1 - 1</jump>
   </sys>
   <sys name="Dwarves' Tunnels">
    <jump>Hoshi no Kushi</jump>
