@@ -15,15 +15,15 @@
   <asset>E'Af'z</asset>
  </assets>
  <jumps>
-  <jump target="CSS 005">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="CSS 008">
+  <jump target="Arr'in">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
   <jump target="Nii'Zun">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Ott'in">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

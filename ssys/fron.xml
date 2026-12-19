@@ -12,10 +12,6 @@
  </pos>
  <assets/>
  <jumps>
-  <jump target="CSS 008">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
   <jump target="I'Zfraal">
    <autopos/>
    <hide>1.250000</hide>
@@ -25,6 +21,10 @@
    <hide>3.000000</hide>
   </jump>
   <jump target="Nii'Zun">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Ott'in">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
