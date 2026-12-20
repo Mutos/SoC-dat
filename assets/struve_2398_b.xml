@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="Struve 2398 B">
+ <pos>
+  <x>14429.846638</x>
+  <y>-136.074815</y>
+ </pos>
+ <GFX>
+  <space>Y00.png</space>
+  <exterior>traderoom.png</exterior>
+ </GFX>
+ <general>
+  <class>A</class>
+  <population>0</population>
+  <hide>0.250000</hide>
+  <services/>
+ </general>
+</asset>

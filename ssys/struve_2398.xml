@@ -12,6 +12,9 @@
  </pos>
  <assets>
   <asset>Struve 2398 Ab</asset>
+  <asset>Struve 2398 B</asset>
+  <asset>Struve 2398 Bb</asset>
+  <asset>Struve 2398 Bc</asset>
  </assets>
  <jumps>
   <jump target="Copernicus">
