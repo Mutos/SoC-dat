@@ -24,6 +24,10 @@
    <autopos/>
    <hide>1.250000</hide>
   </jump>
+  <jump target="Ary 0067">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
   <jump target="Higgezdrom">
    <autopos/>
    <hide>1.250000</hide>

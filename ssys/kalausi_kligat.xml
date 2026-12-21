@@ -16,7 +16,7 @@
   <asset>Pas'tas</asset>
  </assets>
  <jumps>
-  <jump target="Ind 0012">
+  <jump target="D'elvos">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

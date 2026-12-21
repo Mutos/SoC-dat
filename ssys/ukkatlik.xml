@@ -10,7 +10,10 @@
   <x>2477.952000</x>
   <y>-870.064000</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Ha'Kat'Lik</asset>
+  <asset>K'Zak'Lik</asset>
+ </assets>
  <jumps>
   <jump target="Er'E">
    <autopos/>

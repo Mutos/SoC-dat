@@ -16,16 +16,16 @@
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Ind 0008">
+  <jump target="Ind 0015">
+   <pos x="-9627.450160" y="-728.527855"/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Oggra">
    <pos x="9168.844840" y="9879.460749"/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Ind 0009">
+  <jump target="T'Ardi">
    <pos x="3364.462870" y="-7035.260044"/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="Ind 0015">
-   <pos x="-9627.450160" y="-728.527855"/>
    <hide>1.250000</hide>
   </jump>
  </jumps>

@@ -14,11 +14,11 @@
   <asset>L'Linal't 0012</asset>
  </assets>
  <jumps>
-  <jump target="Ind 0001">
+  <jump target="Ind 0020">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Ind 0020">
+  <jump target="Iye'r">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

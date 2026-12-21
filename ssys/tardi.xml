@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="Ind 0001">
+<ssys name="T'Ardi">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -7,28 +7,24 @@
   <nebula volatility="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>-2026.856000</x>
-  <y>-3337.872000</y>
+  <x>-1995.752000</x>
+  <y>-3597.072000</y>
  </pos>
  <assets/>
  <jumps>
-  <jump target="Achernar (K'igin)">
+  <jump target="D'elvos">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="At'ma">
+  <jump target="Gogen">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Ind 0002">
+  <jump target="Ind 0011">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Ind 0003">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="Ind 0008">
+  <jump target="Oggra">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
