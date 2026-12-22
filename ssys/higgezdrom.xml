@@ -28,12 +28,12 @@
    <pos x="6480.678524" y="-3160.426130"/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Ary 0051">
-   <pos x="-11927.943816" y="-4882.718727"/>
-   <hide>1.250000</hide>
-  </jump>
   <jump target="Ary 0052">
    <pos x="-5445.182949" y="4748.301964"/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Athoran">
+   <pos x="-11927.943816" y="-4882.718727"/>
    <hide>1.250000</hide>
   </jump>
  </jumps>
