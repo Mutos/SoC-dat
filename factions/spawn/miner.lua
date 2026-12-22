@@ -7,11 +7,11 @@ function spawn_patrol ()
     local r = rnd.rnd()
 
     if r < 0.5 then
-        scom.addPilot( pilots, "Miner Mosquito", 20 )
+        scom.addPilot( pilots, "Mosquito", 20 )
     elseif r < 0.8 then
-        scom.addPilot( pilots, "Miner Caravelle", 40 )
+        scom.addPilot( pilots, "Caravelle", 40 )
     else
-        scom.addPilot( pilots, "Miner Eresslih", 45 )
+        scom.addPilot( pilots, "Eresslih", 45 )
     end
 
     return pilots
