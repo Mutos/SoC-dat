@@ -51,9 +51,6 @@
   </sys>
   <sys name="Starsling">
    <jump>Eta Leporis</jump>
-   <jump>PA 0019</jump>
-   <jump>PA 0028</jump>
-   <jump>PA 0029</jump>
    <asset>StarSling Station</asset>
   </sys>
   <sys name="Avenir">
@@ -80,14 +77,6 @@
    <jump>PA 0058</jump>
    <jump>Scholzs Star</jump>
   </sys>
-  <sys name="PA 0029">
-   <jump>Atoum</jump>
-   <jump>Starsling</jump>
-  </sys>
-  <sys name="PA 0019">
-   <jump>LP 33-191</jump>
-   <jump>Starsling</jump>
-  </sys>
   <sys name="PA 0026">
    <jump>Nobara</jump>
    <jump>PA 0108</jump>
@@ -102,19 +91,9 @@
    <jump>PA 0081</jump>
    <jump>PA 0108</jump>
   </sys>
-  <sys name="PA 0028">
-   <jump>Chimalma (GJ 523)</jump>
-   <jump>PA 0119</jump>
-   <jump>Starsling</jump>
-  </sys>
-  <sys name="PA 0119">
-   <jump>PA 0028</jump>
-   <jump>PA 0120</jump>
-  </sys>
   <sys name="PA 0120">
    <jump>Chimalma (GJ 523)</jump>
    <jump>Mahandah</jump>
-   <jump>PA 0119</jump>
   </sys>
   <sys name="PA 0070">
    <jump>Mahandah</jump>
@@ -123,10 +102,6 @@
   <sys name="PA 0081">
    <jump>Belenos</jump>
    <jump>PA 0075</jump>
-  </sys>
-  <sys name="PA 0083">
-   <jump>Belenos</jump>
-   <jump>Mahandah</jump>
   </sys>
   <sys name="PA 0099">
    <jump>Farlander</jump>
@@ -269,7 +244,6 @@
   <sys name="Mahandah">
    <jump>Ardilla</jump>
    <jump>PA 0070</jump>
-   <jump>PA 0083</jump>
    <jump>PA 0120</jump>
    <asset>Al Khor</asset>
    <asset>May</asset>
@@ -284,7 +258,6 @@
   </sys>
   <sys name="Atoum">
    <jump>Ardilla</jump>
-   <jump>PA 0029</jump>
   </sys>
   <sys name="Octavia">
    <jump>Opalka</jump>
@@ -296,14 +269,12 @@
    <jump>Starsling</jump>
   </sys>
   <sys name="LP 33-191">
-   <jump>PA 0019</jump>
    <jump>Sanctuary</jump>
    <asset>Furole</asset>
   </sys>
   <sys name="Chimalma (GJ 523)">
    <jump>Belenos</jump>
    <jump>Omega Andromeda</jump>
-   <jump>PA 0028</jump>
    <jump>PA 0120</jump>
    <asset>Cabracan</asset>
    <asset>Coatlicue</asset>
@@ -317,7 +288,6 @@
    <jump>Chimalma (GJ 523)</jump>
    <jump>Nu Octantis</jump>
    <jump>PA 0081</jump>
-   <jump>PA 0083</jump>
    <asset>Belisama</asset>
   </sys>
   <sys name="Nu Octantis">

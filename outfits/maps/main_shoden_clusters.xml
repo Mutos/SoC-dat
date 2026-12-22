@@ -9,38 +9,13 @@
  </general>
  <specific type="map">
   <sys name="Eshodal">
-   <jump>Rarilash</jump>
-   <jump>ShC 0002</jump>
    <asset>Eshodal Border Station</asset>
-  </sys>
-  <sys name="Rarilash">
-   <jump>Eshodal</jump>
-   <jump>ShC 0002</jump>
-   <jump>ShC 0004</jump>
-   <jump>ShC 0022</jump>
-   <asset>Rarilash Research Station</asset>
   </sys>
   <sys name="Riinshal">
    <jump>CL-ShC - 1 - 1</jump>
-   <jump>ShC 0006</jump>
    <asset>Riinshal Border Station</asset>
   </sys>
-  <sys name="ShC 0002">
-   <jump>Eshodal</jump>
-   <jump>Rarilash</jump>
-   <jump>ShC 0005</jump>
-  </sys>
-  <sys name="ShC 0005">
-   <jump>ShC 0002</jump>
-   <jump>ShC 0006</jump>
-  </sys>
-  <sys name="ShC 0006">
-   <jump>Riinshal</jump>
-   <jump>ShC 0004</jump>
-   <jump>ShC 0005</jump>
-  </sys>
   <sys name="ShC 0022">
-   <jump>Rarilash</jump>
    <jump>ShC 0023</jump>
   </sys>
   <sys name="ShC 0023">
@@ -190,10 +165,6 @@
   </sys>
   <sys name="BI-ShC - 2 - 1">
    <jump>Shoin</jump>
-  </sys>
-  <sys name="ShC 0004">
-   <jump>Rarilash</jump>
-   <jump>ShC 0006</jump>
   </sys>
   <sys name="ShC 0033">
    <jump>ShC 0032</jump>
