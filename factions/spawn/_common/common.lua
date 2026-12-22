@@ -188,7 +188,7 @@ function scom.spawn( pilots, faction, ai )
 
 	-- Actually add the pilots
 	for k,v in ipairs(pilots) do
-		dbg.stdOutput( strPrefix, 1, string.format( "Adding ships \"%s\" with faction \"%s\" and AI \"%s\"", v["pilot"], sFaction, sAI ), boolDebug )
+		dbg.stdOutput( strPrefix, 1, string.format( "Adding ship \"%s\" with faction \"%s\" and AI \"%s\"", v["pilot"], sFaction, sAI ), boolDebug )
 		local p = pilot.addRaw( v["pilot"], sAI, nil, sFaction )
 		if p == nil then
 			dbg.stdOutput( strPrefix, 1, "No pilots actually added", boolDebug )

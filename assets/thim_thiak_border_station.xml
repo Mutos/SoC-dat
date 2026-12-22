@@ -30,4 +30,9 @@
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
+ <tech>
+  <item>Low-tech Generic</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
+ </tech>
 </asset>
