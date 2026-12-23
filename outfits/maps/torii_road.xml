@@ -8,10 +8,6 @@
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
-  <sys name="Tikk'Nal">
-   <asset>Tikk'Nal Free Traders</asset>
-   <asset>Tk'Takk</asset>
-  </sys>
   <sys name="Ashioto">
    <jump>Maru</jump>
    <asset>Ashita</asset>
@@ -36,17 +32,12 @@
   </sys>
   <sys name="Torii T'Kal">
    <jump>Maru</jump>
+   <jump>Mothallah</jump>
    <asset>Torii T'Kal Station</asset>
-  </sys>
-  <sys name="RkL 1753">
-   <jump>KT 24 - Han'Tenelin</jump>
-  </sys>
-  <sys name="KT 24 - Han'Tenelin">
-   <jump>RkL 1753</jump>
-   <asset>Han'Tenelin</asset>
   </sys>
   <sys name="Hoshi no Kushi">
    <jump>Dwarves' Tunnels</jump>
+   <jump>RkL 1018</jump>
   </sys>
   <sys name="Dwarves' Tunnels">
    <jump>Hoshi no Kushi</jump>
@@ -107,6 +98,42 @@
    <jump>Eta Leporis</jump>
    <asset>Mahavikra Flight School</asset>
    <asset>Sanctuary</asset>
+  </sys>
+  <sys name="Mothallah">
+   <jump>Sheratan</jump>
+   <jump>Torii T'Kal</jump>
+  </sys>
+  <sys name="Sheratan">
+   <jump>Mothallah</jump>
+   <jump>Tikk'Nal</jump>
+  </sys>
+  <sys name="Tikk'Nal">
+   <jump>HD 166</jump>
+   <jump>Sheratan</jump>
+   <asset>Tikk'Nal Free Traders</asset>
+   <asset>Tk'Takk</asset>
+  </sys>
+  <sys name="HD 166">
+   <jump>RkL 1753</jump>
+   <jump>Tikk'Nal</jump>
+   <asset>Ko'kol</asset>
+  </sys>
+  <sys name="RkL 1753">
+   <jump>HD 166</jump>
+   <jump>KT 24 - Han'Tenelin</jump>
+  </sys>
+  <sys name="KT 24 - Han'Tenelin">
+   <jump>KT 804</jump>
+   <jump>RkL 1753</jump>
+   <asset>Han'Tenelin</asset>
+  </sys>
+  <sys name="KT 804">
+   <jump>KT 24 - Han'Tenelin</jump>
+   <jump>RkL 1018</jump>
+  </sys>
+  <sys name="RkL 1018">
+   <jump>Hoshi no Kushi</jump>
+   <jump>KT 804</jump>
   </sys>
  </specific>
 </outfit>

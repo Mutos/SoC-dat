@@ -8,11 +8,21 @@
   <gfx_store>map</gfx_store>
  </general>
  <specific type="map">
-  <sys name="Eeraniinal">
-   <jump>Aareli</jump>
-   <asset>Eeraniinal Border Station</asset>
+  <sys name="Ind 0014">
+   <jump>D'elvos</jump>
   </sys>
-  <sys name="Ind 0014"/>
+  <sys name="D'elvos">
+   <jump>Ind 0014</jump>
+   <jump>T'Ardi</jump>
+  </sys>
+  <sys name="T'Ardi">
+   <jump>D'elvos</jump>
+   <jump>Gogen</jump>
+  </sys>
+  <sys name="Gogen">
+   <jump>Aareli</jump>
+   <jump>T'Ardi</jump>
+  </sys>
   <sys name="Aareli">
    <jump>Eeraniinal</jump>
    <jump>Gogen</jump>
@@ -20,8 +30,9 @@
    <asset>Eb'Aareli</asset>
    <asset>Thim Aareli</asset>
   </sys>
-  <sys name="Gogen">
+  <sys name="Eeraniinal">
    <jump>Aareli</jump>
+   <asset>Eeraniinal Border Station</asset>
   </sys>
  </specific>
 </outfit>
