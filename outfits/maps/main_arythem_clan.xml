@@ -35,8 +35,9 @@
    <asset>Themia</asset>
   </sys>
   <sys name="Relit">
-   <jump>Ary 0066</jump>
    <jump>Ithil</jump>
+   <jump>Jehp-Thi'ak-2</jump>
+   <jump>Limeth</jump>
    <asset>Onjit'hei</asset>
    <asset>Relit Station</asset>
   </sys>
@@ -62,6 +63,7 @@
   </sys>
   <sys name="Ary 0007">
    <jump>Ary 0005</jump>
+   <jump>Hath</jump>
   </sys>
   <sys name="Ary 0005">
    <jump>Ary 0004</jump>
@@ -147,6 +149,7 @@
   </sys>
   <sys name="Ary 0050">
    <jump>Ary 0027</jump>
+   <jump>Nurnelit</jump>
   </sys>
   <sys name="Ary 0027">
    <jump>Ary 0025</jump>
@@ -179,10 +182,12 @@
   </sys>
   <sys name="Ary 0048">
    <jump>Ary 0047</jump>
+   <jump>Nurnelit</jump>
   </sys>
   <sys name="Ary 0033">
    <jump>Ary 0034</jump>
    <jump>Ary 0035</jump>
+   <jump>Higgezdrom</jump>
   </sys>
   <sys name="Ary 0034">
    <jump>Ary 0033</jump>
@@ -204,17 +209,14 @@
    <jump>Ary 0045</jump>
    <jump>Ary 0048</jump>
   </sys>
-  <sys name="Ary 0066">
-   <jump>Ithil</jump>
-   <jump>Jehp-Thi'ak-2</jump>
-   <jump>Relit</jump>
-  </sys>
   <sys name="Ary 0070">
    <jump>Ary 0052</jump>
    <jump>Erilanth</jump>
   </sys>
   <sys name="Ary 0052">
    <jump>Ary 0070</jump>
+   <jump>Athoran</jump>
+   <jump>Higgezdrom</jump>
   </sys>
   <sys name="Ary 0037">
    <jump>Ary 0040</jump>
@@ -249,7 +251,7 @@
   </sys>
   <sys name="Ithil">
    <jump>Ary 0037</jump>
-   <jump>Ary 0066</jump>
+   <jump>Limeth</jump>
    <jump>Relit</jump>
    <asset>Ithil ud Arythem</asset>
   </sys>
@@ -273,9 +275,9 @@
    <asset>Erilanth nel Nath</asset>
   </sys>
   <sys name="Jehp-Thi'ak-2">
-   <jump>Ary 0066</jump>
    <jump>Ergal it Nel</jump>
    <jump>Jehp-Thi'ak-1</jump>
+   <jump>Relit</jump>
   </sys>
   <sys name="Jehp-Thi'ak-1">
    <jump>Jaltha</jump>
@@ -344,6 +346,7 @@
    <asset>Sohath</asset>
   </sys>
   <sys name="Ary 0116">
+   <jump>Aroneth</jump>
    <jump>Ary 0112</jump>
   </sys>
   <sys name="Ary 0112">
@@ -397,6 +400,48 @@
    <jump>Ary 0082</jump>
    <jump>Ary 0084</jump>
    <jump>Nurnae</jump>
+  </sys>
+  <sys name="Nurnelit">
+   <jump>Ary 0048</jump>
+   <jump>Ary 0050</jump>
+   <asset>Apek'skar</asset>
+   <asset>Nurnelit Relay</asset>
+   <asset>Ranurn</asset>
+  </sys>
+  <sys name="Athoran">
+   <jump>Ary 0052</jump>
+   <jump>Higgezdrom</jump>
+   <jump>Limeth</jump>
+  </sys>
+  <sys name="Higgezdrom">
+   <jump>Ary 0033</jump>
+   <jump>Ary 0052</jump>
+   <jump>Athoran</jump>
+   <asset>Arythem-8</asset>
+   <asset>Higanth-Blue</asset>
+   <asset>Higanth-Green</asset>
+   <asset>Higanth-White</asset>
+   <asset>Higop'h-Blue</asset>
+   <asset>Higop'h-Green</asset>
+   <asset>Higop'h-White</asset>
+  </sys>
+  <sys name="Limeth">
+   <jump>Athoran</jump>
+   <jump>Ithil</jump>
+   <jump>Relit</jump>
+   <asset>Aradhor</asset>
+   <asset>Kirgeth</asset>
+  </sys>
+  <sys name="Aroneth">
+   <jump>Ary 0116</jump>
+  </sys>
+  <sys name="Hath">
+   <jump>Ary 0007</jump>
+   <asset>Hath Border Station</asset>
+  </sys>
+  <sys name="Arythem-16">
+   <asset>Arythem 16</asset>
+   <asset>Ha'Garr</asset>
   </sys>
  </specific>
 </outfit>

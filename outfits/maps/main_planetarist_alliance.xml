@@ -28,11 +28,13 @@
    <asset>Rocheville Border Station</asset>
   </sys>
   <sys name="Woodsfield">
+   <jump>Gl 48</jump>
    <jump>PA 0058</jump>
    <jump>Scholzs Star</jump>
    <asset>Amarynn</asset>
   </sys>
   <sys name="Nouvelle-Hong-Kong">
+   <jump>RkL 2831 - Sinjiang</jump>
    <asset>Nouvelle-Hong-Kong</asset>
    <asset>Nouvelle-Shenzen</asset>
   </sys>
@@ -51,6 +53,9 @@
   </sys>
   <sys name="Starsling">
    <jump>Eta Leporis</jump>
+   <jump>Gl 877</jump>
+   <jump>Gliese 833</jump>
+   <jump>Parramatta</jump>
    <asset>StarSling Station</asset>
   </sys>
   <sys name="Avenir">
@@ -93,6 +98,7 @@
   </sys>
   <sys name="PA 0120">
    <jump>Chimalma (GJ 523)</jump>
+   <jump>Gamma Pavonis</jump>
    <jump>Mahandah</jump>
   </sys>
   <sys name="PA 0070">
@@ -166,7 +172,9 @@
    <asset>Ryuu Border Station</asset>
   </sys>
   <sys name="Inferno">
+   <jump>Gl 48</jump>
    <jump>Gl 514</jump>
+   <jump>KT 157</jump>
    <asset>Dlanhergh Toll imh Derr</asset>
    <asset>Hades</asset>
    <asset>Inferno</asset>
@@ -243,6 +251,7 @@
   </sys>
   <sys name="Mahandah">
    <jump>Ardilla</jump>
+   <jump>Gl 523</jump>
    <jump>PA 0070</jump>
    <jump>PA 0120</jump>
    <asset>Al Khor</asset>
@@ -258,6 +267,7 @@
   </sys>
   <sys name="Atoum">
    <jump>Ardilla</jump>
+   <jump>Gliese 833</jump>
   </sys>
   <sys name="Octavia">
    <jump>Opalka</jump>
@@ -269,6 +279,7 @@
    <jump>Starsling</jump>
   </sys>
   <sys name="LP 33-191">
+   <jump>Gl 877</jump>
    <jump>Sanctuary</jump>
    <asset>Furole</asset>
   </sys>
@@ -276,6 +287,7 @@
    <jump>Belenos</jump>
    <jump>Omega Andromeda</jump>
    <jump>PA 0120</jump>
+   <jump>Parramatta</jump>
    <asset>Cabracan</asset>
    <asset>Coatlicue</asset>
    <asset>Quetzalcoatl</asset>
@@ -286,6 +298,7 @@
   </sys>
   <sys name="Belenos">
    <jump>Chimalma (GJ 523)</jump>
+   <jump>Gl 523</jump>
    <jump>Nu Octantis</jump>
    <jump>PA 0081</jump>
    <asset>Belisama</asset>
@@ -414,6 +427,48 @@
    <asset>Al Nour</asset>
    <asset>Haasen</asset>
    <asset>Musashi Border Station</asset>
+  </sys>
+  <sys name="KT 157">
+   <jump>Inferno</jump>
+   <jump>RkL 1228</jump>
+  </sys>
+  <sys name="RkL 1228">
+   <jump>KT 157</jump>
+   <jump>RkL 2831 - Sinjiang</jump>
+  </sys>
+  <sys name="RkL 2831 - Sinjiang">
+   <jump>Nouvelle-Hong-Kong</jump>
+   <jump>RkL 1228</jump>
+   <asset>Embruns</asset>
+   <asset>Sinjiang Trading Station</asset>
+   <asset>Vertigo</asset>
+  </sys>
+  <sys name="Gl 877">
+   <jump>LP 33-191</jump>
+   <jump>Starsling</jump>
+  </sys>
+  <sys name="Gliese 833">
+   <jump>Atoum</jump>
+   <jump>Starsling</jump>
+  </sys>
+  <sys name="Parramatta">
+   <jump>Chimalma (GJ 523)</jump>
+   <jump>Gamma Pavonis</jump>
+   <jump>Starsling</jump>
+  </sys>
+  <sys name="Gamma Pavonis">
+   <jump>PA 0120</jump>
+   <jump>Parramatta</jump>
+  </sys>
+  <sys name="Gl 523">
+   <jump>Belenos</jump>
+   <jump>Mahandah</jump>
+   <asset>Gl 523 b</asset>
+  </sys>
+  <sys name="Gl 48">
+   <jump>Inferno</jump>
+   <jump>Woodsfield</jump>
+   <asset>Cloacina</asset>
   </sys>
  </specific>
 </outfit>
