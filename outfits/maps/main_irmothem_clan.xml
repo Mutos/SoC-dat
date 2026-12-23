@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Irmothem Clan - Main Routes">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Irmothem Clan worlds</description>
@@ -96,6 +97,7 @@
   <sys name="Irm 0144">
    <jump>Irm 0145</jump>
    <jump>Irm 0146</jump>
+   <jump>Thim Thi'ak</jump>
   </sys>
   <sys name="Irm 0002">
    <jump>Estan</jump>
@@ -482,6 +484,11 @@
    <jump>Irm 0046</jump>
    <asset>Armoth</asset>
    <asset>Armoth Trade Station</asset>
+  </sys>
+  <sys name="Thim Thi'ak">
+   <jump>Irm 0144</jump>
+   <asset>Thi'ak'skar</asset>
+   <asset>Thim Thi'ak border station</asset>
   </sys>
  </specific>
 </outfit>
