@@ -70,16 +70,10 @@
    <jump>TPL-RQL - 1 - 4</jump>
   </sys>
   <sys name="PA-TPL-RQL - 1 - 2">
-   <jump>PA 0019</jump>
    <jump>Savory Clouds</jump>
-  </sys>
-  <sys name="PA 0019">
-   <jump>PA-TPL-RQL - 1 - 2</jump>
-   <jump>Starsling</jump>
   </sys>
   <sys name="Starsling">
    <jump>A'Tin-2</jump>
-   <jump>PA 0019</jump>
    <asset>StarSling Station</asset>
   </sys>
   <sys name="KC-SC - 1 - 2">
@@ -101,6 +95,7 @@
    <asset>Shadow Grave</asset>
   </sys>
   <sys name="Ssaalin">
+   <asset>Daneb-Ishaal</asset>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
   </sys>

@@ -17,7 +17,13 @@
   <class>A</class>
   <population>0</population>
   <hide>0.250000</hide>
-  <services/>
+  <services>
+   <land/>
+   <bar/>
+  </services>
+  <commodities/>
+  <description>(null)</description>
+  <bar>(null)</bar>
  </general>
  <tech>
   <item>All Ships</item>

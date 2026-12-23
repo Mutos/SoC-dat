@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Arythem Clan - Main Routes">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Arythem Clan worlds</description>
@@ -34,8 +35,9 @@
    <asset>Themia</asset>
   </sys>
   <sys name="Relit">
-   <jump>Ary 0048</jump>
-   <jump>Ary 0050</jump>
+   <jump>Ary 0066</jump>
+   <jump>Ithil</jump>
+   <asset>Onjit'hei</asset>
    <asset>Relit Station</asset>
   </sys>
   <sys name="Ernalthor">
@@ -60,7 +62,6 @@
   </sys>
   <sys name="Ary 0007">
    <jump>Ary 0005</jump>
-   <jump>Hath</jump>
   </sys>
   <sys name="Ary 0005">
    <jump>Ary 0004</jump>
@@ -146,7 +147,6 @@
   </sys>
   <sys name="Ary 0050">
    <jump>Ary 0027</jump>
-   <jump>Relit</jump>
   </sys>
   <sys name="Ary 0027">
    <jump>Ary 0025</jump>
@@ -179,7 +179,6 @@
   </sys>
   <sys name="Ary 0048">
    <jump>Ary 0047</jump>
-   <jump>Relit</jump>
   </sys>
   <sys name="Ary 0033">
    <jump>Ary 0034</jump>
@@ -208,6 +207,7 @@
   <sys name="Ary 0066">
    <jump>Ithil</jump>
    <jump>Jehp-Thi'ak-2</jump>
+   <jump>Relit</jump>
   </sys>
   <sys name="Ary 0070">
    <jump>Ary 0052</jump>
@@ -250,6 +250,7 @@
   <sys name="Ithil">
    <jump>Ary 0037</jump>
    <jump>Ary 0066</jump>
+   <jump>Relit</jump>
    <asset>Ithil ud Arythem</asset>
   </sys>
   <sys name="Ary 0134">
@@ -336,16 +337,14 @@
    <asset>Arnuil</asset>
    <asset>Gah'am</asset>
   </sys>
-  <sys name="Hath">
-   <jump>Ary 0007</jump>
-   <asset>Hath Border Station</asset>
-  </sys>
-  <sys name="Ary 0117">
-   <jump>Ary 0116</jump>
+  <sys name="Hathildrom">
+   <jump>Ary 0125</jump>
+   <jump>Ary 0128</jump>
+   <asset>Hathil</asset>
+   <asset>Sohath</asset>
   </sys>
   <sys name="Ary 0116">
    <jump>Ary 0112</jump>
-   <jump>Ary 0117</jump>
   </sys>
   <sys name="Ary 0112">
    <jump>Ary 0109</jump>

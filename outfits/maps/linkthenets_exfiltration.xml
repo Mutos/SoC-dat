@@ -104,7 +104,25 @@
    <asset>Ishaal</asset>
    <asset>Lalerin</asset>
   </sys>
+  <sys name="Rim'Seii">
+   <jump>Lalerin</jump>
+   <jump>Seii'yeel</jump>
+  </sys>
+  <sys name="Seii'yeel">
+   <jump>Rim'Seii</jump>
+   <jump>Yo'Ardsh</jump>
+  </sys>
+  <sys name="Yo'Ardsh">
+   <jump>Seii'yeel</jump>
+   <jump>Shaa'peliin</jump>
+  </sys>
+  <sys name="Shaa'peliin">
+   <jump>Ssaalin</jump>
+   <jump>Yo'Ardsh</jump>
+  </sys>
   <sys name="Ssaalin">
+   <jump>Shaa'peliin</jump>
+   <asset>Daneb-Ishaal</asset>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
   </sys>

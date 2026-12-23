@@ -7,19 +7,24 @@
   <nebula volatility="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>1938.765760</x>
-  <y>875.406720</y>
+  <x>1048.328000</x>
+  <y>1248.224000</y>
  </pos>
  <assets>
+  <asset>Onjit'hei</asset>
   <asset>Relit Station</asset>
   <asset>Virtual Independent Area 3 Jumps</asset>
  </assets>
  <jumps>
-  <jump target="Ary 0048">
+  <jump target="Ithil">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Ary 0050">
+  <jump target="Jehp-Thi'ak-2">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Limeth">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

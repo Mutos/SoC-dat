@@ -19,11 +19,7 @@
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="CSS 005">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="CSS 008">
+  <jump target="Arr'in">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
@@ -32,6 +28,10 @@
    <hide>1.250000</hide>
   </jump>
   <jump target="I'Zfraal">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Ott'in">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

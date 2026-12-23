@@ -19,14 +19,6 @@
    <asset>Eb'Aareli</asset>
    <asset>Thim Aareli</asset>
   </sys>
-  <sys name="Ind 0008">
-   <jump>Gogen</jump>
-   <jump>Ind 0001</jump>
-  </sys>
-  <sys name="Ind 0001">
-   <jump>Achernar (K'igin)</jump>
-   <jump>Ind 0008</jump>
-  </sys>
   <sys name="Eshii-K'tin">
    <asset>G'Int</asset>
    <asset>K'tin Trade Center</asset>
@@ -47,10 +39,8 @@
   </sys>
   <sys name="Gogen">
    <jump>Aareli</jump>
-   <jump>Ind 0008</jump>
   </sys>
   <sys name="Achernar (K'igin)">
-   <jump>Ind 0001</jump>
    <asset>L'Linal't 0012</asset>
   </sys>
   <sys name="TPL 0096">

@@ -10,9 +10,12 @@
   <x>4302.047680</x>
   <y>41.681280</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Thi'ak'skar</asset>
+  <asset>Thim Thi'ak border station</asset>
+ </assets>
  <jumps>
-  <jump target="Ary 0117">
+  <jump target="Aroneth">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
