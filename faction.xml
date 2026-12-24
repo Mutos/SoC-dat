@@ -554,7 +554,7 @@
   <longname>Hoshi no Hekka</longname>
   <player>0</player>
   <colour>red</colour>
-  <spawn>independent</spawn>
+  <spawn>hnh</spawn>
   <standing>independent</standing>
   <allies>
    <ally>Shadow Complex</ally>
