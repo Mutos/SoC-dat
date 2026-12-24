@@ -2,6 +2,6 @@
 require "factions/spawn/_templates/freighters.lua"
 
 -- Set faction, AI and weight table function for the script
-strFaction = "Free Trader"
+strFaction = "Free Traders"
 strAI      = "trader"
 tabWeights = scom.WeightTable.AllCargos()
