@@ -9,13 +9,16 @@
  </general>
  <specific type="map">
   <sys name="Eshodal">
+   <jump>Relat-1</jump>
+   <jump>Relat-2</jump>
    <asset>Eshodal Border Station</asset>
   </sys>
   <sys name="Riinshal">
-   <jump>CL-ShC - 1 - 1</jump>
+   <jump>Relat-5</jump>
    <asset>Riinshal Border Station</asset>
   </sys>
   <sys name="ShC 0022">
+   <jump>Relat-1</jump>
    <jump>ShC 0023</jump>
   </sys>
   <sys name="ShC 0023">
@@ -33,7 +36,6 @@
    <asset>Shoden Station</asset>
   </sys>
   <sys name="Shoin">
-   <jump>BI-ShC - 2 - 1</jump>
    <jump>ShC 0009</jump>
    <jump>ShC 0010</jump>
    <asset>Shoin Border Station</asset>
@@ -124,6 +126,7 @@
   <sys name="Lizzen">
    <jump>Sh'Rak</jump>
    <jump>ShC 0055</jump>
+   <jump>Shai'Dar</jump>
    <asset>Lizzen IV</asset>
   </sys>
   <sys name="ShC 0055">
@@ -159,12 +162,6 @@
    <jump>Baatal</jump>
    <jump>ShC 0020</jump>
    <jump>ShC 0037</jump>
-  </sys>
-  <sys name="CL-ShC - 1 - 1">
-   <jump>Riinshal</jump>
-  </sys>
-  <sys name="BI-ShC - 2 - 1">
-   <jump>Shoin</jump>
   </sys>
   <sys name="ShC 0033">
    <jump>ShC 0032</jump>
@@ -250,6 +247,36 @@
   <sys name="ShC 0038">
    <jump>ShC 0035</jump>
    <jump>ShC 0037</jump>
+  </sys>
+  <sys name="Relat-1">
+   <jump>Eshodal</jump>
+   <jump>Relat-2</jump>
+   <jump>Relat-3</jump>
+   <jump>ShC 0022</jump>
+   <asset>Rarilash Research Station</asset>
+  </sys>
+  <sys name="Relat-2">
+   <jump>Eshodal</jump>
+   <jump>Relat-1</jump>
+   <jump>Relat-4</jump>
+  </sys>
+  <sys name="Relat-4">
+   <jump>Relat-2</jump>
+   <jump>Relat-5</jump>
+  </sys>
+  <sys name="Relat-5">
+   <jump>Relat-3</jump>
+   <jump>Relat-4</jump>
+   <jump>Riinshal</jump>
+  </sys>
+  <sys name="Relat-3">
+   <jump>Relat-1</jump>
+   <jump>Relat-5</jump>
+  </sys>
+  <sys name="Shai'Dar">
+   <jump>Lizzen</jump>
+   <asset>Dar'an</asset>
+   <asset>Shai'Dar Stronghold</asset>
   </sys>
  </specific>
 </outfit>

@@ -162,6 +162,7 @@
    <jump>Ka'Dal</jump>
   </sys>
   <sys name="KR 0005">
+   <jump>G'Kelsch</jump>
    <jump>KR 0003</jump>
   </sys>
   <sys name="Ka'R'Nk">
@@ -208,12 +209,19 @@
    <jump>Er'E</jump>
    <jump>KR 0029</jump>
    <jump>KR 0033</jump>
+   <asset>Ha'Kat'Lik</asset>
+   <asset>K'Zak'Lik</asset>
   </sys>
   <sys name="KR 0033">
    <jump>Uk'Kat'Lik</jump>
   </sys>
   <sys name="Er'E">
    <jump>Uk'Kat'Lik</jump>
+  </sys>
+  <sys name="G'Kelsch">
+   <jump>KR 0005</jump>
+   <asset>G'Kelsch</asset>
+   <asset>Ha'G'Kelsch</asset>
   </sys>
  </specific>
 </outfit>

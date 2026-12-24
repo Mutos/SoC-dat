@@ -18,7 +18,7 @@
   <population>235000</population>
   <hide>0.250000</hide>
   <services>
-   <land>land_freeAdrimai_res</land>
+   <land>land_freeAdrimai_restrict</land>
    <refuel/>
    <bar/>
    <missions/>
