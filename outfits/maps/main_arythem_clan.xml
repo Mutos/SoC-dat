@@ -16,7 +16,7 @@
   </sys>
   <sys name="T'Ker'T">
    <jump>Ary 0001</jump>
-   <jump>Ary 0003</jump>
+   <jump>Orthem</jump>
    <asset>Erlithal</asset>
    <asset>K'Nin'k</asset>
    <asset>K'Tern</asset>
@@ -71,12 +71,8 @@
    <jump>Ary 0007</jump>
   </sys>
   <sys name="Ary 0004">
-   <jump>Ary 0003</jump>
    <jump>Ary 0005</jump>
-  </sys>
-  <sys name="Ary 0003">
-   <jump>Ary 0004</jump>
-   <jump>T'Ker'T</jump>
+   <jump>Orthem</jump>
   </sys>
   <sys name="Ary 0001">
    <jump>Ary 0020</jump>
@@ -442,6 +438,10 @@
   <sys name="Arythem-16">
    <asset>Arythem 16</asset>
    <asset>Ha'Garr</asset>
+  </sys>
+  <sys name="Orthem">
+   <jump>Ary 0004</jump>
+   <jump>T'Ker'T</jump>
   </sys>
  </specific>
 </outfit>
