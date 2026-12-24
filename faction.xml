@@ -163,7 +163,7 @@
   <longname>Free Traders</longname>
   <player>0</player>
   <colour>silver</colour>
-  <spawn>trader</spawn>
+  <spawn>freetrader</spawn>
   <standing>trader</standing>
   <allies>
   </allies>
