@@ -103,6 +103,10 @@ end
 function scom.choose( stable )
 	local strPrefix = string.format( "common.lua:scom.choose()" )
 	local boolDebug = false
+	
+	if strFaction==nil then
+		strFaction = ""
+	end
 
 	dbg.stdOutput( strPrefix, -1, "entering", boolDebug )
 
