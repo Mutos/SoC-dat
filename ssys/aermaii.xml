@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="CS 0023">
+<ssys name="Aer'maii">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -7,16 +7,24 @@
   <nebula volatility="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>-3067.112000</x>
-  <y>-2347.728000</y>
+  <x>-2923.784000</x>
+  <y>-2348.016000</y>
  </pos>
  <assets/>
  <jumps>
-  <jump target="CS 0043">
+  <jump target="Gil'Tar'neersh">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Rli'eetl">
+  <jump target="Lii'seii">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Ot'seiia">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
+  <jump target="Ta'ndow">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

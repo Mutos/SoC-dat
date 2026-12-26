@@ -70,6 +70,7 @@
    <jump>Savory Clouds</jump>
   </sys>
   <sys name="Ssaalin">
+   <jump>Tati-Natin</jump>
    <asset>Daneb-Ishaal</asset>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
@@ -178,24 +179,18 @@
    <asset>FeuerRing Memorial</asset>
   </sys>
   <sys name="Ta'ndow">
-   <jump>CS 0043</jump>
+   <jump>Aer'maii</jump>
+   <jump>Gil'Tar'neersh</jump>
    <jump>Teufelfeuer</jump>
    <asset>La Ranette</asset>
    <asset>Lenett</asset>
    <asset>Ol'mine</asset>
    <asset>Shadow Bonfire</asset>
   </sys>
-  <sys name="CS 0043">
-   <jump>CS 0042</jump>
-   <jump>Ta'ndow</jump>
-  </sys>
-  <sys name="CS 0042">
-   <jump>CS 0043</jump>
-   <jump>Rli'eetl</jump>
-  </sys>
   <sys name="Rli'eetl">
    <jump>Ask'eloi</jump>
-   <jump>CS 0042</jump>
+   <jump>Lii'seii</jump>
+   <jump>Tati-Natin</jump>
   </sys>
   <sys name="Ask'eloi">
    <jump>Rli'eetl</jump>
@@ -325,6 +320,25 @@
   <sys name="Eeraniinal">
    <jump>Raam'Lik</jump>
    <asset>Eeraniinal Border Station</asset>
+  </sys>
+  <sys name="Aer'maii">
+   <jump>Lii'seii</jump>
+   <jump>Gil'Tar'neersh</jump>
+   <jump>Ta'ndow</jump>
+  </sys>
+  <sys name="Lii'seii">
+   <jump>Aer'maii</jump>
+   <jump>Rli'eetl</jump>
+  </sys>
+  <sys name="Gil'Tar'neersh">
+   <jump>Aer'maii</jump>
+   <jump>Ta'ndow</jump>
+   <asset>Gil'Gir</asset>
+   <asset>At'erlin</asset>
+  </sys>
+  <sys name="Tati-Natin">
+   <jump>Rli'eetl</jump>
+   <jump>Ssaalin</jump>
   </sys>
  </specific>
 </outfit>
