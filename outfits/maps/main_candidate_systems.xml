@@ -33,6 +33,7 @@
   <sys name="Ssaalin">
    <jump>Shaa'peliin</jump>
    <jump>Tati-Natin</jump>
+   <asset>Daneb-Ishaal</asset>
    <asset>Ershell</asset>
    <asset>Ssaalin</asset>
   </sys>
@@ -61,19 +62,6 @@
    <jump>CS 0036</jump>
    <jump>Ee'A</jump>
   </sys>
-  <sys name="CS 0042">
-   <jump>CS 0043</jump>
-   <jump>Rli'eetl</jump>
-  </sys>
-  <sys name="CS 0023">
-   <jump>CS 0043</jump>
-   <jump>Rli'eetl</jump>
-  </sys>
-  <sys name="CS 0043">
-   <jump>CS 0023</jump>
-   <jump>CS 0042</jump>
-   <jump>CS 0057</jump>
-  </sys>
   <sys name="O'Shaa">
    <jump>CS 0036</jump>
    <jump>Elnat</jump>
@@ -94,13 +82,9 @@
    <jump>Re'Giit</jump>
   </sys>
   <sys name="Ioh'Sen">
-   <jump>CS 0057</jump>
+   <jump>Gil'Tar'neersh</jump>
    <jump>El'Aaerin</jump>
    <jump>To'Tol</jump>
-  </sys>
-  <sys name="CS 0057">
-   <jump>CS 0043</jump>
-   <jump>Ioh'Sen</jump>
   </sys>
   <sys name="Stii'eenssh">
    <jump>Oto'lk</jump>
@@ -250,8 +234,8 @@
    <jump>Miners' Crossroad</jump>
   </sys>
   <sys name="Rli'eetl">
-   <jump>CS 0023</jump>
-   <jump>CS 0042</jump>
+   <jump>Ot'seiia</jump>
+   <jump>Lii'seii</jump>
    <jump>Tati-Natin</jump>
   </sys>
   <sys name="Oslem">
@@ -370,6 +354,25 @@
   <sys name="Ossa'yee">
    <jump>Rim'Seii</jump>
    <jump>Sa'r-Ar'tliin</jump>
+  </sys>
+  <sys name="Gil'Tar'neersh">
+   <jump>Aer'maii</jump>
+   <jump>Ioh'Sen</jump>
+   <asset>Gil'Gir</asset>
+   <asset>At'erlin</asset>
+  </sys>
+  <sys name="Aer'maii">
+   <jump>Ot'seiia</jump>
+   <jump>Lii'seii</jump>
+   <jump>Gil'Tar'neersh</jump>
+  </sys>
+  <sys name="Lii'seii">
+   <jump>Aer'maii</jump>
+   <jump>Rli'eetl</jump>
+  </sys>
+  <sys name="Ot'seiia">
+   <jump>Aer'maii</jump>
+   <jump>Rli'eetl</jump>
   </sys>
  </specific>
 </outfit>
