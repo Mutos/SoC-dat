@@ -35,11 +35,9 @@
    <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
   </commodities>
-  <description>Of the twin planets that give its name to the system, Aareli is the most adapted to complementarist life, with its forests covering most of the continents and good biocompatibility to sshaad life, even if shapeshifters must be wary of some chemically aggressive local fauna. Of course, the very sturdy Rithai do not have this problem. It has a population roughly 1/3 Sshaads, 1/3 Shapeshifters and 1/3 Rithai and is mainly administered by Baartish, with Arythem representatives.
-
-The co-colonies were designed from the start with cooperation in mind and are powerful examples of what complementarism can achieve. They work in unison to exploit the rich ores from the planet and a nearby asteroids field, and have yet to fully explore the potential of the local ecosystems.
-  </description>
-  <bar>Sshaad, Shapeshifters and rithai celebrating life, singing in unison under the canopy.</bar>
+  <description>Of the twin planets that give its name to the system, Aareli is the most adapted to complementarist life, with its forests covering most of the continents and good biocompatibility to sshaad life, even if shapeshifters must be wary of some chemically aggressive local fauna. Of course, the very sturdy Rithai do not have this problem. The population is roughly 1/2 Sshaads, 1/4 Shapeshifters and 1/4 Rithai and is mainly administered by Baartish officials, with Arythem representatives.
+The co-colonies were designed from the start with cooperation in mind and are powerful examples of what complementarism can achieve. They work in unison to exploit the rich ore from the planet and a nearby asteroids field, and have yet to fully explore the potential of the local ecosystems. </description>
+  <bar>Sshaads, Shapeshifters and Rithai celebrating life, singing in unison under the vast canopy of the outdoors taverns. </bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>
