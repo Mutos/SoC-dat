@@ -33,10 +33,10 @@
    <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
   </commodities>
-  <description>This station has been built by a small group of pirates, the Ker'Esh gang, to intercept convoys running the Aan-route between Aan-Lales in the fringes of the Baartish intersystems, especially trough the road between Shaan Baartish and the Door of Lalerin.
-In the end of the first fringes wars, they discover a new jump road to Aareli system, in the border of sshaad space and Irilia, and starting to raid it. But with the help of Irilian, Aarelian repelled the pirates, and the Irilia even settled the outpost of Ssu'Eltth in the Aan sector to counter the pirates. Later, the discovery of a route to Tsaa'lisht give sthem the opportunity to also prey far more away in the Baartish border.
-This activity has attracted other pirates squadrons, which allowed the original crew to extend the station far beyond its former importance. Now it is forming a true pirate power ready to claim the whole Aan sector !</description>
-  <bar>Overdrunks pirates chanting space chanty in the halls of Aan-Inod.</bar>
+  <description>This station has been built by a small group of pirates, the Ker'Esh gang, to intercept convoys running the Aan-route between Aan-Lales and the fringes of Baartish Intersystems space, especially through the jump route between Shaan Baartish and the Door of Lalerin.
+In the end of the First Fringes Wars, the pirates discovered a new jump route to the Aareli system, on the Sshaad-Irilia border, and started to raid it. But with the help of Irilian, Aarelian repelled the pirates, and the Irilia even settled the outpost of Ssu'Eltth in the Aan sector to counter the pirate incursions.
+Later, the discovery of a route to Tsaa'lisht gave them the opportunity to prey further away in Baartish space. This activity has attracted other pirates squadrons, which allowed the original crew to extend the station far beyond its former importance. Now it is forming a true pirate power ready to claim the whole Aan sector... </description>
+  <bar>Fierce-looking but often overdrunks pirates, chanting space shanties in the great tavern's halls of Aan-Inod. </bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>
