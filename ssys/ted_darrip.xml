@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="Iri-PA-CL - 1 - 1">
+<ssys name="Ted Darrip">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -7,16 +7,16 @@
   <nebula volatility="0.000000">0.000000</nebula>
  </general>
  <pos>
-  <x>496.024000</x>
-  <y>-1018.896000</y>
+  <x>1665.880000</x>
+  <y>-1437.072000</y>
  </pos>
  <assets/>
  <jumps>
-  <jump target="Kadzyek Thurn">
+  <jump target="Irilia-17">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Nouvelle-Hong-Kong">
+  <jump target="Kadzyek Thurn">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

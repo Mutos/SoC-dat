@@ -23,9 +23,10 @@
    <missions/>
   </services>
   <commodities/>
-  <description>AG-18 was once a research station and laboratory from the Globecorp Company. It was a secretive place until the revelation of the infamous Hunchbacks' affair. It was revealed by a whistleblower, that the company worked on sentient Biomechas, using Human DNA. When journalists rushed on the place, no proofs where found, but the reputation of Globecorp was already tarnished. 
-Nowadays, the station was abandonned since decades, and become a place for squatters and space-urbex. Only very recently, the place has been reclaimed by some new owner.</description>
-  <bar>The Halls of AG-18 are under heavy remedial works, so there is mainly construction workers, but the weared walls of the station retains fantoms of the past... and their whispers are terrifying.</bar>
+  <description>AG-18 was once a research and laboratory station from the human Globecorp Company. It was a secretive place until the revelation of the infamous Hunchbacks' affair. A whistleblower leaked information, that the company worked on sentient biomechas using Human DNA. 
+However, when journalists rushed to the place, no proofs where found, but the reputation of Globecorp was already tarnished and the station itself was no longer considered safe.
+Nowadays, the station has been abandonned since decades and has long become a place for squatters and space-urbex. It has been recently rumored, that the place has been reclaimed by still-discreet new owner. What they plan for the station is however unknown... </description>
+  <bar>The large halls are under heavy remedial work, so most patrons are construction workers. The worn-out walls retain fantoms of the past... and their whispers are terrifying.</bar>
  </general>
  <tech>
   <item>All Ships</item>

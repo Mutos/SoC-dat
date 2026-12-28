@@ -48,7 +48,7 @@ function create ()
    -- Some stuff has more chance then others
    num = rnd.int(12)
    if num < 5 then
-      cargo = "Food"
+      cargo = "Generic Food"
    elseif num < 8 then
       cargo = "Ore"
    elseif num < 10 then

@@ -33,11 +33,9 @@
    <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
   </commodities>
-  <description>Another pirate base posing as an abandonned station, Aan-Relink lies near the Aan-route, but it has more hardships to overcome than Aan-Inod, because it has no link to another target zone.
-
-However, it is rumored that some nearby systems might have been purgatorian colonies millenia ago and still hold valuable remnants. This has prompted exploration expeditions, some of which never came back...
-  </description>
-  <bar>Drunks pirates explorers boasting about so-called "Purgatorians remnants" discoveries tales with colleagues.</bar>
+  <description>Another pirate base posing as an abandonned station, Aan-Relink lies near the Aan-route, but its survival is harder than Aan-Imod's, because it has no easy access to target zones.
+However, it is rumored that some nearby systems might hold valuable purgatorian remnants. This has prompted independant explorers to come to the sector. Some of them came back empty-handed, others never came back... </description>
+  <bar>Drunken pirates and explorers boasting about tales of discovering so-called "Purgatorians remnants". </bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>

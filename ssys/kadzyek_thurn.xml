@@ -11,15 +11,17 @@
   <y>-1229.712000</y>
  </pos>
  <assets>
+  <asset>Darrip</asset>
   <asset>Kadzyek Thurn</asset>
+  <asset>Poseidon Human Platform</asset>
  </assets>
  <jumps>
-  <jump target="Iri-PA-CL - 1 - 1">
-   <autopos/>
+  <jump target="HAT-P-11">
+   <pos x="3685.289635" y="-2002.370935"/>
    <hide>1.250000</hide>
   </jump>
-  <jump target="Iri-PA-CL - 1 - 3">
-   <autopos/>
+  <jump target="Ted Darrip">
+   <pos x="6141.110132" y="-611.437458"/>
    <hide>1.250000</hide>
   </jump>
  </jumps>

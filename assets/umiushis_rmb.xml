@@ -32,8 +32,8 @@
    <commodity>K'Rinn Food</commodity>
    <commodity>Medicine</commodity>
   </commodities>
-  <description>Nested in a crater of the moonlet Umiushi, stand the Research and Monitoring base of Ashioto. No-one can land on Purgatoire before having been registered and controlled on the Base or on one of its annexes.</description>
-  <bar>A small group of security personnel and visiting Travellers and Spacers.</bar>
+  <description>Nested in a crater of the moonlet Umiushi, stand the Research and Monitoring base of Ashioto. No-one can land on Purgatoire before having been registered and controlled on the Base or on one of its annexes on the others stations orbiting the wounded planet. </description>
+  <bar>A small group of security personnel and visiting Travellers and Spacers, waiting for their passes to Ashioto to be checked. </bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>
