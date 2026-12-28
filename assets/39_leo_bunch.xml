@@ -21,6 +21,7 @@
    <land/>
    <bar/>
    <missions/>
+   <commodity/>
   </services>
   <commodities/>
   <description>A cluster of small asteroids-based habitats, populated by astroidian miners. </description>
