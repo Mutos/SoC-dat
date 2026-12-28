@@ -10,12 +10,12 @@
  </GFX>
  <presence>
   <faction>Candidate Systems</faction>
-  <value>0.000000</value>
-  <range>0</range>
+  <value>100.000000</value>
+  <range>2</range>
  </presence>
  <general>
   <class>A</class>
-  <population>0</population>
+  <population>20000</population>
   <hide>0.250000</hide>
   <services>
    <land/>
@@ -30,4 +30,8 @@
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>
