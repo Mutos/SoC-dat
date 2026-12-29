@@ -102,7 +102,7 @@ end
 --
 function scom.choose( stable )
 	local strPrefix = string.format( "common.lua:scom.choose()" )
-	local boolDebug = false
+	local boolDebug = true
 	
 	if strFaction==nil then
 		strFaction = ""

@@ -1,16 +1,18 @@
 require "factions/spawn/_common/common.lua"
 
+strFaction = "Stellar Police"
 
 -- @brief Spawns a single human patrol ship.
 function spawn_patrol ()
 	 local pilots = {}
-	 local spships = {{"Akk'Ti'Makkt", 6},
-							 {"Nelk'Tan", 6},
-							 {"Angry Bee Fighter", 8},
-							 {"Bao Zheng", 4},
-							 {"Eclair d'Etoiles", 15},
-							 {"T'Kalt Patrol", 10}
-							}
+	 local spships = {
+	 				  {"Akk'Ti'Makkt", 6},
+					  {"Nelk'Tan", 6},
+					  {"Angry Bee Fighter", 8},
+					  {"Bao Zheng", 4},
+					  {"Eclair d'Etoiles", 15},
+					  {"T'Kalt Patrol", 10}
+					 }
 	 
 	 local select = rnd.rnd(1, #spships)
 	 
