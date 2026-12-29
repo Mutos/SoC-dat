@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<asset name="Asteroids Field 920145">
+<asset name="Toenn-Vor Fields">
  <pos>
-  <x>3194.799994</x>
-  <y>12875.043975</y>
+  <x>5322.891768</x>
+  <y>8312.692095</y>
  </pos>
  <GFX>
   <space>asteroids-006.png</space>

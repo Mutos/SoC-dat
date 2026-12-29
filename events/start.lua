@@ -1,3 +1,9 @@
+--[[
+<?xml version='1.0' encoding='utf8'?>
+<event name="start_event">
+ <trigger>none</trigger>
+</event>
+--]]
 -- Prepare variables
 startupSystem = "Ek'In"
 menuTitle = {}
@@ -7,9 +13,9 @@ menuOptions = {}
 ridiculousMoney = 100000000
 
 -- localization stuff, translators would work here
-lang = naev.lang()
-if lang == "es" then
-else -- default english
+-- lang = naev.lang()
+-- if lang == "es" then
+-- else -- default english
 	-- Character species menu
 	menuTitle ["Species"] = "Choose Player Character species"
 	menuComment ["Species"] = "You will first have to choose a species for your character among: \n\n\027bK'Rinns\0270: pacifist arthropoids specialized in AI and trade, \n\n\027bRithai\0270: warlike feline centauroids with a deep sense of honor, \n\n\027bHumans\0270: selfish primates with a crush on technology, \n\n\027bPupeteers\0270: respectful symbiots living on gengineered animals, \n\n\027bSshaads\0270: reptilo-avian anarchs split between multiple factions, \n\n\027bShapeshifters\0270: recent spacegoers, invaded by Sshaad factions."
@@ -58,7 +64,7 @@ else -- default english
 	menuOptions ["Money"] = {}
 	menuOptions ["Money"]["Regular"] = "Regular amount of money"
 	menuOptions ["Money"]["Ridiculous"] = "DEBUG : ridiculously high sum"
-end
+-- end
 
 function name()
 	local names = {

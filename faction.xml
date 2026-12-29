@@ -61,7 +61,7 @@
   <longname>Spacers</longname>
   <player>0</player>
   <colour>Grey40</colour>
-  <spawn>miner</spawn>
+  <spawn>spacers</spawn>
   <standing>miner</standing>
   <equip>miner</equip>
   <allies>
@@ -177,7 +177,7 @@
   <logo>trader</logo>
   <longname>Innovari</longname>
   <player>3</player>
-  <spawn>independent</spawn>
+  <spawn>innovari</spawn>
   <standing>independent</standing>
   <allies>
   </allies>
@@ -192,7 +192,7 @@
   <longname>Joint Peacekeepers Corps</longname>
   <player>0</player>
   <colour>blue</colour>
-  <spawn>trader</spawn>
+  <spawn>jpkc</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Alliance</ally>
@@ -249,7 +249,7 @@
   <longname>Rithai Kemae</longname>
   <player>0</player>
   <colour>LightBlue</colour>
-  <spawn>trader</spawn>
+  <spawn>kemae</spawn>
   <standing>trader</standing>
   <enemies>
    <enemy>Pirate</enemy>
@@ -265,7 +265,7 @@
   <longname>Irilia Clan</longname>
   <player>0</player>
   <colour>purple</colour>
-  <spawn>trader</spawn>
+  <spawn>irilia</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Pei Clan-Family</ally>
@@ -285,7 +285,7 @@
   <longname>Irmothem Clan</longname>
   <player>0</player>
   <colour>yellow</colour>
-  <spawn>trader</spawn>
+  <spawn>irmothem</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Erdil Clan</ally>
@@ -302,7 +302,7 @@
   <longname>Erdil Clan</longname>
   <player>0</player>
   <colour>orange</colour>
-  <spawn>trader</spawn>
+  <spawn>erdil</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Irmothem Clan</ally>
@@ -319,7 +319,7 @@
   <longname>Arythem Clan</longname>
   <player>0</player>
   <colour>green</colour>
-  <spawn>trader</spawn>
+  <spawn>arythem</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Baartish Intersystems</ally>
@@ -338,7 +338,7 @@
   <longname>Jenac nah Ikar</longname>
   <player>0</player>
   <colour>red</colour>
-  <spawn>trader</spawn>
+  <spawn>jenac</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Gham Garri</ally>
@@ -358,7 +358,7 @@
   <longname>Free Adrimai</longname>
   <player>0</player>
   <colour>MidnightBlue</colour>
-  <spawn>trader</spawn>
+  <spawn>ardimai</spawn>
   <standing>trader</standing>
   <enemies>
    <enemy>Gham Garri</enemy>
@@ -390,7 +390,7 @@
   <longname>Planetarist Alliance</longname>
   <player>0</player>
   <colour>yellow</colour>
-  <spawn>trader</spawn>
+  <spawn>alliance</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Joint Peacekeepers Corps</ally>
@@ -413,7 +413,7 @@
   <longname>Aragwedyr Clan</longname>
   <player>0</player>
   <colour>yellow</colour>
-  <spawn>trader</spawn>
+  <spawn>aragwedyr</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Alliance</ally>
@@ -433,7 +433,7 @@
   <longname>Pei Clan-Family</longname>
   <player>0</player>
   <colour>green</colour>
-  <spawn>trader</spawn>
+  <spawn>pei</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Irilia Clan</ally>
@@ -491,7 +491,7 @@
   <longname>Ziffel Empire</longname>
   <player>0</player>
   <colour>green</colour>
-  <spawn>independent</spawn>
+  <spawn>ziffel</spawn>
   <standing>independent</standing>
   <allies>
    <ally>Core League</ally>
@@ -504,7 +504,7 @@
   <longname>Banthory Autarcy</longname>
   <player>0</player>
   <colour>green</colour>
-  <spawn>independent</spawn>
+  <spawn>banthory</spawn>
   <standing>independent</standing>
   <allies>
    <ally>Core League</ally>
@@ -517,7 +517,7 @@
   <longname>Purple Trail</longname>
   <player>0</player>
   <colour>purple</colour>
-  <spawn>trader</spawn>
+  <spawn>purple</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Akta Manniskor</ally>
@@ -536,7 +536,7 @@
   <longname>Akta Manniskor</longname>
   <player>0</player>
   <colour>DarkPurple</colour>
-  <spawn>independent</spawn>
+  <spawn>akta</spawn>
   <standing>independent</standing>
   <allies>
    <ally>Purple Trail</ally>
@@ -567,7 +567,7 @@
   <longname>Children of the Stars</longname>
   <player>0</player>
   <colour>green</colour>
-  <spawn>trader</spawn>
+  <spawn>children</spawn>
   <standing>trader</standing>
   <enemies>
    <enemy>Pirate</enemy>
@@ -580,7 +580,7 @@
   <longname>Shadow Complex</longname>
   <player>0</player>
   <colour>LightBlue</colour>
-  <spawn>trader</spawn>
+  <spawn>shadow</spawn>
   <standing>trader</standing>
  <allies>
    <ally>HnH</ally>
@@ -603,7 +603,7 @@
   <longname>Ashioto Cluster</longname>
   <player>0</player>
   <colour>orange</colour>
-  <spawn>trader</spawn>
+  <spawn>ashioto</spawn>
   <standing>trader</standing>
   <enemies>
    <enemy>Pirate</enemy>
@@ -620,7 +620,7 @@
   <longname>Thirteen Planets League</longname>
   <player>0</player>
   <colour>green</colour>
-  <spawn>trader</spawn>
+  <spawn>13planets</spawn>
   <standing>trader</standing>
   <enemies>
    <enemy>Pirate</enemy>
@@ -640,7 +640,7 @@
   <longname>Red Quadrant League</longname>
   <player>0</player>
   <colour>red</colour>
-  <spawn>trader</spawn>
+  <spawn>redquadrant</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Shadow Complex</ally>
@@ -660,7 +660,7 @@
   <longname>Wandering Domains</longname>
   <player>0</player>
   <colour>blue</colour>
-  <spawn>trader</spawn>
+  <spawn>wanderingdomains</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Complementarist Protectorate</ally>
@@ -690,7 +690,7 @@
   <longname>Instrumentality Company</longname>
   <player>0</player>
   <colour>aqua</colour>
-  <spawn>trader</spawn>
+  <spawn>instrumentality</spawn>
   <standing>trader</standing>
   <enemies>
    <enemy>Pirate</enemy>
@@ -744,7 +744,7 @@
   <longname>Daneb Anarchs</longname>
   <player>0</player>
   <colour>yellow</colour>
-  <spawn>trader</spawn>
+  <spawn>anarchs</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Baartish Intersystems</ally>
@@ -772,7 +772,7 @@
   <longname>Complementarist Protectorate</longname>
   <player>0</player>
   <colour>LightBlue</colour>
-  <spawn>trader</spawn>
+  <spawn>complementarist</spawn>
   <standing>trader</standing>
   <allies>
    <ally>Shadow Complex</ally>
@@ -794,7 +794,7 @@
   <longname>Candidate Systems</longname>
   <player>0</player>
   <colour>Cyan</colour>
-  <spawn>trader</spawn>
+  <spawn>candidate</spawn>
   <standing>trader</standing>
   <enemies>
    <enemy>Pirate</enemy>
@@ -824,7 +824,7 @@
   <longname>Ren'sh Planetary Council</longname>
   <player>0</player>
   <colour>aqua</colour>
-  <spawn>trader</spawn>
+  <spawn>rensh</spawn>
   <standing>trader</standing>
   <enemies>
    <enemy>Pirate</enemy>
@@ -845,7 +845,7 @@
   <longname>Proteous Resistance</longname>
   <player>0</player>
   <colour>MidnightBlue</colour>
-  <spawn>trader</spawn>
+  <spawn>resistance</spawn>
   <standing>trader</standing>
   <enemies>
    <enemy>Complementarist Protectorate</enemy>
@@ -859,7 +859,7 @@
   <longname>Independent Stars</longname>
   <player>0</player>
   <colour>aqua</colour>
-  <spawn>trader</spawn>
+  <spawn>indepstars</spawn>
   <standing>trader</standing>
  </faction>
  <faction>
@@ -869,7 +869,7 @@
   <longname>Confederated Sshaad Stars</longname>
   <player>0</player>
   <colour>green</colour>
-  <spawn>trader</spawn>
+  <spawn>confed</spawn>
   <standing>trader</standing>
  </faction>
  <faction>
@@ -879,7 +879,7 @@
   <longname>Local Police Forces</longname>
   <player>0</player>
   <colour>blue</colour>
-  <spawn>stellarpolice</spawn>
+  <spawn>patrol</spawn>
   <standing>stellarpolice</standing>
   <allies>
    <ally>Core League</ally>

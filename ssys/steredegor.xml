@@ -10,7 +10,9 @@
   <x>-1933.256000</x>
   <y>710.832000</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Toenn-Vor Fields</asset>
+ </assets>
  <jumps>
   <jump target="Crossover">
    <autopos/>
