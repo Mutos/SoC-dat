@@ -15,13 +15,15 @@
  </presence>
  <general>
   <class>A</class>
-  <population>100</population>
+  <population>750</population>
   <hide>2.000000</hide>
   <services>
    <land/>
    <refuel/>
    <bar/>
    <missions/>
+   <commodity/>
+   <outfits/>
    <blackmarket/>
   </services>
   <commodities/>

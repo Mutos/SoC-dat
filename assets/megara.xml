@@ -6,12 +6,32 @@
  </pos>
  <GFX>
   <space>M06.png</space>
-  <exterior>desertic.png</exterior>
+  <exterior>forest2.png</exterior>
  </GFX>
+ <presence>
+  <faction>Core League</faction>
+  <value>150.000000</value>
+  <range>2</range>
+ </presence>
  <general>
   <class>A</class>
-  <population>0</population>
+  <population>100000</population>
   <hide>0.250000</hide>
-  <services/>
+  <services>
+   <land/>
+   <refuel/>
+   <bar/>
+   <missions/>
+   <commodity/>
+   <outfits/>
+   <shipyard/>
+  </services>
+  <commodities/>
+  <description>(null)</description>
+  <bar>(null)</bar>
  </general>
+ <tech>
+  <item>All Ships</item>
+  <item>All Outfits</item>
+ </tech>
 </asset>
