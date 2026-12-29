@@ -358,7 +358,7 @@
   <longname>Free Adrimai</longname>
   <player>0</player>
   <colour>MidnightBlue</colour>
-  <spawn>ardimai</spawn>
+  <spawn>adrimai</spawn>
   <standing>trader</standing>
   <enemies>
    <enemy>Gham Garri</enemy>
