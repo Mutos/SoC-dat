@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Morpheus Station">
  <pos>
-  <x>5508.441610</x>
-  <y>5536.198900</y>
+  <x>5508.44161</x>
+  <y>5536.1989</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-002-Fighters-Base.png</space>
@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Proteous Resistance</faction>
-  <value>500.000000</value>
+  <value>125.0</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>25650</population>
-  <hide>1.250000</hide>
+  <hide>1.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>This remote station is the first Resistance settlement outside Tshiaa'rint.
 
@@ -44,9 +44,9 @@ It is secretly conducting an ambitious exploration program to find a sshaads-fre
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Shapeshifter Sphere</item>
+  <item>Regular Generic</item>
   <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

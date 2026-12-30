@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>700.000000</value>
+  <value>150</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>2153000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>A lush paradise orbiting a spectacular gas giant named "Utsukushi", the Japanese word for "beautiful", Eden is the only largely colonized planet in the Hoshi no Hekka and is a legend in its own right among Spacers.
 
@@ -45,9 +45,9 @@ The planet and the entire system are fiercely protected by all HnH people. There
   <bar>Proud Hekkan people telling some tourists embellished tales of deep space adventures.</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

@@ -10,37 +10,37 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>67000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>This planetoid is by far ore-richer than many asteroids belts, and despite hellish conditions, its mining settlement is thriving.
   </description>
   <bar>Mostly Human miners dreaming aloud of their future wealth</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>12563000</population>
-  <hide>2.000000</hide>
+  <hide>2.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Rith Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
   </commodities>
   <description>The second Irilia colony was a lush world. It would have seemed more suited for the Irmothem, with their long history of wood dwellers, but it was the best world Irilia could give its colonists at the time.
 
@@ -42,9 +42,9 @@ But it was colonized before hyperspace was discovered and was later found to be 
   <bar>Mainly natives regarding strangers with defiance</bar>
  </general>
  <tech>
+  <item>Star Maps - Rith Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

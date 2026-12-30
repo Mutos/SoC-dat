@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Mehve">
  <pos>
-  <x>-6522.305800</x>
+  <x>-6522.3058</x>
   <y>-1001.456402</y>
  </pos>
  <GFX>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Spacers</faction>
-  <value>25.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>Mehve is one of the Spacers' Habitats in the Fork's System, nested in a rich asteroid field.</description>
   <bar>People from all the galaxy are friendly welcomed here, but only if they are not troublemakers. </bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

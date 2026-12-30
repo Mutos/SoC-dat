@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>52600</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Sinjiang station was first opened as a mining outpost jointly operated by the K'Rinn Council and the Pei Clan-Family. It was then converted to a trading station when the route from Planetarist Alliance to K'Rinn Council was discovered. In fact, the system's most common name is still its RkL catalog number, of k'rinn origin.
 
@@ -46,9 +46,9 @@ SinJiang was also instrumental in the Raumbahn Sieben affair. A jump route to Vi
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - K'Rinn Sphere</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

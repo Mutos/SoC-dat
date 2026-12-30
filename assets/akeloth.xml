@@ -10,37 +10,37 @@
  </GFX>
  <presence>
   <faction>Free Adrimai</faction>
-  <value>120.000000</value>
+  <value>30.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>45000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Rith Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
   </commodities>
   <description>A crossroad in the Free Adrimai exfiltration lanes.
   </description>
   <bar>Free Adrimai people</bar>
  </general>
  <tech>
+  <item>Star Maps - Rith Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>200000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>Ulaan Gazar is a planet with vasts expanses. It's name meaning "red land" in mongol came from its vasts meadows of redish grasses. Soon after the end of the second Fringes War, this place was meant to host a meeting with Irilan, Planetarists and a Pupeeter Emissary from the Red Quadrant. Alas, on the way, their ship crashed in Farlander III. By chance, the emissary survived with the help of a Human child and his dog, and finally achieve their perillous journey safely.</description>
   <bar>Visitors and planeters enjoying Kumiis, Suutei tsai, and Arkhi, talking about petty things.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

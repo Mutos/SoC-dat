@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Candidate Systems</faction>
-  <value>450.000000</value>
+  <value>112.5</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>2000000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>Ol'Gash is a snowball planet, housing a Complementarist co-colony of Sshaads, Shapeshifters and Humans, living on dome-city or in ice galleries. More than that, inhabitants of this cold world have adpted themself to the cold climate : Ol'Gash Sshaads tend to have a fluffy coat of feathers, Humans are really hairy, and Shapeshifters are mimiquing them.
 Each years, they organize a great festival with an ice sculpture contest.</description>
   <bar>Tourists and fuzzy-fluffy locals enjoying a hot drink in a cafe entirelly carved in ice.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

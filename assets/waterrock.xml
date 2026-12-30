@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>28635400</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>The yet-unnamed Colony 15 was the latest world settled by the Pupeteers at the time it accepted to enter an alliance for establishing trade relations with the other species, which was the beginning of the 13-Planets League. Other worlds refused that alliance and stayed independant. When the Red Quadrant League was founded, it gathered most of them, the remaining ones formed the Independant Stars.
 
@@ -46,8 +46,8 @@ A discussion is under way to name the colony, with proposals in the line of "Can
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

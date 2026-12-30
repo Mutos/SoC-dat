@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>In the border of Baartish worlds, Chi'Chim house a mining settlement, granted by High-Masters from the Corporation to a daneb of annoying Sshaad-pariah, in hope they would be tamed with a small concessions for themselves.
 The daneb thrived, and soon, The Sshaads of Chi'Chim exchange with their strange Humans neighbours from de Purple Trail, even socializing with them.
 Even if the they still have this reputation of being harsh scoundrel within the Sshaads, their moon house now a quite big co-colony with Humans and sshaads, thanks to some hived-danebs. </description>
   <bar>A jolly group of "scoundrels'offsprings" drinking and hollering songs after the work at the mine.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

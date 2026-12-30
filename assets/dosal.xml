@@ -2,7 +2,7 @@
 <asset name="Dosal">
  <pos>
   <x>-2606.354483</x>
-  <y>-166.909400</y>
+  <y>-166.9094</y>
  </pos>
  <GFX>
   <space>I06.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

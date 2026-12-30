@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>600.000000</value>
+  <value>150.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>258642000</population>
-  <hide>2.000000</hide>
+  <hide>2.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Home of the Baartish Intersystem Corporation-State, this lush moon orbiting around a gaz giant is one of the oldest sshaad colonies. It is ideal for sshaad life, with its continental masses nearly all covered with forests, with abundant oceanic and soft water, small polar caps and equatorial deserts just large enough to stabilize the climate. Moreover, their biocompatibility with the esshiinan ecosystems was found to be near 90%, with lots of bridge species to help integrate esshiinan species into the biotopes.
 
@@ -47,7 +47,7 @@ The Baartish CorpState has been originally founded to settle Baartish, then it s
   <bar>Lavishly dressed Baartish Highmasters surrounded by their courts of disciples, walking around, as groups of tourists, travellers and merchants of all sophontness are chatting, bartering and admiring the baroque architectures of the old style danebs of Baartish.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

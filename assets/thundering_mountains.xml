@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>560.000000</value>
+  <value>140.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>645823000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Pupeteer Food</commodity>
-   <commodity>Ore</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
   </commodities>
   <description>This green and blue planet, equally split between oceans and verdant continents, takes its name from its many active volcanoes. It have been bestowed quite recently, after decades of being only known as Colony 9.
@@ -41,9 +41,9 @@ It is 13-Planets-League custom to name a colony after a major feature of the pla
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Rith Sphere</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

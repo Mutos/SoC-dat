@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>852000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>This cold world was only a backyards mining colony when the Fringe Wars broke out. It was rushingly converted into a major production center for the Council's Sky Defense Forces. Mining plants extracted ore and hydrocarbons, converted them and fed them by mass drivers into the orbital yards. The Council's strategists though the mere situation of the mining moon, well into the Council's space, was enough to prevent any attack. So, they stationed relatively few Defenders there.
 
@@ -51,7 +51,7 @@ The Planetary Union marketed Tek'Kettet as being at once a war historical place,
  <tech>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Cloudy Resort">
  <pos>
-  <x>-2085.494440</x>
-  <y>-4148.802770</y>
+  <x>-2085.49444</x>
+  <y>-4148.80277</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-001-Fighters-Base.png</space>
@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>259760</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>This newly built gas mining outpost orbiting Fallen Sun, jokingly named as a vacation resort, has increased tenfold the planet's hydrogen output, thus ensuring its status as a major refuel point in the area.
 
@@ -45,7 +45,7 @@ This limit on refining has been imposed by Gamma World. As the majority of the c
  <tech>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Border Sectors</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

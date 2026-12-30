@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>23000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>These are the famous shipyards that build a great part of the T'Kalt used during the Second Fringe War. After the war, they were oversized and under a threat of shutting down. Just as what happened with the planetside facilities, workers united to claim them back. In less than two decades, they managed to convert them to building cargo ships like the famous L'Lintir and recycling old ships into new careers.
 
@@ -43,7 +43,7 @@ The Tek'Kettet shipyard is now a major shipbuilder of k'rinn space, on a par wit
  <tech>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>17700</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Carved out of a large asteroid, that station secures the main trade lane between Human and K'Rinn Spheres.
   </description>
@@ -41,7 +41,7 @@
  <tech>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

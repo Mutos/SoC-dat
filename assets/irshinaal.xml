@@ -2,7 +2,7 @@
 <asset name="Irshinaal">
  <pos>
   <x>2459.357707</x>
-  <y>-2526.228460</y>
+  <y>-2526.22846</y>
  </pos>
  <GFX>
   <space>moon-M00.png</space>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Candidate Systems</faction>
-  <value>120.000000</value>
+  <value>30.0</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>200000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

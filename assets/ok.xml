@@ -2,7 +2,7 @@
 <asset name="O'k">
  <pos>
   <x>1133.937767</x>
-  <y>-1101.423720</y>
+  <y>-1101.42372</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-001-Fighters-Base.png</space>
@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Miner</faction>
-  <value>25.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
    <blackmarket/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

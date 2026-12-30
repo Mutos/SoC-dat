@@ -2,7 +2,7 @@
 <asset name="Aan-Inod">
  <pos>
   <x>-8612.158447</x>
-  <y>-7684.695230</y>
+  <y>-7684.69523</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-006-Split-Asteroid.png</space>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Pirate</faction>
-  <value>500.000000</value>
+  <value>125.0</value>
   <range>8</range>
  </presence>
  <general>
   <class>A</class>
   <population>87450</population>
-  <hide>2.500000</hide>
+  <hide>2.5</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>This station has been built by a small group of pirates, the Ker'Esh gang, to intercept convoys running the Aan-route between Aan-Lales and the fringes of Baartish Intersystems space, especially through the jump route between Shaan Baartish and the Door of Lalerin.
 In the end of the First Fringes Wars, the pirates discovered a new jump route to the Aareli system, on the Sshaad-Irilia border, and started to raid it. But with the help of Irilian, Aarelian repelled the pirates, and the Irilia even settled the outpost of Ssu'Eltth in the Aan sector to counter the pirate incursions.

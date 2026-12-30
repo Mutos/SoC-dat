@@ -10,33 +10,33 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>27000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
   </commodities>
   <description>This base was established by explorers, former survivors of the prison ship incident. They never found the purgatorian artefacts they were searching for, but established instead a smuggling route between Arythem and Baartish, going around the patrolled Long Link and the Joint Peacekeeper Corps.
   </description>
@@ -44,7 +44,7 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
   <item>Star Maps - The Long Link</item>
+  <item>Regular Generic</item>
  </tech>
 </asset>

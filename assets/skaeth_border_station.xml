@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Skaeth Border Station">
  <pos>
-  <x>-3527.591660</x>
+  <x>-3527.59166</x>
   <y>1486.469442</y>
  </pos>
  <GFX>
@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>54000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
+   <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Industrial Goods</commodity>
    <commodity>Generic Food</commodity>
    <commodity>Rith Food</commodity>
-   <commodity>Pupeteer Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
   </commodities>
   <description>This small asteroid station is formally under Irilia dominion, but is used by the Free Adrimai as the farthest waypoint on the road from Irilia space to Child of the Eclipse.
 
@@ -42,9 +42,9 @@ It protects the 6-jumps so-called "Road of Perils" to Drih Skarae, bordering on 
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Rith Sphere</item>
   <item>Star Maps - Pupeteer Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

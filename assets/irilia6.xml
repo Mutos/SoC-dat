@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Irilia-6">
  <pos>
-  <x>-1630.576450</x>
-  <y>-1104.169880</y>
+  <x>-1630.57645</x>
+  <y>-1104.16988</y>
  </pos>
  <GFX>
   <space>O00.png</space>
@@ -10,32 +10,32 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>235985000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>Pupeteer Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>The sixth Irilia colony links the first two arms of Irilia extension. It's another water-rich world, colonized by an expedition comprised of nearly only Irilia-5 natives, it has always maintained strong ties with its parent world.
 
@@ -45,9 +45,9 @@ As native pseudo-whales were discovered to be semi-sentient, Pupeteer help was a
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Rith Sphere</item>
   <item>Star Maps - Pupeteer Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

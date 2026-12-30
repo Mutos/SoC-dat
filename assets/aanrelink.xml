@@ -2,7 +2,7 @@
 <asset name="Aan-Relink">
  <pos>
   <x>-9605.869037</x>
-  <y>7684.695230</y>
+  <y>7684.69523</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-008b-Derelict-Mining-Station.png</space>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Pirate</faction>
-  <value>400.000000</value>
+  <value>100.0</value>
   <range>8</range>
  </presence>
  <general>
   <class>A</class>
   <population>125850</population>
-  <hide>2.500000</hide>
+  <hide>2.5</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>Another pirate base posing as an abandonned station, Aan-Relink lies near the Aan-route, but its survival is harder than Aan-Imod's, because it has no easy access to target zones.
 However, it is rumored that some nearby systems might hold valuable purgatorian remnants. This has prompted independant explorers to come to the sector. Some of them came back empty-handed, others never came back... </description>

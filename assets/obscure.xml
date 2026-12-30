@@ -2,7 +2,7 @@
 <asset name="Obscure">
  <pos>
   <x>-7782.532785</x>
-  <y>-10121.126380</y>
+  <y>-10121.12638</y>
  </pos>
  <GFX>
   <space>J04.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

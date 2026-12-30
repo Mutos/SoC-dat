@@ -10,23 +10,23 @@
  </GFX>
  <presence>
   <faction>Ka'Ralt Secession</faction>
-  <value>120.000000</value>
+  <value>30.0</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>24200</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

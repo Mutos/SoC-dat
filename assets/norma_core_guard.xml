@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Rithai Kemae</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>57600</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>The Norma Core Guard is a military Station that host a multi-clanic elite garnison in charge to defend the border of the Rithai Kemae.
 This was once a more or less abandonned Irmothem station, but the Rith Core Council decided to retook it to control the sector, just in the border of the Irilia Sphere.</description>
   <bar>Elite Rithai guards from all possible clans, echanging about the actualities during their shifts. </bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
   <item>Hi-tech Generic</item>
+  <item>Regular Generic</item>
  </tech>
 </asset>

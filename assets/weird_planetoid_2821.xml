@@ -11,15 +11,16 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
   </services>
+  <commodities/>
   <description>Seemingly an old Purgatorian base with corridors in all directions, carved through the asteroid's innards.
   </description>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

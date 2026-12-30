@@ -2,7 +2,7 @@
 <asset name="Zimwi">
  <pos>
   <x>-6940.965933</x>
-  <y>-6877.386290</y>
+  <y>-6877.38629</y>
  </pos>
  <GFX>
   <space>I05.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

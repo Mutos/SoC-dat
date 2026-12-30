@@ -10,36 +10,36 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>2500</population>
-  <hide>0.650000</hide>
+  <hide>0.65</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
    <blackmarket/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>This miners' settlement is well hidden in the middle of a dense Asteroids Field and is itself built from an asteroid, an ideal camouflage.
 

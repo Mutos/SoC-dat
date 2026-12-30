@@ -10,26 +10,26 @@
  </GFX>
  <presence>
   <faction>Ziffel Empire</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>5487000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>Ziffel IV has always been quite a secretive world. It was a Better Worlds colony gone awry on landing, that had been isolated for decades. Rediscovered by investigators after the Better Worlds affair, it joined Cartel Sol and thrived on exotic goods export. From 2232 HOC on, it has been subject to a quarantine after a plague broke out and decimated a large part of the population.
 

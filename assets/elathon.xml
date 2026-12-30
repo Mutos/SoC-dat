@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>Shadow Complex</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>100</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <missions/>
+   <refuel/>
   </services>
   <commodities/>
   <description>This station, named after an Arythem word describing an outpost on a distant island, is spacers' declination of the K'Til'n concept, implemented by the Shadow Complex.
@@ -29,7 +29,7 @@ It features regular, paying services like fuel and a mission computer, but also 
   </description>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

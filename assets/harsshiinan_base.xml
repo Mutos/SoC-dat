@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Pirate</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>25400</population>
-  <hide>2.500000</hide>
+  <hide>2.5</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
    <blackmarket/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
   </commodities>
   <description>Posing as a seemingly abandoned station, this pirate base is the mainstay of smugglers presence in Instrumentality space. It orbits along with a large asteroids cloud, so its precise position is difficult to locate.
@@ -41,9 +41,9 @@
   <bar>The bar is filled with mean-looking sshaad pirates and smugglers</bar>
  </general>
  <tech>
+  <item>Star Maps - Shoden Clusters</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Sshaad Sphere</item>
-  <item>Star Maps - Shoden Clusters</item>
  </tech>
 </asset>

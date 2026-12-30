@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Gham Garri</faction>
-  <value>650.000000</value>
+  <value>150</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>230000</population>
-  <hide>5.000000</hide>
+  <hide>5.0</hide>
   <services>
-   <land>land_garri_ud_skarae</land>
-   <refuel/>
+   <land/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>The "Land of the Watchdogs" is the Gham Garri's main base, it controls the Gham Dromae system and a few adjacent systems.
 
@@ -43,10 +43,10 @@ From this base, the "Watchdogs of Honor" launch regular attacks on the Free Adri
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Rith Sphere</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Purchase Licenses</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Rith Sphere</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

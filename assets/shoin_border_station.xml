@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Shoden Clusters</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>213000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Sshaad Food</commodity>
    <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Sshaad Food</commodity>
   </commodities>
   <description>Entry to Shoden space is always guarded by armed stations, and Shoin is no exception. It lies on a short jump route to the Baartish, which, as a sshaad State, is not deemed very dangerous by the Shoden, except for advocating Complementarism, which is viewed as a treason of the entire sshaad species.
   </description>

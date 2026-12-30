@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Garden Center">
  <pos>
-  <x>3327.916660</x>
+  <x>3327.91666</x>
   <y>-745.453332</y>
  </pos>
  <GFX>
@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Free Traders</faction>
-  <value>10.000000</value>
+  <value>20</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>50</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <blackmarket/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>Nested in orbit of one of the goldylocks planets of the Teegarden System, Garden Center is a florishing smuggling Station. Litterally, as it was created by a group of passionates botanists.
 
 Sometimes, they accepts payment in seeds and cutting of rare plants, to complete their vast collection of flora from all the known universe. </description>
   <bar>Visitors taking a tee in the space Garden in the hall of the Garden center, in the System of Teegarden.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

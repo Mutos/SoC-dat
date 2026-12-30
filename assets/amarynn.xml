@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Aragwedyr Clan</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>15243000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Amarynn, also known as Woodsfield, the famous forest-world ! Its human population of survivors from a Better Worlds expedition, gengineered to the likeness of legendary Elves ! Its lush woods and marshes and their ferocious fauna well-known to safari amateurs, that few have fought and fewer have returned alive to tell the tale ! Its famous Aragwedyr Rith-Human Clan of long-told courage, known among the Adrimai as "The Path from Eclipse to Sunlight" ! Its Complementarist danebs, born from the first ever Hive to have journeyed to a non-sshaad planet !
 
@@ -44,10 +44,10 @@ If ever a planet is entitled to a legend of its own, Amarynn is that one. But be
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Human Sphere</item>
   <item>Star Maps - Rith Sphere</item>
+  <item>Regular Generic</item>
   <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

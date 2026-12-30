@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Umiushi's RMB">
  <pos>
-  <x>2138.378970</x>
+  <x>2138.37897</x>
   <y>-1880.427975</y>
  </pos>
  <GFX>
@@ -10,37 +10,37 @@
  </GFX>
  <presence>
   <faction>Ashioto Cluster</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>28000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
    <commodity>K'Rinn Food</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Human Food</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>Nested in a crater of the moonlet Umiushi, stand the Research and Monitoring base of Ashioto. No-one can land on Purgatoire before having been registered and controlled on the Base or on one of its annexes on the others stations orbiting the wounded planet. </description>
   <bar>A small group of security personnel and visiting Travellers and Spacers, waiting for their passes to Ashioto to be checked. </bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Ashioto Cluster</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
   <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Ashioto Cluster</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

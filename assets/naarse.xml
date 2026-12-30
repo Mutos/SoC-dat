@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Instrumentality Company</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>2576000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Pupeteer Food</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>Naarse is famed for its near-100% biocompatibility with sshaad life. Some xenobiologists even think it was seeded by Tshiaa'rsh life in a very remote past. The most ambitious theory even talks of the mysterious "Geomasters" civilization that transplanted several biospheres to Heaven and Moonless several hundred thousand years ago, though no clear evidence has been found so far.
 The planet has long been stricly reserved for Sshaads only, but has recently been opened to Shapeshifters as a gengineered Hive formulated several groundbreaking hypotheses. They were allowed to make planetfall and settle on the eastern continent. Following their researches, some famed teams of Putepeers, Humans and Moonlessians Scientists with which they were in contact recently came to Naarse, so there is good hope to find further clues.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Sha'Shaam">
  <pos>
-  <x>-4365.322780</x>
+  <x>-4365.32278</x>
   <y>1039.973957</y>
  </pos>
  <GFX>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>20000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

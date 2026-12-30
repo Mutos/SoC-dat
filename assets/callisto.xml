@@ -2,7 +2,7 @@
 <asset name="Callisto">
  <pos>
   <x>1163.182768</x>
-  <y>27424.998480</y>
+  <y>27424.99848</y>
  </pos>
  <GFX>
   <space>moon-D01.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

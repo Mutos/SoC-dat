@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Virtual WD Local">
- <virtual/>
+<virtual/>
  <presence>
   <faction>Wandering Domains</faction>
-  <value>450.000000</value>
+  <value>112.5</value>
   <range>0</range>
  </presence>
 </asset>

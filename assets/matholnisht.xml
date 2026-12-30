@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>55</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
+   <refuel/>
   </services>
   <commodities/>
   <description>This relay was built when Irilia-4 and Irilia-8 were discovered through the jump network from Halisht. It was not known then, that Irilia-4 was the planet to which a sublight ship had already been built.
@@ -29,7 +29,7 @@
   <bar>A few Irilia spacepeople boasting on their Clan's pride</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

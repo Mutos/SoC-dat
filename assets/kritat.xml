@@ -2,7 +2,7 @@
 <asset name="K'Rit'At">
  <pos>
   <x>5708.018004</x>
-  <y>-2907.573670</y>
+  <y>-2907.57367</y>
  </pos>
  <GFX>
   <space>station-battlestation.png</space>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>25.000000</value>
+  <value>20</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

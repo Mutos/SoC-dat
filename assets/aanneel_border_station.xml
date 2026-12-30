@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Instrumentality Company</faction>
-  <value>450.000000</value>
+  <value>112.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>12500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>Guarding the Instrumentality side of the jump route to the Baartish, this station is sshaaded by the Instrumentality's elite squadrons. Both States agreed on a peaceful division of influence, but that does not absolutely guarantee that no smuggler or pirate will ever try to make profit out of the border zone.
   </description>

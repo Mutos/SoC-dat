@@ -2,7 +2,7 @@
 <asset name="Rarilash Research Station">
  <pos>
   <x>1465.669962</x>
-  <y>807.173860</y>
+  <y>807.17386</y>
  </pos>
  <GFX>
   <space>Station-SSY004.png</space>
@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Shoden Clusters</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>19500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>This station is one of the main research shipyards within Shoden space. It borders the small Relat cluster, whose uninhabited systems are used as proving grounds for new ships and weapons.
 
@@ -43,7 +43,7 @@ It is also said that the stealth station over Banthory IV, that later became Beu
   <bar>The bar is full of Shoden spacers and researchers talking about all possible ways to wipe non-Sshaads from the face of the universe</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

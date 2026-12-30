@@ -10,33 +10,33 @@
  </GFX>
  <presence>
   <faction>Arythem Clan</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>8960000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>This forest world is the latest Arythem planetary colony. It was originally to become a co-colony with Sshaads and Shapeshifters, but was a little too far from the Long Link to Baartish and did not have much success. There are still a few complementarist danebs along the eastern continent shores, living in quite a good harmony with the rithai colonists.
 
@@ -46,11 +46,11 @@ With the opening of the Sigma Sector and given the hostility of Jaltha to non-Ri
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Rith Sphere</item>
-  <item>Star Maps - Sshaad Sphere</item>
-  <item>Star Maps - K'Rinn Sphere</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

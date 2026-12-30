@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>600.000000</value>
+  <value>150.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>158962000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Sanctuary was settled as the Planetarist Movement rose, far from the center of the Human Sphere, by then Policorpos-controlled space. Its location stayed secret until the Alliance declared itself. Even then, it was known only to a few captains, commerce with outside the Alliance being handled via several buffer stations in border systems.
 
@@ -49,7 +49,7 @@ Sanctuarians have a reputation of being overly proud, especially the original se
   <bar>Proud and well-off Planetarist dignitaries and upper-class people, along with a host of wealthy visitors from all the known universe</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

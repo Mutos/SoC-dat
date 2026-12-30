@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Shoden Clusters</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>100</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
-   <commodity>Human Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>When an advance party from the Shoden Northern Cluster discovered Bamara Station after an extended exploration, they never returned and were presumed lost. It was only a few weeks after, that Rarilash intelligence in the Human Sphere border became to speak of fleet movements towards a system beyond Nyotekundu. Hints were crossed and an armed exploration squad was launched, which came back after destroying human explorers in the buffer systems. A new border with the Human Sphere was being discovered. Stealth drones were sent to investigate the other end of the jump route.
 
@@ -50,8 +50,8 @@ Recently, daring human and sshaad captains have come to seek profit from the bor
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Core League</item>
   <item>Regular Generic</item>
   <item>Star Maps - Sshaad Sphere</item>
-  <item>Star Maps - Core League</item>
  </tech>
 </asset>

@@ -2,7 +2,7 @@
 <asset name="Eris'Snell">
  <pos>
   <x>1570.265635</x>
-  <y>2223.204880</y>
+  <y>2223.20488</y>
  </pos>
  <GFX>
   <space>Jump-Gate-001.png</space>
@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>Eris'snell is the first Slingshot-station constructed by the Baartish. Build around  the year 2225, it took at least 8 years to achieve it. It orbit around Tshonaal, near the Baartish Moonworld.</description>
   <bar>High-masters and Counter-masters waiting for the next flight in the stylized Hall of Eris'snell, crafted in the pure style Neo-Biishama.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

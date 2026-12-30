@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Star Melodies">
  <pos>
-  <x>4968.552950</x>
+  <x>4968.55295</x>
   <y>-4637.316087</y>
  </pos>
  <GFX>
@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>256000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
+   <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Industrial Goods</commodity>
    <commodity>Generic Food</commodity>
    <commodity>Rith Food</commodity>
-   <commodity>Pupeteer Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
    <commodity>Luxury Goods</commodity>
   </commodities>
   <description>This planet was the one from which originated Stars-Strider-7, the explorer who made a dramatic first contact with the Rithai.
@@ -47,9 +47,9 @@ Now, the situation is nearly regular, but some locals still frown on rith presen
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Rith Sphere</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

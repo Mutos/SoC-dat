@@ -10,23 +10,23 @@
  </GFX>
  <presence>
   <faction>Stellar Police</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>23600</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>The twin station to Freiheit Tueren, this habitat has been used as a door between the Delta Sector and the Raumbahn Sieben jump route.
 
 It is now maintained by the Stellar Police and prevents smuggling from the Ashioto and Delta Sector Cluster to the Core League's Villera Sector. It also acts as a trading station at the end of the now official Raumbahn Sieben route.</description>

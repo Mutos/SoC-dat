@@ -10,26 +10,26 @@
  </GFX>
  <presence>
   <faction>Ka'Ralt Secession</faction>
-  <value>180.000000</value>
+  <value>45.0</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>15700</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
    <commodity>K'Rinn Food</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Industrial Goods</commodity>
   </commodities>
   <description>This station was built as soon as the jump tunnel leading to the Rith Core, unknown at the time of the Fringe Wars, was discovered.
 

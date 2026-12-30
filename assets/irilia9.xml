@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>1346000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Rith Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>While colder than most Irilia worlds, Irilia-9 has extensive forest lands and a large oceanic mass. It is famous for its polar caps and its exceptional, entirely natural well-moonedness.
 
@@ -39,9 +39,9 @@ However, the appearances have proved deceptive and, with a low biocompatibility 
   <bar>A small crowd of poorly-clad Rithai, with only few Thiskai and next to no Idrimar</bar>
  </general>
  <tech>
+  <item>Star Maps - Rith Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

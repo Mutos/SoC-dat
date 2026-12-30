@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Edge-1 Border Station">
  <pos>
-  <x>4919.991990</x>
+  <x>4919.99199</x>
   <y>-1789.087996</y>
  </pos>
  <GFX>
@@ -10,34 +10,34 @@
  </GFX>
  <presence>
   <faction>Shadow Complex</faction>
-  <value>550.000000</value>
+  <value>137.5</value>
   <range>7</range>
  </presence>
  <general>
   <class>A</class>
   <population>25110</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Edge guards the Shadow Complex border to the State's major trade route, leading to the Red Quadrant League and opening to both the Pupeteer and Sshaad Spheres. It is mainly a security station, but like most such outpsosts, it doubles up as a trading relay.
   </description>
@@ -45,11 +45,11 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Hi-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Human Sphere</item>
   <item>Star Maps - Pupeteer Sphere</item>
+  <item>Regular Generic</item>
+  <item>Hi-tech Generic</item>
   <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

@@ -10,34 +10,34 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>543879000</population>
-  <hide>2.000000</hide>
+  <hide>2.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Mar'K'Rinn'Ra was the first k'rinn colony and is a local capitol, renowned for its sandy smaller continent. Many Irilia Rithai have made the months-long space voyage to settle it, establishing a de facto k'rinn-rith co-colony. It is however still under Council jurisdiction and will stay so under the agreement between Council and Irilia Clan.
   </description>
@@ -46,8 +46,8 @@
  <tech>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
+  <item>Star Maps - K'Rinn Sphere</item>
   <item>Hi-tech Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - K'Rinn Sphere</item>
  </tech>
 </asset>

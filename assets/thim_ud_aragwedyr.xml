@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Free Adrimai</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>6</range>
  </presence>
  <general>
   <class>A</class>
   <population>8900</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Rith Food</commodity>
    <commodity>Human Food</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>This is the main waypoint for the so-called "ghost ships" heading from Irilia space to the Aragwedyr planet of Amarynn-Woodsfield. It lies near Thim Humae and both stations mutually protect themselves.
 
@@ -40,9 +40,9 @@ Under Irilia protection by treaty, but administered by Free Adrimai, the station
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Rith Sphere</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

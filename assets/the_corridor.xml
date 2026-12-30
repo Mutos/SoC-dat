@@ -10,34 +10,34 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>800.000000</value>
+  <value>150</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>4563000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>The Corridor is a Pupeteers-run closed O'Neill habitat build between the 13-Planets and the Independant Stars. At first a small wheel-type outpost, it has then been discovered that it was linked to several other states by 3- to 5-jumps routes. Under impulse from the 13-Planets, the original outpost has been replaced by an extended terrarium-type habitat.
   </description>
@@ -45,10 +45,10 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
   <item>Star Maps - Rith Sphere</item>
+  <item>Star Maps - Pupeteer Sphere</item>
+  <item>Regular Generic</item>
   <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Red Quadrant League</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>120</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
+   <refuel/>
   </services>
   <commodities/>
   <description>That smallish PurrSphere used to be an unavoidable relay on the jump route to Planetarist and Irilia spaces, but with the rise of longer-jump-range ships, the relay is now often skipped by convoys.
@@ -31,7 +31,7 @@ The system and station both take their name from the numerous asteroids in the s
   <bar>A small population of Pupeteers and other Spacers</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

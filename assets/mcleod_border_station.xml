@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>25600</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Named after Rear Admiral Kenji McLeod, former commander of the Core Projection Force, this station is the door to the Core League from the Purple Trail and the Shadow Complex. As the first two States are locked in a protracted cold war, the station, key to the shortest route between Sol and Cartel, is rather a military outpost than a classical trading station.
   </description>
@@ -39,9 +39,9 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Human Sphere</item>
   <item>Regular Generic</item>
   <item>Hi-tech Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

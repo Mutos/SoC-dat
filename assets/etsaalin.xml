@@ -10,23 +10,23 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>7819000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>Ets'aalin is a lush world, which was chosen for colonization rather than Aimaa by the Hash'riss Colonization Corporation for political reasons, deliberately ignoring the low biocompatibility reports.
 
 At that time, Baartish space was split on the Complementarity question and, just before the expedition was launched, Hash'riss hierarchy sided with the anti-Complementarists. Some already planned hived danebs were cancelled, but some Sshaads colonists decided to sneak in their fellow Shapeshifters. A few Hives, fearing to live underground, resigned and many of their members had to join other Hives to stay in the expedition.
@@ -39,9 +39,9 @@ After the nearby Aimaa planet was settled as a co-colony with the K'Rinns, its g
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Sshaad Sphere</item>
   <item>Star Maps - Shapeshifter Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

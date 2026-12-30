@@ -10,34 +10,34 @@
  </GFX>
  <presence>
   <faction>Shadow Complex</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>6300</population>
-  <hide>0.100000</hide>
+  <hide>0.1</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Given the numerous connections of the Al-Wahid's Bluff system, this station was first established by the Planetarists as part of its EWS network just after the FeuerRing battle. It was converted to a trading post when the system was given to the Shadow Complex.
 
@@ -54,9 +54,9 @@ The ensuing battle on the FeuerRing orbit allowed the Planetarists to keep secre
   <bar>A crowd of merchants and tourists of all species</bar>
  </general>
  <tech>
-  <item>Regular Generic</item>
-  <item>Low-tech Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Low-tech Generic</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

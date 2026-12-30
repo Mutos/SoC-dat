@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Instrumentality Company</faction>
-  <value>550.000000</value>
+  <value>137.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>250340</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>This Border Station was built when the route from Instrumentality to the Candidates Systems was opened, to serve as a trade outpost as well as a military deterrent, especially with the Aan pirates roaming in the vicinity... </description>
   <bar>Travelers and merchants, mainly Sshaads with some Shapeshifters in disguise, hanging out with gengineered and cyborgized Intrumentality pilots ready to take off, should any pirates ship be sighted. </bar>

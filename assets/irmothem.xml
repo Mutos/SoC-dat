@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Irmothem Clan</faction>
-  <value>450.000000</value>
+  <value>112.5</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>2459654000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>The first extradromal world colonized by the Rithai was settled by plasma-driven sleeper ships built by the Irmothem Orbital Shipyards. This expedition prompted the Arythem-Irmothem "race for the stars" that took place just after the birth of the Irilia Clan.
 
@@ -50,9 +50,9 @@ This history explains why Irmothem has a high population and a level of developm
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Rith Sphere</item>
   <item>Regular Generic</item>
   <item>Hi-tech Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

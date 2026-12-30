@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>23000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>The Cartel Sol invasion fleet came by Hermes when it attacked the Harushita Pocket. As the new Hoshi no Hekka State was created in the Eden Conference, the hastily built Fortresses rushed to the then-known 3 jump routes from Sol to Eden. One of these 1st-generation Fortresses, the Banshee, sacrificed itself to stop the incoming fleet dead in its track in the Eldorado system.
 
@@ -47,9 +47,9 @@ Hermes Border Station now also dubs as a major trade exchange center, nearly on 
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
   <item>Star Maps - Hoshi no Hekka</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

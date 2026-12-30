@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Skarae">
  <pos>
-  <x>5085.669320</x>
+  <x>5085.66932</x>
   <y>3967.295282</y>
  </pos>
  <GFX>
@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Rithai Kemae</faction>
-  <value>600.000000</value>
+  <value>150.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>2354286000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>The Rith Homeworld and the Rith Core systems are ruled in parts by all 3 Major Clans. To settle constant disputes, they agreed to give the formal authority on the planet to the major inter-clan organisation, the Rithai Kemae Guild.
 
@@ -53,7 +53,7 @@ Later, as the Major Clans began a race for space, a group of tribes unwilling to
   <bar>Proud locals, always friendly but sometimes looking down on off-planet visitors</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

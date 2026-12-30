@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>600.000000</value>
+  <value>150.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>258964000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
   </commodities>
   <description>As most sshaad planets, Tsaa'lisht is a forest world. It has been colonised by the Hash'riss and as such, has also been occupied by the Shodens before the beginning of the Complementarist Splitup.
@@ -44,9 +44,9 @@ Now, Tsaa'lisht is a complementarist model world, living for the most part off t
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Sshaad Sphere</item>
   <item>Star Maps - Shapeshifter Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

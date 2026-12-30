@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Ka'Ralt Secession</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>2215324000</population>
-  <hide>2.000000</hide>
+  <hide>2.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
    <commodity>K'Rinn Food</commodity>
    <commodity>Rith Food</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>This new colony is the last from the Ka'Ralt Secession. It is thriving as a new jump route has been discovered to the Rith Sphere via Arythem space.
   </description>

@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>875000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Rith Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
   </commodities>
   <description>Of the twin planets that give its name to the system, Aareli is the most adapted to complementarist life, with its forests covering most of the continents and good biocompatibility to sshaad life, even if shapeshifters must be wary of some chemically aggressive local fauna. Of course, the very sturdy Rithai do not have this problem. The population is roughly 1/2 Sshaads, 1/4 Shapeshifters and 1/4 Rithai and is mainly administered by Baartish officials, with Arythem representatives.
 The co-colonies were designed from the start with cooperation in mind and are powerful examples of what complementarism can achieve. They work in unison to exploit the rich ore from the planet and a nearby asteroids field, and have yet to fully explore the potential of the local ecosystems. </description>
@@ -41,10 +41,10 @@ The co-colonies were designed from the start with cooperation in mind and are po
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Sshaad Sphere</item>
-  <item>Star Maps - Shapeshifter Sphere</item>
   <item>Star Maps - Rith Sphere</item>
+  <item>Star Maps - Shapeshifter Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

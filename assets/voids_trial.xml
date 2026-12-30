@@ -10,26 +10,26 @@
  </GFX>
  <presence>
   <faction>Rithai Kemae</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>150</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Ashioto Cluster</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>13300</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
    <commodity>K'Rinn Food</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Human Food</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>Neel'Rilk controls the K'Rinn Council side of the Ashioto Cluster. Any ship passing through the system must dock at the station to be minutiously inspected.
   </description>
@@ -38,10 +38,10 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Ashioto Cluster</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
   <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Ashioto Cluster</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

@@ -2,7 +2,7 @@
 <asset name="Arion">
  <pos>
   <x>3124.543975</x>
-  <y>-4270.826380</y>
+  <y>-4270.82638</y>
  </pos>
  <GFX>
   <space>moon-D02.png</space>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

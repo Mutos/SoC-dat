@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Red Quadrant League</faction>
-  <value>500.000000</value>
+  <value>125.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>56891000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>A seemingly oceanic planet but with no really deep waters, Furlong Depth is rather a planetwide swamp with land masses scattered around. Its lush and vibrant ecosystems have given the Pupeteer many famous bearer species, even if its colonization is somewhat recent. It is of notice, that the ecosystem has good biocompatibility with Ziffelan species and that some species of Ziffelan Minidragons have begun to be raised there.
 
@@ -48,8 +48,8 @@ Furlong Depth was the second secessionist colony from the Thirteen Planets. Both
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>13300</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Rith Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
   </commodities>
   <description>Lanilt'sh Border Station guards the entry into Baartish space from the Long Link, that network of interstate jump routes linking Instrumentality, Baartish and Shoden spaces on the Sshaad side with Arythem territory on the Rith Sphere.
 
@@ -43,9 +43,9 @@ Its situation makes it also crucial as the link between main Baartish space and 
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Sshaad Sphere</item>
   <item>Star Maps - Rith Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

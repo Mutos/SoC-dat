@@ -10,32 +10,32 @@
  </GFX>
  <presence>
   <faction>Red Quadrant League</faction>
-  <value>560.000000</value>
+  <value>140.0</value>
   <range>7</range>
  </presence>
  <general>
   <class>A</class>
   <population>28647000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Red Skies takes its name from the gas giant around which it revolves, which gives its sky a reddish color. It was colonized by New Light domains that associated with Spacers from the Wandering Domains. There is an effort to built co-colonies with other species, but it is hampered by the low biocompatibility of the local biosphere. However, gengineers from Read Skies are always creating new bridge species to mitigate the annoyance.
   </description>
@@ -43,8 +43,8 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

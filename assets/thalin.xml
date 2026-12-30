@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>900</population>
-  <hide>0.100000</hide>
+  <hide>0.1</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Thalin Station is a carved-out asteroid, once home of the pirate Clan of the same name during the Fringe Wars. Back then, it was a stronghold of pirate incursions in both Alliance and Irilia space. It was first officiously but notoriously backed by Cartel Sol through the Avenir-Woodsfield-Inferno route, then passed under direct Solar control.
 
@@ -52,9 +52,9 @@ Since the Council-Irilia-Alliance victory and the founding of the Commonwealth, 
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Rith Sphere</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

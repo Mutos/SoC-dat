@@ -2,7 +2,7 @@
 <asset name="L'Linal't 0005">
  <pos>
   <x>2768.826661</x>
-  <y>-3168.176660</y>
+  <y>-3168.17666</y>
  </pos>
  <GFX>
   <space>Outpost-KTiln.png</space>
@@ -10,24 +10,24 @@
  </GFX>
  <presence>
   <faction>Ashioto Cluster</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>100</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <missions/>
+   <refuel/>
   </services>
   <commodities/>
   <description>This station has been built by a L'Linal't expedition, made of nanobuilding ships. It was found by a human expedition from Ashioto and its presence was never explained before Humans came into contact with K'Rinns. It still serves its original purpose, should any ship become lost in its vicinity, but is monitored by the Ashioto Cluster forces to prevent its use by purgatorian artefacts smugglers.
   </description>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

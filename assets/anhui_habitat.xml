@@ -10,23 +10,23 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>18500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>This Bernal Sphere was a tentative settlement on the fringes of the Core League. it was used as a foothold during the 2233 attempt to create a mafia-state on the borders of the Human Sphere. Now it's just another habitat, more closely monitored than others by the Stellar Police.
   </description>
   <bar>Spacers and stationners alike, sharing some drinks in the planetlight.</bar>

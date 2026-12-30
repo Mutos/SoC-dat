@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>Arythem Clan</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>75000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
+   <refuel/>
   </services>
   <commodities/>
   <description>This planet was colonized, then evacuated after the infamous Na'imsh tragedy. Now, only a study center and quarantine station remains.
@@ -34,7 +34,7 @@ The former colony now only hosts a small population of scientists to study the e
   <bar>In the xenobiology center's airlock, scientist prudently removing their hazmat-like suits, wondering why you are here. </bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

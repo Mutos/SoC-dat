@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Irmothem Clan</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>545273000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Rith Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
   </commodities>
   <description>This quite backyard world was the third and last Irmothem world to be colonized by sublight ships.
 
@@ -42,9 +42,9 @@ It has never been heavily populated, even for a First Wave Colony, and even now 
   <bar>A few Rithai trying to forget the lacklust world they live in</bar>
  </general>
  <tech>
+  <item>Star Maps - Rith Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

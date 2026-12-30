@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Tat'li">
  <pos>
-  <x>1463.667050</x>
+  <x>1463.66705</x>
   <y>-2495.937495</y>
  </pos>
  <GFX>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Children of the Stars</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>7</range>
  </presence>
  <general>
   <class>A</class>
   <population>20000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

@@ -2,7 +2,7 @@
 <asset name="Kintsugi Zone">
  <pos>
   <x>-6966.438875</x>
-  <y>-3527.591660</y>
+  <y>-3527.59166</y>
  </pos>
  <GFX>
   <space>asteroids-004.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

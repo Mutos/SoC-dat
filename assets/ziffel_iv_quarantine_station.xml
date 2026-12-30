@@ -10,26 +10,26 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>85900</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>Since the Quarantine has been enforced, the Trading Station that ensured planetfall control to Ziffel IV, thus enforcing the treaty between the planetside Ziffelian Empire and the Core League, has been converted to a Quarantine Station.
 
@@ -39,9 +39,9 @@ It's nearly the only place where planetfall visas to the "Sick Planet" can offic
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
   <item>Landing Passes - Ziffel IV Quarantine Exception</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>600.000000</value>
+  <value>150.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>924654000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>H'Rkann is home to the K'Rinn and Ha'Tinkar species. Only the former survived their encounter, however, and that is a strain on the essentially pacifist K'Rinns.
 
@@ -47,7 +47,7 @@ H'Rkann is now the capitol world of the K'Rinn Council and as such, of 4/5 of K'
   <bar>Wealthy and powerful K'Rinns playing holochess and spiraxy, and discussing with spacers and tradesbeings of all species</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>
