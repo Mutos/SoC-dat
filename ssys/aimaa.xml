@@ -21,15 +21,15 @@
   <asset>Virtual Independent Area 3 Jumps</asset>
  </assets>
  <jumps>
+  <jump target="Ahm Kri'riin">
+   <autopos/>
+   <hide>1.250000</hide>
+  </jump>
   <jump target="BI 0050">
    <autopos/>
    <hide>1.250000</hide>
   </jump>
   <jump target="BI 0051">
-   <autopos/>
-   <hide>1.250000</hide>
-  </jump>
-  <jump target="BI 0054">
    <autopos/>
    <hide>1.250000</hide>
   </jump>

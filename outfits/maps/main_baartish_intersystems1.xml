@@ -84,6 +84,7 @@
   <sys name="BI 0018">
    <jump>Ari'Essh</jump>
    <jump>BI 0017</jump>
+   <jump>Ona't</jump>
   </sys>
   <sys name="BI 0012">
    <jump>BI 0007</jump>
@@ -255,6 +256,7 @@
   </sys>
   <sys name="Giu'tlak">
    <jump>Baartish</jump>
+   <jump>Ona't</jump>
   </sys>
   <sys name="Kaa'liit">
    <jump>BI 0087</jump>
@@ -375,6 +377,7 @@
   </sys>
   <sys name="Eshii-Niishin">
    <jump>Duu'ett</jump>
+   <jump>Ona't</jump>
    <jump>Toba'al</jump>
    <jump>Tsaahm E'gam</jump>
    <asset>Niishin Border Station</asset>
@@ -458,6 +461,11 @@
   <sys name="Na'Ren">
    <jump>Ek'ualt</jump>
    <jump>Ssi'Fer</jump>
+  </sys>
+  <sys name="Ona't">
+   <jump>BI 0018</jump>
+   <jump>Eshii-Niishin</jump>
+   <jump>Giu'tlak</jump>
   </sys>
  </specific>
 </outfit>

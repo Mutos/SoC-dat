@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asset name="K'Niino">
+ <pos>
+  <x>2817.636106</x>
+  <y>1508.655553</y>
+ </pos>
+ <GFX>
+  <space>Planet-005-redWater.png</space>
+  <exterior>mining5.png</exterior>
+ </GFX>
+ <general>
+  <class>A</class>
+  <population>0</population>
+  <hide>0.250000</hide>
+  <services/>
+ </general>
+</asset>

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Baartish Intersystems - Main Routes 2/2">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Baartish Intersystems worlds</description>
@@ -15,13 +16,15 @@
    <asset>Oaalsh</asset>
   </sys>
   <sys name="Talshimaal">
-   <jump>BI 0054</jump>
+   <jump>Ahm Kri'riin</jump>
+   <jump>BI 0052</jump>
    <jump>Niish'nal</jump>
    <asset>Talshimaal Border Station</asset>
   </sys>
   <sys name="Aimaa">
+   <jump>Ahm Kri'riin</jump>
    <jump>BI 0050</jump>
-   <jump>BI 0054</jump>
+   <jump>BI 0051</jump>
    <jump>BI 0055</jump>
    <asset>Aimaa</asset>
    <asset>Anil'haan</asset>
@@ -38,6 +41,7 @@
   </sys>
   <sys name="Hirvaarn">
    <jump>BI 0099</jump>
+   <jump>BI 0101</jump>
    <jump>BI 0102</jump>
    <jump>BI 0103</jump>
    <asset>Hirvaam</asset>
@@ -53,15 +57,11 @@
   <sys name="BI 0050">
    <jump>Aimaa</jump>
    <jump>BI 0048</jump>
+   <jump>BI 0051</jump>
   </sys>
   <sys name="BI 0055">
+   <jump>Ahm Kri'riin</jump>
    <jump>Aimaa</jump>
-   <jump>BI 0054</jump>
-  </sys>
-  <sys name="BI 0054">
-   <jump>Aimaa</jump>
-   <jump>BI 0055</jump>
-   <jump>Talshimaal</jump>
   </sys>
   <sys name="BI 0048">
    <jump>BI 0046</jump>
@@ -116,6 +116,7 @@
   </sys>
   <sys name="BI 0099">
    <jump>BI 0098</jump>
+   <jump>BI 0101</jump>
    <jump>BI 0118</jump>
    <jump>Hirvaarn</jump>
   </sys>
@@ -255,6 +256,7 @@
   </sys>
   <sys name="Bi 0040">
    <jump>BI 0046</jump>
+   <jump>BI 0051</jump>
    <jump>Ershiilt</jump>
   </sys>
   <sys name="BI 0046">
@@ -268,6 +270,7 @@
   </sys>
   <sys name="BI 0118">
    <jump>BI 0099</jump>
+   <jump>BI 0120</jump>
    <jump>Neel'in</jump>
   </sys>
   <sys name="BI-ShC - 2 - 1">
@@ -303,6 +306,7 @@
   </sys>
   <sys name="Neel'in">
    <jump>BI 0118</jump>
+   <jump>BI 0120</jump>
   </sys>
   <sys name="Tsaa'di-2">
    <jump>Lanilt'sh</jump>
@@ -374,6 +378,33 @@
   <sys name="Tsaahm Arythem">
    <jump>A' Tsaa'Di</jump>
    <jump>BI 0156</jump>
+  </sys>
+  <sys name="Ahm Kri'riin">
+   <jump>Aimaa</jump>
+   <jump>BI 0055</jump>
+   <jump>Talshimaal</jump>
+   <asset>K'Niino</asset>
+   <asset>Ker'Laft Station</asset>
+  </sys>
+  <sys name="BI 0052">
+   <jump>BI 0051</jump>
+   <jump>Talshimaal</jump>
+  </sys>
+  <sys name="BI 0051">
+   <jump>Aimaa</jump>
+   <jump>BI 0050</jump>
+   <jump>BI 0052</jump>
+   <jump>Bi 0040</jump>
+  </sys>
+  <sys name="BI 0101">
+   <jump>BI 0099</jump>
+   <jump>BI 0120</jump>
+   <jump>Hirvaarn</jump>
+  </sys>
+  <sys name="BI 0120">
+   <jump>BI 0101</jump>
+   <jump>BI 0118</jump>
+   <jump>Neel'in</jump>
   </sys>
  </specific>
 </outfit>
