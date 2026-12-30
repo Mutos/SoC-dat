@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Virtual Pirate Unpresence">
- <virtual/>
+<virtual/>
  <presence>
   <faction>Pirate</faction>
-  <value>-10000.000000</value>
+  <value>20</value>
   <range>5</range>
  </presence>
 </asset>

@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>100000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>Irilia-23 is one of the latest Irilia colonies, as the Clan slowed down its pace on settling after the Fringe Wars.</description>
   <bar>Friendly Irilia Rithai celebrating freedom with locals Sshaads, Shapeshifters refugees and descendants of rescued castaways.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

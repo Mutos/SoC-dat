@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>125000</population>
-  <hide>1.250000</hide>
+  <hide>1.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>With its name a tribute to the glory days of the fight for equality in the army, the Tuskegee Training Academy, or TTA for shorts, is the most famous station in the Sol Training Network. It holds 2 courses, the first one for cadets and the second one a Top Gun session. It is established on an asteroid, which orbit is often modified by warpless thruster burns under strict in-base directions, so its exact position is never known outside a restricted circle of Core League military officials.
 
@@ -47,7 +47,7 @@ The Tiger Meet regular fighting units contest is occasionally held at Tuskegee, 
   <bar>Mostly spacemen, with some gound crew.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

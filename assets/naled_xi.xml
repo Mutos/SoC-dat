@@ -2,7 +2,7 @@
 <asset name="Naled XI">
  <pos>
   <x>17789.119669</x>
-  <y>-617.217610</y>
+  <y>-617.21761</y>
  </pos>
  <GFX>
   <space>K02.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

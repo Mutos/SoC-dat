@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Instrumentality Company</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>21600</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Rith Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
   </commodities>
   <description>This old mining outpost was hastily converted to a border station when the Corridor link between Rith and Sshaad Spheres was discovered. The coincidence of its name with the Irali spaceship class is a well-known joke among rithai Spacers.
@@ -41,9 +41,9 @@
   <bar>Instrumentality Guard pilots and a mixed lot of sshaad and rith merchantbeings.</bar>
  </general>
  <tech>
+  <item>Star Maps - Rith Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Sshaad Sphere</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

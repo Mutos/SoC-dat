@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>100</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <missions/>
+   <refuel/>
   </services>
   <commodities/>
   <description>This unk'rinned station, as all of the K'Til'n class, is little more than a structure with a few docking stations, a fuel hold and a mission computer, served by a semi-AI.
@@ -29,7 +29,7 @@ As all traditionnal stations and most newer do, it has a "free offers hold" wher
   </description>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>35759000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>High Reaches is a quite small planet orbiting a very spectacular red gas giant. Its exotic indigenous life, with very low biocompatibility with all other known lifeforms, is a very interesting subject for League scientists. And Pupeteers being what they are, science is a path that attracts many people. So, despite harsh living conditions, High Reaches study missions gather many candidates.
   </description>
@@ -38,8 +38,8 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

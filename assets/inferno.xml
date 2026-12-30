@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>3860800</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Ore</commodity>
    <commodity>Rith Food</commodity>
    <commodity>Human Food</commodity>
-   <commodity>Ore</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>Inferno is a small planetoid orbiting Hades, a gas giant. Its crust is rich in the mix of precious ores rithai miners call tilkath. As such, it is exploited by a Human-Rith concern.
   </description>
@@ -38,9 +38,9 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Human Sphere</item>
   <item>Star Maps - Rith Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

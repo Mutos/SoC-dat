@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>550.000000</value>
+  <value>112.5</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>8453000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Engelstadt is home to Humans gengineered to become flying beings. It was the dream of the former Hekka of the Mirai, Urs Schreiber. He choose the Hallier system for its ore-rich planet and asteroids, able to provide resources for the massive station required for his project. He even had the Council rename it Engelstadt, as the new station itself.
 
@@ -53,9 +53,9 @@ The drawback for Angels is that they actually can fly only in less than half-Ear
   <bar>None</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

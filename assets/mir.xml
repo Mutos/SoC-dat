@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>164185000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Mir is an old human colony that never really thrived. Even in the worst days of the secession, the League and Alliance never bothered to seriously contend for it, only sending diplomats to try to get the colony's ruling body to their respective sides. The planetary senate finally decided to join the Alliance, despite its being on the Sol side of Vikra, in hope that the planet's border situation would attract juicy trade. This worked to some extent, but while Mir is no more a god-forsaken hole, it still can't be described as wealthy.
 
@@ -44,9 +44,9 @@ Its other prominent feature is the Stellar Police Pan-Kohl High Security Prison 
   <bar>A mix of aged middle-class people along with some natives and Stellar Police officers on leave, all of them mainly Humans, with only a few Rithai and K'Rinns</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

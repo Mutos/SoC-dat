@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="AG-18">
  <pos>
-  <x>5398.620360</x>
+  <x>5398.62036</x>
   <y>2976.636568</y>
  </pos>
  <GFX>
@@ -10,13 +10,13 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>1000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
    <bar/>
@@ -29,7 +29,7 @@ Nowadays, the station has been abandonned since decades and has long become a pl
   <bar>The large halls are under heavy remedial work, so most patrons are construction workers. The worn-out walls retain fantoms of the past... and their whispers are terrifying.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

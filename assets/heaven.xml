@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>50750000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>A strange planet with remnants of living creatures from divers biospheres. Several isolated ecosystems were found to be long-time descendents of similar lifeforms from many known planets, including at least 3 cradleworlds of Commonwealth species : Earth, Tshi'aarsh and Skarae.
 
@@ -46,9 +46,9 @@ The planet's perils include the well-known "organic lakes", vast areas of protop
   <bar>Scientists of all species and human colonists.</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

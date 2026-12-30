@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>3180000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Farlander III was a far away Planetarist colony, that thrived in relative isolation until it was found to be between the main two jump routes to Irilia space. It then became a trade nexus on the Planetarist side of these routes.
 
@@ -43,9 +43,9 @@ Not long after the end of the Fringe Wars, a diplomatic ship from New Light, hea
   <bar>A chattering crowd of tradesbeings, mostly Humans and Rithai, with a some Pupeteers</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

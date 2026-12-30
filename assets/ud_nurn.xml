@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Arythem Clan</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>128451000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Rith Food</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>The second Arythem planetary colony is a water-covered moon, in the line of the first. It has been settled by sublight ships and civilisation was maintained by regular support convoys from the homeworld.
 
@@ -45,9 +45,9 @@ Still now, while the planet is naturally a rich agricultural world thanks to its
   <bar>Typical marine-dweller local Arythem, with only a few visitors from off-planet</bar>
  </general>
  <tech>
+  <item>Star Maps - Rith Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

@@ -10,22 +10,22 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>150</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>This station guards the sole jump point in the Cradle system, and doubles up as a trade relay. Basically an overgrown Purr Sphere, it is armed with an extensive defense array and boasts four large bays in lieu of the usual ring of eight docking ports.
   </description>
   <bar>Fierce combat crews mounted on fast and agile bearers, and a few merchants, some of them looking quite uneasy</bar>

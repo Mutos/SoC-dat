@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>21800</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>
 This border station lies on the Sshaad side of the interface between Baartish and Arythem spaces. Of course, the two States are formally allies and jointly maintain the Joint Peacekeeper Corps, but marauders, smugglers and pirates exist on both sides. So the route is guarded by a station on each side, and Biimis is the Baartish side firewall. It is assisted by an elite pilots garnison, located in the twin base of Estiis
@@ -43,10 +43,10 @@ This border station lies on the Sshaad side of the interface between Baartish an
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Sshaad Sphere</item>
-  <item>Star Maps - Shapeshifter Sphere</item>
   <item>Star Maps - Rith Sphere</item>
+  <item>Star Maps - Shapeshifter Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

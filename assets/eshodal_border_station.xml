@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Shoden Clusters</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>287000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Sshaad Food</commodity>
    <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Sshaad Food</commodity>
   </commodities>
   <description>Entry to the Southern Shoden Cluster from Baartish space is guarded by this armed station, separated from Talshimaal Station by a disputed system.
   </description>

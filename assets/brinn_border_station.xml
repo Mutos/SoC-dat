@@ -10,40 +10,40 @@
  </GFX>
  <presence>
   <faction>Purple Trail</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>6590</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Brinn is the outer limit of the Purple Trail into the infamous Gamma Sector. Its garrison is here to stand against possible pirate attacks.
   </description>
   <bar>Mainly Purple Trail soldiers and pilots, plus a few techs.</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Human Sphere</item>
   <item>Star Maps - Border Sectors</item>
  </tech>
 </asset>

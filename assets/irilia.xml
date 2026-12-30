@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>650.000000</value>
+  <value>150.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>1253542000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>The first skaraformed world, home of the renowned Clan Irilia, colonized at the beginning of the rith space age by a concern of small Clans hoping to escape the extended Irmothem-Arythem cold war that was taking place on Skarae at the time. While the major Clans were expending their strength launching sublight extradromal expeditions in a show of forces, the non-aligned used that very rivalry to their advantage to secure a colonization expedition to Irilia.
 
@@ -53,7 +53,7 @@ Nowadays, planet Irilia is still the Clan's stronghold and main base in the Drom
   <bar>Wealthy and proud Rithai of the Irilia nobility, some in traditionnal desert attire and some in spacers' garments</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

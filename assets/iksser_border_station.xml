@@ -2,7 +2,7 @@
 <asset name="Iksser Border Station">
  <pos>
   <x>-4344.780084</x>
-  <y>6970.136560</y>
+  <y>6970.13656</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-003-Outpost.png</space>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Shoden Clusters</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>200000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

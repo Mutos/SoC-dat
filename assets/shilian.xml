@@ -2,7 +2,7 @@
 <asset name="Shilian">
  <pos>
   <x>-3828.784624</x>
-  <y>1716.834400</y>
+  <y>1716.8344</y>
  </pos>
  <GFX>
   <space>moon-O01.png</space>
@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Instrumentality Company</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>974300</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Rith Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
   </commodities>
   <description>This lush moon originally had a low biocompatibility with sshaadoid life, but is rich in many other aspects and as such, was quickly colonized by the Instrumentality Company. The colonists' efforts, however, were vastly successful at gengineering efficient bridge species. Now, the planet has extensive agriculture harmoniously merged within the original ecosystems.
   </description>

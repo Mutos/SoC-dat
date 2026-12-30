@@ -2,7 +2,7 @@
 <asset name="Eral ud Nal">
  <pos>
   <x>3577.358124</x>
-  <y>-5697.274050</y>
+  <y>-5697.27405</y>
  </pos>
  <GFX>
   <space>J02.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

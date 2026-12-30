@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Stellar Police</faction>
-  <value>600.000000</value>
+  <value>150.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>287642500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Avenir is a seemingly barren world whose population, albeit small, is quite stable, split between self-sustaining farming communities and a few mining settlements. It boasts a dozain million-large cities with small starports. The closest to a capitol is Shantaabad, named from the planet's discoverer, Shanta Patel, flying on behalf of the Harushita Explorastro Corps.
 
@@ -55,8 +55,8 @@ The planet's most prominent feature is the Research Center of the Stellar Police
   <bar>Locals and tourists from all the sophontness in a cosy Café, enjoying the view of Shantabaad main place and it great monument dedicated to the discoverer of Avenir, Shanta Patel.</bar>
  </general>
  <tech>
+  <item>Star Maps</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps</item>
  </tech>
 </asset>

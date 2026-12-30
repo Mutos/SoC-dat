@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Hath Border Station">
  <pos>
-  <x>-3941.934540</x>
+  <x>-3941.93454</x>
   <y>-1474.069871</y>
  </pos>
  <GFX>
@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Arythem Clan</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>285720</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Hath is a border station between the Rith Core and the Arythem space.
   </description>
@@ -41,9 +41,9 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Rith Sphere</item>
   <item>Regular Generic</item>
   <item>Hi-tech Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

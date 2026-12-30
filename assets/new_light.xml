@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Red Quadrant League</faction>
-  <value>370.000000</value>
+  <value>92.5</value>
   <range>6</range>
  </presence>
  <general>
   <class>A</class>
   <population>87935000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>The initial settlement of the Red Quadrant, that seceded along with Furlong Depth and soon send expeditions to settle new colonies.
 
@@ -50,8 +50,8 @@ Then, a controversy arose on the topic of extensive co-colonies with non-symbiot
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

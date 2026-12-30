@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>450.000000</value>
+  <value>112.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>256432000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Despite the proximity to its star, the reddish sub-G Nyotekundu, Mhandari is a lush world. It is the most recent Core League settlement and a great success in terraforming and adapting the indigenous lifeforms, which were already 75% biocompatible with terran life.
 
@@ -44,9 +44,9 @@ But the Core League Explorastro Corps also thinks there could be a connexion to 
   <bar>Locals and some tourists, mainly humans with some non-Shoden sshaads and shapeshifters, enjoying Bissap and palm wine, in the reddish late afternoon of Mandhari.</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

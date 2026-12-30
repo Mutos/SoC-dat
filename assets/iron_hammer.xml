@@ -2,7 +2,7 @@
 <asset name="Iron Hammer">
  <pos>
   <x>-670.477655</x>
-  <y>-1724.649180</y>
+  <y>-1724.64918</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-002-Fighters-Base.png</space>
@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Purple Trail</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>9500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>The latest station built by the Purple Trail, this asteroid platform guards the State's side of the jump to the Candidate Systems border, completing a cluster of small outposts already scattered in the system.
 
@@ -44,9 +44,9 @@ Its basic role is to protect the route from piracy, along with Alshiinal station
   <bar>Mean-looking and proud Purple Guard and Candidate Systems pilots, along with some merchants and an occasionnal Shapeshifters group.</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Human Sphere</item>
   <item>Star Maps - Sshaad Sphere</item>
  </tech>
 </asset>

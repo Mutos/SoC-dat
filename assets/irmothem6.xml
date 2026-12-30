@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Irmothem Clan</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>725185000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
+   <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Generic Food</commodity>
    <commodity>Rith Food</commodity>
-   <commodity>Pupeteer Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Medicine</commodity>
   </commodities>
   <description>Irmothem-6 is an apparently harsh and barren planet, where life seems to concentrate on a few mountains, canyons and great lakes, the rest of the planet being covered in arid deserts. But actually, there is a whole network of underground rivers, totalling at least thrice the visible living surface.
 
@@ -42,9 +42,9 @@ Indigenous life has a good biocompatibility with skaraean life, which decided th
   <bar>Desert-dwellers and woodrunners talking with a few spacer merchants</bar>
  </general>
  <tech>
+  <item>Star Maps - Rith Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

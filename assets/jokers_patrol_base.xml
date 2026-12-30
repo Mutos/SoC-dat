@@ -10,23 +10,23 @@
  </GFX>
  <presence>
   <faction>Ashioto Cluster</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>24500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>This Patrol Base was built when the Raumbahn Sieben Route was made public. The Ashioto Cluster feared it could become a smuggling back door for Purgatorian artefacts.
   </description>
   <bar>Proud human and k'rinn fighter pilots and patrol ships crew members.</bar>

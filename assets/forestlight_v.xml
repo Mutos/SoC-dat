@@ -10,34 +10,34 @@
  </GFX>
  <presence>
   <faction>Red Quadrant League</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>25876000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>ForestLight is a lush and varied world, of woodlands and oceans, great mountains and some deserts. It has long been settled by Pupeteers from the Cradle and was named for its bioluminescent woodlands.
 
@@ -51,8 +51,8 @@ Most creatures from ForestLight tend to have metallic hues in their skins, rangi
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

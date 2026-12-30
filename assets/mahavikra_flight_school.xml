@@ -10,37 +10,37 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>62300</population>
-  <hide>0.500000</hide>
+  <hide>0.5</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
    <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Rith Food</commodity>
    <commodity>Human Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
   </commodities>
   <description>One of the main Planetarist Fighter combat schools, this station's reputation is on a par with the Core League's Tuskegee Training Academy, with which it is in constant competition.
   </description>
   <bar>Fighter pilots, mainly Human, with a few K'Rinns and Rithai.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

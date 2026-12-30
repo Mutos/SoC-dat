@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Free Traders</faction>
-  <value>340.000000</value>
+  <value>85.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>2500</population>
-  <hide>10.000000</hide>
+  <hide>10.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>A station orbiting Banthory IV, originally built in secrecy by an unidentified sshaad faction, that is thought to be related to the Shoden. Its goals would have been to observe Humans in situ to evaluate means of fighting them.
 
@@ -50,9 +50,9 @@ The station was hastily evacuated for unknown reasons while it was still uncompl
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
   <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Ka'Ralt Secession</faction>
-  <value>650.000000</value>
+  <value>150</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>253648000</population>
-  <hide>2.000000</hide>
+  <hide>2.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Ka'Ralt was the 3rd and last full-k'rinn planetary colony. During the 2nd Fringe War, its population refused to conclude a treaty with a non-k'rinn faction, the human Planetarist Alliance. In the face of an incoming Arythem siege fleet, it rather submitted itself to an emergency Defenderization plan, transforming thousands of volunteer regulars into Defenders.
 
@@ -55,7 +55,7 @@ Nearly a century after the events, the role of Ka'Ralt in the war is still a top
   <bar>A varied crowd of Ka'Ralters, most of them dressed in the colorful attire their culture is known for</bar>
  </general>
  <tech>
-  <item>All Outfits</item>
   <item>All Ships</item>
+  <item>All Outfits</item>
  </tech>
 </asset>

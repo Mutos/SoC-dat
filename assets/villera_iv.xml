@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>540.000000</value>
+  <value>135.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>22543000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Villera IV is a small colony, that has been abruptly taken to the front scene when a 4-jumps route was discovered, leading directly to Sol.
 
@@ -43,9 +43,9 @@ This has prompted an immigration boom, but also a crime rise. Mafias have taken 
   <bar>The bar is host to a bunch of locals, most of them Humans, feasting on some local event under the eyes of a few Spacers</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

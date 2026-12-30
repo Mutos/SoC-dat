@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>Shadow Complex</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>5</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
+   <refuel/>
   </services>
   <commodities/>
   <description>These are the remnants of the smuggling station where the Shadow Company was decimated while trying to discover the HnH-Alliance route for Cartel Sol.
@@ -38,7 +38,7 @@ Dessaudiere was to come back to the ex-smuggling station only years later, along
   <bar>Civilians and ex-soldiers of all species, some in old ceremony uniforms.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

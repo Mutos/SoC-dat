@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Purple Trail</faction>
-  <value>560.000000</value>
+  <value>140.0</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>230500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>This lush forest world orbiting a spectacular gas giant named Paradiso has been colonized by the Purple Trail.
 
@@ -44,9 +44,9 @@ Now, the planet is still quite backwards, but has developped a trade niche of it
   <bar>Human natives with ostensible Purple Trail markings, and a few spacers, most of them Humans or Sshaads</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Human Sphere</item>
   <item>Star Maps - Baartish Intersystems</item>
  </tech>
 </asset>

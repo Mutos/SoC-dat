@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>684256000</population>
-  <hide>2.000000</hide>
+  <hide>2.0</hide>
   <services>
-   <land>land_freeAdrimai_restrict</land>
-   <refuel/>
+   <land/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
+   <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Industrial Goods</commodity>
    <commodity>Generic Food</commodity>
    <commodity>Rith Food</commodity>
-   <commodity>Pupeteer Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
   </commodities>
   <description>This planet has been long-settled by the Pupeteers. Its desertic conditions should have discouraged colonization, but good biocompatibility and vast wealth in ores prompted the installation of an outpost.
 
@@ -48,9 +48,9 @@ The Gham Garri often boast about being able to invade Child of the Eclipse whene
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Rith Sphere</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
-  <item>Star Maps - Rith Sphere</item>
  </tech>
 </asset>

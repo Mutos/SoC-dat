@@ -2,7 +2,7 @@
 <asset name="Ha'Rkann">
  <pos>
   <x>-3962.172382</x>
-  <y>1337.843040</y>
+  <y>1337.84304</y>
  </pos>
  <GFX>
   <space>station-shipyard.png</space>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>26000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

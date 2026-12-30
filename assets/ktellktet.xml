@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>26700</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
    <commodity>K'Rinn Food</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>This station, which name litterarily means "dissuasion shield", has been built after incursions from the Jenac nah Ikar began to take a toll on Council-Arythem trade.
   </description>
@@ -39,7 +39,7 @@
  <tech>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

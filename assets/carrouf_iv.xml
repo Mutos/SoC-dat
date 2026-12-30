@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Carrouf IV">
  <pos>
-  <x>1624.023330</x>
+  <x>1624.02333</x>
   <y>-2353.502662</y>
  </pos>
  <GFX>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Ohashi External Surveyor">
  <pos>
-  <x>-3687.999720</x>
+  <x>-3687.99972</x>
   <y>-9073.728499</y>
  </pos>
  <GFX>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

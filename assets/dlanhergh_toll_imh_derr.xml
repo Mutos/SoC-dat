@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Dlanhergh Toll imh Derr">
  <pos>
-  <x>9818.158850</x>
+  <x>9818.15885</x>
   <y>2278.740033</y>
  </pos>
  <GFX>
@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Free Adrimai</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>7500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
    <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Rith Food</commodity>
    <commodity>Human Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
   </commodities>
   <description>Founded by exfiltrated Adrim Thrull dri'h Dlanhergh, one of the first to use "dri'h" as a honorific, the station is a small spaceship repair dock where many outfits ("toll" in Irilia) and weapons ("derr" in Irilia) are available. It is also a stopping point for Free Adrimai ships travelling through Planetarist space from the Irilia sector.
 
@@ -45,9 +45,9 @@ The station is considered by the Free Adrimai as a tribe of its own, but most of
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Rith Sphere</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

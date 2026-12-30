@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Purple Trail</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>6300</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Sheng Station is named after Sheng Li Fong, the Commander of the "Purple Flag" supercruiser, that carried the Cartel Sol top-brass out of the Sol system to flee the Planetarist invasion and founded the Purple Trail.
 
@@ -40,8 +40,8 @@ When the station was built, this naming had been perceived as a gesture of defia
   <bar>Several human pilots and merchants and few, if any nonhumans sit there</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

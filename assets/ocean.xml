@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>12736000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Pupeteer Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
   </commodities>
   <description>As its name implies, Ocean is a wet planet, with a temperate climate and lush ecosystems, a delight for Pupeteer settlers. It is the latest colony of the Thirteen Planets. Its major ecosystems are or course marine, but it is also known for its airborne creatures : gigantic medusae floating near the stratosphere amidst clouds of aerial plancton and manta-like flyers following the jetstreams using naturally occuring pulsoreactors.
@@ -40,8 +40,8 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

@@ -10,23 +10,23 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>180.000000</value>
+  <value>45.0</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>564000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>Jupiter Station is one of the main trade hubs in Sol, humankind's cradle system.
 It is thus a place of influence in the Human Sphere.
   </description>
@@ -34,7 +34,7 @@ It is thus a place of influence in the Human Sphere.
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
   <item>Hi-tech Generic</item>
+  <item>Regular Generic</item>
  </tech>
 </asset>

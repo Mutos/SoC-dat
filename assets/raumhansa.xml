@@ -10,23 +10,23 @@
  </GFX>
  <presence>
   <faction>Stellar Police</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>5600</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>Raumhansa was originally to be the Frei Gericht's rear base. When the tentative state was disbanded by the Stellar Police, the station was not its current priority and only the shipyard was barely completed. It was swiftly conquered and its very existence was questionned. The Core League decided to complete it as a mere refuel and repair depot, but the shipyard workers insisted on opening the installation.
 
 After negociations wih the Stellar Police, the yard finally opened as a cooperative venture, which soon became renowned for its excellent standards of work. States and private ventures alike sought them for special works, providing them with a steady flow of contracts.

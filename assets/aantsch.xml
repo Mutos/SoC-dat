@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Daneb Anarchs</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>1000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>Aan'Tsch' is a small and frozen world, as small as a moon. In Shaads history, it was one of the main base for Interstellar exploration, and it's still what it is now, expecially with the construction of Aii'el, a new slingshot station, in its orbit. The planet houses scientific and spacefaring base-domes. </description>
   <bar>Scientists and engineers, mainly Sshaads, taking a break, with a few glasses of Gl'tsh and pecking some rocknuts, chatting about the latests gossip. </bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

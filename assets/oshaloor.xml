@@ -2,7 +2,7 @@
 <asset name="Osh'aloor">
  <pos>
   <x>2336.731605</x>
-  <y>-6196.190510</y>
+  <y>-6196.19051</y>
  </pos>
  <GFX>
   <space>I05.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

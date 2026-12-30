@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="K'Tern">
  <pos>
-  <x>-1430.285170</x>
+  <x>-1430.28517</x>
   <y>-7914.586983</y>
  </pos>
  <GFX>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

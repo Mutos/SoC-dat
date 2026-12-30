@@ -10,36 +10,36 @@
  </GFX>
  <presence>
   <faction>Pirate</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>300</population>
-  <hide>2.500000</hide>
+  <hide>2.5</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
    <blackmarket/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>A hollow asteroid with a pirates' base within it, this base is so well hidden a regular ship could fly by it without detecting anything. The only way to locate it would be to follow pirate and smugglers traffic towards it.
 

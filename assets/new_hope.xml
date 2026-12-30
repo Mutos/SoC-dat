@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="New Hope">
  <pos>
-  <x>-3974.842360</x>
+  <x>-3974.84236</x>
   <y>-5564.779304</y>
  </pos>
  <GFX>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Proteous Resistance</faction>
-  <value>550.000000</value>
+  <value>75.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>258500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>New Hope is just the terranglo translation of how the Shapeshifters name that planet. The real name is much more musical and practically unsingable for most other species, except Pupeteers.
 
@@ -43,9 +43,9 @@ The planet is currently littered with terraformation sites using various technol
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Shapeshifter Sphere</item>
+  <item>Regular Generic</item>
   <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

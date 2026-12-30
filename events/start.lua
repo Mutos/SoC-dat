@@ -201,9 +201,6 @@ function create()
 		player.pay(ridiculousMoney-player.credits())
 	end
 
-	-- Add the prices on maps
-	player.addOutfit( "Prices Info" )
-
 	-- Add map of the startup State
 	if (mapType == menuOptions ["Map"]["Complete"]) then
 		player.addOutfit( "All Systems Map" )

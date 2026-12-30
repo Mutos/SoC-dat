@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Joint Peacekeepers Corps</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>15300</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
-   <commodity>Rith Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
   </commodities>
   <description>Despite its peaceful name evocative of a small trading post, this station is the main stronghold of the Joint Peacekeeper Corps, established on the Long Link jump route between Arythem Clan and Baartish Intersystem. Its very presence near Instrumentality and Shoden borders often leads to diplomatic issues.
   </description>

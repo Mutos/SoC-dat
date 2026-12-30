@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Irmothem Clan</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>52000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>A border station built on the recently discovered jump route from Irmothem to the Independant Stars.</description>
   <bar>A few rith and pupeteer spacers, mainly pilots and merchants.</bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Rith Sphere</item>
   <item>Star Maps - Pupeteer Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

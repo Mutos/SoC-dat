@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Tikk'Nal Free Traders">
  <pos>
-  <x>2981.131770</x>
+  <x>2981.13177</x>
   <y>2914.884397</y>
  </pos>
  <GFX>
@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Free Traders</faction>
-  <value>500.000000</value>
+  <value>125.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>43800</population>
-  <hide>1.250000</hide>
+  <hide>1.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>This Free Traders station has been established by smugglers groups in need of a base for exporting illegally Purgatorian artifacts from Ashioto.
   </description>

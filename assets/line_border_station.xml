@@ -10,24 +10,24 @@
  </GFX>
  <presence>
   <faction>Red Quadrant League</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>85</population>
-  <hide>0.750000</hide>
+  <hide>0.75</hide>
   <services>
    <land/>
-   <refuel/>
    <missions/>
+   <refuel/>
   </services>
   <commodities/>
   <description>This station is a small outpost guarding the entrance into the Pupeteer Sphere from Rith and Human space. It is maintained by the Red Quadrant League, with help from the other pupeteer States. Its name comes from its being the first line of entry into the Pupeteer Sphere.
   </description>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>45000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
    <blackmarket/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Rith Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
   </commodities>
   <description>This small refueling station orbiting around the Ainal gas giant was originally built by a group of nomad masters who called themselves the Iish Leenan, which means "Travelling Explorers" in common Baartish.
 

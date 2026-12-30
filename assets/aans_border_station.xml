@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Instrumentality Company</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>84000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>This brand-new border station has been built to defend the Instrumentality border against the Shoden threat. Despite some common views on the prominent role of sshaadkind in the universe, the two States are constantly vying for power in the Sshaad Sphere.
   </description>

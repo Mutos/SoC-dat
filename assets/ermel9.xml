@@ -2,7 +2,7 @@
 <asset name="Ermel-9">
  <pos>
   <x>2115.432616</x>
-  <y>-2366.067260</y>
+  <y>-2366.06726</y>
  </pos>
  <GFX>
   <space>moon-H02.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>2.000000</hide>
+  <hide>2.0</hide>
   <services/>
  </general>
 </asset>

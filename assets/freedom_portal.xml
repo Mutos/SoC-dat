@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Free Adrimai</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>235000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
-   <land>land_freeAdrimai_restrict</land>
-   <refuel/>
+   <land/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Pupeteer Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>This station is the door to Child of the Eclipse for Free Adrimai aspiring to relocate on the friendly pupeteer planet.
   </description>
@@ -42,9 +42,9 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Rith Sphere</item>
   <item>Star Maps - Pupeteer Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

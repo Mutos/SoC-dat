@@ -2,7 +2,7 @@
 <asset name="Eriin-Harsh Remnants">
  <pos>
   <x>20867.922391</x>
-  <y>-18615.511720</y>
+  <y>-18615.51172</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-005-Trapped-Ship.png</space>
@@ -10,30 +10,30 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>1025</population>
-  <hide>2.250000</hide>
+  <hide>2.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>No-one knows how this ages-old alien ship hull got encrusted into an asteroid, but it has been identified as a probable purgatorian remnant.
 
@@ -45,10 +45,10 @@ As currently the Aan sector is locked out by pirate presence, exploration has lo
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Sshaad Sphere</item>
-  <item>Star Maps - K'Rinn Sphere</item>
   <item>Star Maps - Border Sectors</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

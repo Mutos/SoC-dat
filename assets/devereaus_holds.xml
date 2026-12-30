@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>86300</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>During the Corporate Wars, this stealth station hidden in planet Wai's rings was a crucial part of the Alliance EWS on the backside jump route from Sol to Sanctuary.
 
@@ -50,9 +50,9 @@ Later on, a jump route was discovered to the Baartish Intersystems. The Devereau
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
   <item>Flak Turrets - Civilian</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Human Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

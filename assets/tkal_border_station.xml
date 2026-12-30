@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Ashioto Cluster</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>10500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>This newly-commissioned station was built when the link between the Ashioto Cluster and the Long Run was discovered. Its aim is to prevent a rush of smugglers upon potentially dangerous purgatorian technologies.
   </description>
@@ -40,12 +40,12 @@
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Ashioto Cluster</item>
   <item>Star Maps - Human Sphere</item>
-  <item>Star Maps - K'Rinn Sphere</item>
   <item>Star Maps - Rith Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - K'Rinn Sphere</item>
+  <item>Star Maps - Ashioto Cluster</item>
   <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

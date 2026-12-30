@@ -2,7 +2,7 @@
 <asset name="Jasp">
  <pos>
   <x>11788.811977</x>
-  <y>-4951.939990</y>
+  <y>-4951.93999</y>
  </pos>
  <GFX>
   <space>J06.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

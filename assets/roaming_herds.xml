@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>550.000000</value>
+  <value>137.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>256457000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Pupeteer Food</commodity>
    <commodity>Medicine</commodity>
    <commodity>Luxury Goods</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>This half-desert world in surface holds far more water than it seems, thanks to a underground hydrographic network, albeit only meters to dizains of meters under the surface. Its deserts are roamed by herds of millions cow-sized animals, that follow the underground water current from oasis to oasis. They can eat bare an entire oasis, but from their tracks, new vegetation grows and gives life to new, ephemereal enchanting trails. The oasis also regrows a while after their passage and thrives until another herd erases it from the tundra. This feature is so peculiar the planet has been named from it.
 
@@ -42,8 +42,8 @@ The great six-legged beasts and their associated fauna are fascinating and many 
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

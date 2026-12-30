@@ -10,7 +10,11 @@
   <x>-1237.505600</x>
   <y>156.835200</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Scrapfield 011</asset>
+  <asset>Scrapfield 037</asset>
+  <asset>Scrapfield 046</asset>
+ </assets>
  <jumps>
   <jump target="Ohashi">
    <autopos/>

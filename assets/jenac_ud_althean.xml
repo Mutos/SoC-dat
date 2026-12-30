@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Jenac ud Althean">
  <pos>
-  <x>6176.147590</x>
+  <x>6176.14759</x>
   <y>-3820.884948</y>
  </pos>
  <GFX>
@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>JnI</faction>
-  <value>340.000000</value>
+  <value>85.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>25300</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Rith Food</commodity>
    <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Industrial Goods</commodity>
   </commodities>
   <description>This station bears the name of Jenac ud Arythem ud Althean, a Thisk officer from the ill-fated Arythem-5 colony, whose sacrifice became a legend. She gave her life to recon the first Na'imsh-infested villages, at the beginning of the Great Horror that destroyed the settlements. Her cybereye's transmissions were the first evidences that something was going awfully awry. The device's signal only stopped when they ran out of energy, hours after her actual death. Ground Control Officers had to watch her entire agony, as she was paralyzed and eaten alive by Na'imsh larvae during three full days. Despite being unable to move, she still could transmit and receive thoughts through her implants. She described her ordeal, desperately fighting to remain conscious and gather all information she could about the parasites that were killing her.
 
@@ -41,9 +41,9 @@ After the war, the JnI was outlawed by the Major Clans and the Rithai Kemae, and
   <bar>Several mean-looking Rithai with a fanatical glare in their eyes.</bar>
  </general>
  <tech>
+  <item>Star Maps - Rith Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Rith Sphere</item>
   <item>Star Maps - K'Rinn Sphere</item>
  </tech>
 </asset>

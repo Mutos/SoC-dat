@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Ortir">
  <pos>
-  <x>-3346.033970</x>
+  <x>-3346.03397</x>
   <y>-138.537545</y>
  </pos>
  <GFX>
@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>15000</population>
-  <hide>2.000000</hide>
+  <hide>2.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
+   <refuel/>
    <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Rith Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>Ortir has been settled mainly as a mining planetoid, but its small ecosystem allowed the miners to be comfortable and it became more successful than expected. It doubles up as an entry zone to Irilia and often as smugglers' fence.
   </description>
   <bar>Proud Irilia miners and spacers.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

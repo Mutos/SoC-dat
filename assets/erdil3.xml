@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Erdil-3">
  <pos>
-  <x>-2085.494440</x>
+  <x>-2085.49444</x>
   <y>-2462.658328</y>
  </pos>
  <GFX>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Erdil Clan</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

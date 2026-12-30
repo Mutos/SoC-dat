@@ -10,33 +10,33 @@
  </GFX>
  <presence>
   <faction>Rithai Kemae</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>50000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>The Rith part of the border between the Rith Core and the Ka'Ralt Secession, this station is rithed by the elitemost pilots and shiprithai of the Kemae fleet. It conducts routine patrols on the nearby frontier system, as part of a border agreement with the Secession, in which every side tolerates the other's patrols.
   </description>
   <bar>Tense rith-only patrol crews, regarding any non-rith with defiance.</bar>
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Rith Sphere</item>
   <item>Regular Generic</item>
+  <item>Star Maps - K'Rinn Sphere</item>
   <item>Hi-tech Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Rith Sphere</item>
-  <item>Star Maps - K'Rinn Sphere</item>
  </tech>
 </asset>

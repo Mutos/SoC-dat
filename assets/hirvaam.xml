@@ -10,27 +10,27 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>350.000000</value>
+  <value>87.5</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>259424000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Sshaad Food</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>With oceans, forests and deserts, Hirvaam has everything a planet's settler can desire, except maybe enough polar caps for a satisfying climate stability. It has lots of erratic meteorological phenomenons, to which the indigenous fauna has well adapted. The new Hirvaameers, however, have devised numbers of strategies to prevent, mitigate and lessen their consequences, including observing and imitating the local fauna.
   </description>
@@ -39,7 +39,7 @@
  <tech>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
   <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

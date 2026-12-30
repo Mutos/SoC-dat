@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<asset name="Asteroids Field 546871">
+<asset name="Scrapfield 037">
  <pos>
-  <x>7415.974948</x>
-  <y>12355.963067</y>
+  <x>3209.858058</x>
+  <y>5730.94379</y>
  </pos>
  <GFX>
-  <space>asteroids-006.png</space>
+  <space>asteroids-004.png</space>
   <exterior>station05.png</exterior>
  </GFX>
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

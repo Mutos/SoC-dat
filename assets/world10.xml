@@ -2,7 +2,7 @@
 <asset name="World-10">
  <pos>
   <x>-3444.863379</x>
-  <y>-4703.563460</y>
+  <y>-4703.56346</y>
  </pos>
  <GFX>
   <space>M04.png</space>
@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>400.000000</value>
+  <value>100.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>87523000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Pupeteer Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
   </commodities>
   <description>This 13-Planets colony has yet to be named. Proposals currently go from "Great Reefs" to "Whales' Paradise" or "Othersea". They are all related to oceans, which take an important part of the planet's surface. The colony's population is still quite low and so is the number of visitors from other species, but this is expected to change in the coming decades, given the potential of the local ecosystems.
@@ -44,8 +44,8 @@ Most werewhale symbionts are at first awed by these magnificent creatures and fe
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

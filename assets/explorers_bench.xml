@@ -10,28 +10,28 @@
  </GFX>
  <presence>
   <faction>Independent Stars</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>6</range>
  </presence>
  <general>
   <class>A</class>
   <population>86000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Pupeteer Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
+   <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
   </commodities>
   <description>Orbiting a spectacular gas giant named The Eye, this aquarium station was once the main staging ground for exploration in the Independent Stars. Now that it's no more on the fringes of explored sectors, this role has waned somehow.
@@ -42,8 +42,8 @@ It is still a breeding station for marine-derived exploration ships, famous for 
  </general>
  <tech>
   <item>Low-tech Generic</item>
+  <item>Star Maps - Pupeteer Sphere</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Pupeteer Sphere</item>
  </tech>
 </asset>

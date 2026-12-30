@@ -10,22 +10,22 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>175</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>The first of the Purr Sphere lineage, and the origin of its name : its characteristic the low rumble.</description>
   <bar>A crowd of Pupeteer merchants and Spacers of all species.</bar>
  </general>

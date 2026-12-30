@@ -2,7 +2,7 @@
 <asset name="Danae">
  <pos>
   <x>3220.358394</x>
-  <y>4868.875190</y>
+  <y>4868.87519</y>
  </pos>
  <GFX>
   <space>I01.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

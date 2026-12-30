@@ -10,25 +10,25 @@
  </GFX>
  <presence>
   <faction>Arythem Clan</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>964265000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Rith Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Industrial Goods</commodity>
   </commodities>
   <description>This planet evenly split between water and barren deserts has next to no ground life, but its small native ecosystems mostly grow on the oceans. It was colonized as a mining resource and has since grown far above the outpost status. Despite the proximity to the Long Link, a once proposed plan for a rith-shaad co-colony has been discouraged by the planetside authorities.
@@ -38,7 +38,7 @@ Among Long Link travellers, Jaltha is rumored to be a staging ground for xenopho
   <bar>Hardened miners, looking down on non-Rithai with contempt</bar>
  </general>
  <tech>
-  <item>Low-tech Generic</item>
   <item>Star Maps - Rith Sphere</item>
+  <item>Low-tech Generic</item>
  </tech>
 </asset>

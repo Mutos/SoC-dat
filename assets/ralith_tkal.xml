@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Pirate</faction>
-  <value>300.000000</value>
+  <value>75.0</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>15700</population>
-  <hide>2.500000</hide>
+  <hide>2.5</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>A pirate station preying on smuggling convoys from the Ashioto Cluster to K'Rinn space.
 

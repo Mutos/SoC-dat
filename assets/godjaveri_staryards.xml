@@ -10,33 +10,33 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>55600</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>
  Lupe Godjaveri's own staryards, originally only a small drydock to manufacture on demand the Niglo-class smuggling ship. It has been built on orbit around Dwarves' Tunnels, which abundant raw metals it can use at a low price. It has then expanded to become a flourishing station that builds and repairs many smugglers' ships. It is currently managed by Lupe Godjaveri herself and her only child, her daughter Azra.
@@ -44,7 +44,7 @@
   <bar>Spacers and mechanics, mainly Humans, but smugglers of all species know they can find there the best for their needs.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

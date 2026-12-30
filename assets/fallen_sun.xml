@@ -2,7 +2,7 @@
 <asset name="Fallen Sun">
  <pos>
   <x>-2529.216662</x>
-  <y>-4148.802770</y>
+  <y>-4148.80277</y>
  </pos>
  <GFX>
   <space>I02.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.100000</hide>
+  <hide>0.1</hide>
   <services/>
  </general>
 </asset>

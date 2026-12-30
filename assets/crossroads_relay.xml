@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>48</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
+   <refuel/>
   </services>
   <commodities/>
   <description>Crossroads Relay was built at the first times of the Pupeteers' expansion outside the Cradle. Of the oldest known lineage of Life Shells, it lacks the colored docking markers decorating the hull of recent stations.
@@ -31,7 +31,7 @@ However, the current station is indeed quite young, as it is a clone of its pred
   <bar>Passing-by Spacers of any species never forget to pay hommage to the First Relay memorial</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

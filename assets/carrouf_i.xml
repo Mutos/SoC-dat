@@ -2,7 +2,7 @@
 <asset name="Carrouf I">
  <pos>
   <x>-641.959232</x>
-  <y>552.084940</y>
+  <y>552.08494</y>
  </pos>
  <GFX>
   <space>A01.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

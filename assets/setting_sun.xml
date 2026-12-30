@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>85</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
+   <refuel/>
   </services>
   <commodities/>
   <description>This station is the nearest to The Cradle, and also the first Purr Sphere of the second generation. It has been named from the local sun's light playing with the nearby gas giant.
@@ -29,7 +29,7 @@
   <bar>Several station crew along withSpacers waiting for their ship to be refuelled.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

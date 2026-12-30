@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Daneb Anarchs</faction>
-  <value>400.000000</value>
+  <value>100.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>184256000</population>
-  <hide>2.000000</hide>
+  <hide>2.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
   </commodities>
   <description>Shoosoln is an ore-rich moon around a gas giant. Located in the local lifezone, it did already possess some lifeforms, up to amphibians.
@@ -47,9 +47,9 @@ When Complementarism began to spread into the Baartish, the Anarchs were fervent
  </general>
  <tech>
   <item>Low-tech Generic</item>
-  <item>Regular Generic</item>
-  <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Sshaad Sphere</item>
   <item>Star Maps - Shapeshifter Sphere</item>
+  <item>Regular Generic</item>
+  <item>Star Maps - Sshaad Sphere</item>
+  <item>Star Maps - Commonwealth</item>
  </tech>
 </asset>

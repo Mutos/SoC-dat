@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Virtual Independent Local">
- <virtual/>
+<virtual/>
  <presence>
   <faction>Independent</faction>
-  <value>250.000000</value>
+  <value>62.5</value>
   <range>0</range>
  </presence>
 </asset>

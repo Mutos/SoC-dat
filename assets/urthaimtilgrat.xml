@@ -10,19 +10,19 @@
  </GFX>
  <presence>
   <faction>Joint Peacekeepers Corps</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
   <commodities/>
@@ -30,7 +30,7 @@
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

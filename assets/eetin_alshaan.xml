@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>100.000000</value>
+  <value>25.0</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>2580</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
+   <refuel/>
   </services>
   <commodities/>
   <description>A supply depot on a small asteroid, with a few underground holds and tanks, and a crude facility : a bar, some rooms to rent and a lobby with a few dust-covered mission terminals.
@@ -31,7 +31,7 @@ It has been established by miners seing the profit to get from the Aan Jump Rout
   <bar>A mix of captains and crewsshaads on their road through the Aan sector, local gas and ore miners. You feel sure that there are pirate ears among the small crowd, waiting for information about shipments.</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

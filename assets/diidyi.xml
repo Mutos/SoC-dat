@@ -2,7 +2,7 @@
 <asset name="Diidyi">
  <pos>
   <x>-4153.239992</x>
-  <y>-3567.526660</y>
+  <y>-3567.52666</y>
  </pos>
  <GFX>
   <space>L00.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

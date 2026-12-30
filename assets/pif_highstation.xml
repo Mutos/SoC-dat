@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>250.000000</value>
+  <value>25.0</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
   </services>
-  <commodities/>
+  <commodities>
+  </commodities>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>
  <tech>
-  <item>All Ships</item>
-  <item>All Outfits</item>
   <item>Low-tech Generic</item>
+  <item>All Outfits</item>
   <item>Regular Generic</item>
+  <item>All Ships</item>
   <item>Hi-tech Generic</item>
   <item>Standard Core Outfits</item>
   <item>Cargo and Fuel</item>

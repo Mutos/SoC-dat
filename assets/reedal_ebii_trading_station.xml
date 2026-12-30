@@ -10,29 +10,29 @@
  </GFX>
  <presence>
   <faction>Ren'sh Planetary Council</faction>
-  <value>150.000000</value>
+  <value>37.5</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>97500</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
+   <commodity>Medicine</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
    <commodity>Ore</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
    <commodity>Luxury Goods</commodity>
   </commodities>
   <description>Reedal was the original station built as a staging ground for Ren'sh planetfall. It has since expanded into a prosperous trading station, selling Ren'sh specialties and importing supplies from the outside.

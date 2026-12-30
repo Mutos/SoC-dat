@@ -2,7 +2,7 @@
 <asset name="Anniin es Losth">
  <pos>
   <x>-9634.859591</x>
-  <y>-3764.819820</y>
+  <y>-3764.81982</y>
  </pos>
  <GFX>
   <space>I00.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services/>
  </general>
 </asset>

@@ -10,35 +10,35 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>200.000000</value>
+  <value>50.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>28000</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Human Food</commodity>
+   <commodity>Medicine</commodity>
+   <commodity>Ziffelan Minidragons</commodity>
    <commodity>Sshaad Food</commodity>
    <commodity>Shapeshifter Food</commodity>
-   <commodity>Pupeteer Food</commodity>
+   <commodity>K'Rinn Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Pupeteer Food</commodity>
    <commodity>Industrial Goods</commodity>
-   <commodity>Medicine</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
    <commodity>Luxury Goods</commodity>
-   <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>A trading station built by independant merchants between the Villera, Banthory, Ziffel and Nyotekundu systems, and only 8 jumps from Sol. The original backers renamed the system "The Hub" for advertising and excavated a small asteroid to make a terrarium station. It offers ample zeegee docking space and one centrifuge ring at either end of its axis, to provide gravity quarters for travellers.
 
@@ -49,8 +49,8 @@ Freeport 4's position has indeed be well chosen and it thrived on commerce betwe
   <bar>None</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>

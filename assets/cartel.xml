@@ -10,31 +10,31 @@
  </GFX>
  <presence>
   <faction>Purple Trail</faction>
-  <value>500.000000</value>
+  <value>125.0</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>96185000</population>
-  <hide>1.000000</hide>
+  <hide>1.0</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
-   <commodity>K'Rinn Food</commodity>
-   <commodity>Rith Food</commodity>
-   <commodity>Ore</commodity>
-   <commodity>Industrial Goods</commodity>
    <commodity>Medicine</commodity>
    <commodity>Ziffelan Minidragons</commodity>
+   <commodity>Ore</commodity>
+   <commodity>K'Rinn Food</commodity>
+   <commodity>Industrial Goods</commodity>
+   <commodity>Generic Food</commodity>
+   <commodity>Rith Food</commodity>
+   <commodity>Human Food</commodity>
   </commodities>
   <description>Originally one of the "Better Worlds Colonies", Redrose was basically bent on agriculture, and several secondary mining settlements were built on easily accessible ore deposits. The planet thrived to its own small level of prosperity, despite harsh conditions, and stayed away from the turmoils of the Human Sphere. It was never directly involved in the Planetarist War or the Fringe Wars.
 
@@ -45,7 +45,7 @@ From then on, Cartel became the Capitol of the Purple Flag. Massive enclosed arc
   <bar>None</bar>
  </general>
  <tech>
-  <item>All Ships</item>
   <item>All Outfits</item>
+  <item>All Ships</item>
  </tech>
 </asset>

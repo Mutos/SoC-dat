@@ -10,26 +10,26 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>50.000000</value>
+  <value>20</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>300</population>
-  <hide>0.250000</hide>
+  <hide>0.25</hide>
   <services>
    <land/>
-   <refuel/>
    <bar/>
    <missions/>
-   <commodity/>
    <outfits/>
+   <refuel/>
    <shipyard/>
+   <commodity/>
   </services>
   <commodities>
-   <commodity>Generic Food</commodity>
-   <commodity>Human Food</commodity>
    <commodity>Ore</commodity>
+   <commodity>Human Food</commodity>
+   <commodity>Generic Food</commodity>
   </commodities>
   <description>A small mining outpost on a satellite from the Nemesis gas giant.
 
@@ -42,9 +42,9 @@ The story was only revealed in 2242 outside of Fortresses-related circles and be
   <bar>Workers relaxing after their shift, along with a few Spacers, mainly ore haulers' crews</bar>
  </general>
  <tech>
+  <item>Star Maps - Human Sphere</item>
   <item>Low-tech Generic</item>
   <item>Regular Generic</item>
   <item>Star Maps - Commonwealth</item>
-  <item>Star Maps - Human Sphere</item>
  </tech>
 </asset>
