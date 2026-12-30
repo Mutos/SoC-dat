@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfit name="Theta Sector Map">
+ <general>
+  <rarity>0</rarity>
+  <mass>0</mass>
+  <price>1000</price>
+  <description>Map of the Theta Sector</description>
+  <gfx_store>map</gfx_store>
+ </general>
+ <specific type="map">
+  <sys name="Razor's Edge">
+   <jump>Theta 1</jump>
+   <jump>Theta 2</jump>
+  </sys>
+  <sys name="Theta 2">
+   <jump>Razor's Edge</jump>
+   <jump>Vigma (Theta 5)</jump>
+   <asset>Lakhis</asset>
+   <asset>Lithiane</asset>
+  </sys>
+  <sys name="Theta 1">
+   <jump>Razor's Edge</jump>
+   <jump>Theta 3</jump>
+  </sys>
+  <sys name="Theta 3">
+   <jump>GJ 1001</jump>
+   <jump>Theta 1</jump>
+   <jump>Theta 4</jump>
+  </sys>
+  <sys name="Vigma (Theta 5)">
+   <jump>Theta 2</jump>
+   <jump>Theta 4</jump>
+   <jump>Theta 6</jump>
+   <asset>Dumbach Meetpoint</asset>
+   <asset>Ninh Long's Lair</asset>
+   <asset>Vigma-1</asset>
+   <asset>Vigma-2</asset>
+   <asset>Vigma-2.1</asset>
+   <asset>Vigma-3</asset>
+   <asset>Vigma-4</asset>
+   <asset>Vigma-4.1</asset>
+   <asset>Vigma-4.2</asset>
+   <asset>Vigma-5</asset>
+  </sys>
+  <sys name="Theta 4">
+   <jump>Theta 3</jump>
+   <jump>Theta 6</jump>
+   <jump>Vigma (Theta 5)</jump>
+  </sys>
+  <sys name="Theta 6">
+   <jump>Gl 555</jump>
+   <jump>Theta 4</jump>
+   <jump>Vigma (Theta 5)</jump>
+   <asset>Latere</asset>
+   <asset>Thorn'Roll</asset>
+  </sys>
+  <sys name="Gl 555">
+   <jump>Theta 6</jump>
+   <asset>Gl 555 b</asset>
+   <asset>Gl 555 c</asset>
+  </sys>
+  <sys name="GJ 1001">
+   <jump>Theta 3</jump>
+   <asset>GJ 1001 B</asset>
+   <asset>GJ 1001 c</asset>
+   <asset>GJ 1001 d</asset>
+   <asset>GJ 1001 e</asset>
+   <asset>Purgatorian's Den</asset>
+  </sys>
+ </specific>
+</outfit>
