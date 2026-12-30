@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <outfit name="Purple Trail - Main Routes">
  <general>
+  <rarity>0</rarity>
   <mass>0</mass>
   <price>1000</price>
   <description>Main trade routes between Purple Trail worlds</description>
@@ -32,7 +33,7 @@
   </sys>
   <sys name="PT 0017">
    <jump>PT 0016</jump>
-   <jump>PT 0018</jump>
+   <jump>TOI 700</jump>
   </sys>
   <sys name="PT 0032">
    <jump>PT 0009</jump>
@@ -51,20 +52,14 @@
    <jump>PT 0036</jump>
   </sys>
   <sys name="PT 0019">
-   <jump>PT 0018</jump>
    <jump>PT 0029</jump>
    <jump>Qoppa</jump>
-  </sys>
-  <sys name="PT 0018">
-   <jump>PT 0016</jump>
-   <jump>PT 0017</jump>
-   <jump>PT 0019</jump>
-   <jump>PT 0026</jump>
+   <jump>TOI 700</jump>
   </sys>
   <sys name="PT 0016">
    <jump>PT 0015</jump>
    <jump>PT 0017</jump>
-   <jump>PT 0018</jump>
+   <jump>TOI 700</jump>
   </sys>
   <sys name="PT 0015">
    <jump>Light-Years</jump>
@@ -281,8 +276,8 @@
    <asset>Qoppa</asset>
   </sys>
   <sys name="PT 0026">
-   <jump>PT 0018</jump>
    <jump>Qoppa</jump>
+   <jump>TOI 700</jump>
   </sys>
   <sys name="PT 0025">
    <jump>Kreuzer</jump>
@@ -322,6 +317,16 @@
   <sys name="PT 0046">
    <jump>PT 0040</jump>
    <jump>PT 0047</jump>
+  </sys>
+  <sys name="TOI 700">
+   <jump>PT 0016</jump>
+   <jump>PT 0017</jump>
+   <jump>PT 0019</jump>
+   <jump>PT 0026</jump>
+   <asset>Latone</asset>
+   <asset>TOI 700b</asset>
+   <asset>TOI 700c</asset>
+   <asset>TOI 700e</asset>
   </sys>
  </specific>
 </outfit>
