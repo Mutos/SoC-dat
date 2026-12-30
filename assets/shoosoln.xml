@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Daneb Anarchs</faction>
-  <value>100.0</value>
+  <value>100.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>184256000</population>
-  <hide>2.0</hide>
+  <hide>2.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

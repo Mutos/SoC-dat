@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>87.5</value>
+  <value>90.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>M</class>
   <population>10000000</population>
-  <hide>1.0</hide>
+  <hide>1.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

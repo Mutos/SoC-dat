@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>Shadow Complex</faction>
-  <value>25.0</value>
+  <value>25.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>5</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
-   <bar/>
    <refuel/>
+   <bar/>
   </services>
   <commodities/>
   <description>These are the remnants of the smuggling station where the Shadow Company was decimated while trying to discover the HnH-Alliance route for Cartel Sol.

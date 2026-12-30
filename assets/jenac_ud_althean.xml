@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Jenac ud Althean">
  <pos>
-  <x>6176.14759</x>
+  <x>6176.147590</x>
   <y>-3820.884948</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>JnI</faction>
-  <value>85.0</value>
+  <value>85.000000</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>25300</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Ore</commodity>

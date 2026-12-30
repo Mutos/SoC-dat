@@ -2,7 +2,7 @@
 <asset name="Villera V">
  <pos>
   <x>4592.524991</x>
-  <y>-2484.84444</y>
+  <y>-2484.844440</y>
  </pos>
  <GFX>
   <space>I00.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

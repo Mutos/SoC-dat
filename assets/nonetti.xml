@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Nonetti">
  <pos>
-  <x>7691.18517</x>
+  <x>7691.185170</x>
   <y>3623.731474</y>
  </pos>
  <GFX>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

@@ -2,7 +2,7 @@
 <asset name="Teel'Inet">
  <pos>
   <x>-2351.727773</x>
-  <y>2285.16944</y>
+  <y>2285.169440</y>
  </pos>
  <GFX>
   <space>Station-SCO003.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>25.0</value>
+  <value>25.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

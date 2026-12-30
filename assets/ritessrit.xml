@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Rit'Ess'Rit">
  <pos>
-  <x>1943.50333</x>
+  <x>1943.503330</x>
   <y>-2342.853329</y>
  </pos>
  <GFX>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Complementarist Protectorate</faction>
-  <value>25.0</value>
+  <value>25.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

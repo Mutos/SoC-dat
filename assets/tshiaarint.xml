@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Complementarist Protectorate</faction>
-  <value>150.0</value>
+  <value>150.000000</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>1872000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

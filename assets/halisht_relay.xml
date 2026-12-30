@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>43</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
   </services>
   <commodities/>
   <description>This relay is the prototype of the well-known Halisht-class stations. It was built as a staging place by Irilia explorers enroute to what would become the Irilia Core. When they eventually stumbled on Irilia-1 and discovered what would be Irilia-5 and Irilia-8, the relay became an obliged waypoint on Irilia space.

@@ -2,7 +2,7 @@
 <asset name="K'Nin'k">
  <pos>
   <x>-3186.685629</x>
-  <y>-2035.26755</y>
+  <y>-2035.267550</y>
  </pos>
  <GFX>
   <space>J04.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

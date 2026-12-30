@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Rhombus-1">
  <pos>
-  <x>1663.95833</x>
-  <y>-942.90972</y>
+  <x>1663.958330</x>
+  <y>-942.909720</y>
  </pos>
  <GFX>
   <space>moon-H01.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

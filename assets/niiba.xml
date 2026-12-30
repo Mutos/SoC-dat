@@ -2,7 +2,7 @@
 <asset name="Nii'ba">
  <pos>
   <x>962.938848</x>
-  <y>-2985.11043</y>
+  <y>-2985.110430</y>
  </pos>
  <GFX>
   <space>Station-001-Comm-Hub.png</space>
@@ -10,13 +10,13 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>200</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
    <blackmarket/>

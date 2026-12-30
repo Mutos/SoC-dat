@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Candidate Systems</faction>
-  <value>50.0</value>
+  <value>50.000000</value>
   <range>9</range>
  </presence>
  <general>
   <class>A</class>
   <population>360000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Here is Daneb-Ishaal, the ever-moving capital of the Candidates Systems.
 Each years, it house the main meeting of the Council of Systems, moving thanks to its slingshot-module.
 It's a very cosmopolite place, since among the Sshaads states, the Candidates Systems is nearly the only one too have more co-colonies than the others, hence the multi-species council.</description>

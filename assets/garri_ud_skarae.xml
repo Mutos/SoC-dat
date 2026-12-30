@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Gham Garri</faction>
-  <value>150</value>
+  <value>150.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>230000</population>
-  <hide>5.0</hide>
+  <hide>5.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

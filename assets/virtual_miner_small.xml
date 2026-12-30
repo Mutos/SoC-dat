@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Virtual Miner Small">
-<virtual/>
+ <virtual/>
  <presence>
   <faction>Miner</faction>
-  <value>20.0</value>
+  <value>20.000000</value>
   <range>2</range>
  </presence>
 </asset>

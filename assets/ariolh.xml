@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Gham Garri</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>2500</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
   </services>
   <commodities/>
   <description>This Gahm Garri outpost in the Aleth Dep'Ai system maintains a fragile status quo, caught in the crossfire between space pirates and the Arythem Ships Police forces. As the system is considered as crucial in the ghost ships escape routes, the Gham Garri from Erathen Arn keeps supporting the outpost, which allows it to keep its ground and even thrive.</description>

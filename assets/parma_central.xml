@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>25.0</value>
+  <value>25.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>500</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
   </services>
   <commodities/>
   <description>Parma central is the main station controlling the array of power plant in the vincity of Algol's Stars. It house a small crew of engineers and scientist, managing the good work and the station, and sometimes studying the solar's tempest of Algol. The main works is handled by robots, given the high solar winds and radiations provided by Algol A and B, solar winds that feeds the central's Array. Resulting energy is loaded in convoy and sent to Gliese 250 via the nearby leap point. </description>

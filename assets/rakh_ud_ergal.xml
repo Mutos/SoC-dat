@@ -10,21 +10,20 @@
  </GFX>
  <presence>
   <faction>Arythem Clan</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>100</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
    <bar/>
    <missions/>
    <outfits/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

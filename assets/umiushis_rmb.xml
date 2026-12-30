@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Umiushi's RMB">
  <pos>
-  <x>2138.37897</x>
+  <x>2138.378970</x>
   <y>-1880.427975</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Ashioto Cluster</faction>
-  <value>62.5</value>
+  <value>62.500000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>28000</population>
-  <hide>1.0</hide>
+  <hide>1.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>K'Rinn Food</commodity>

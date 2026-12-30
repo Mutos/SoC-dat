@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>Shadow Complex</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>100</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
-   <missions/>
    <refuel/>
+   <missions/>
   </services>
   <commodities/>
   <description>This station, named after an Arythem word describing an outpost on a distant island, is spacers' declination of the K'Til'n concept, implemented by the Shadow Complex.

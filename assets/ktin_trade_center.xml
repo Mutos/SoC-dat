@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>125.0</value>
+  <value>125.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>187200</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>This station is a big K'Rinn trading outpost near sshaad space.
 
 It has been founded as an asteroids exploitation in a rich system. Then a road was found from the K'Rinn Council to the Shadow Complex and the Planetarist Alliance, allowing for commerce to grow.  Then, another path was disovered to the Candidate Systems, the sole route between the two States, that also indirectly leads to the Pupeteer and Rith Spheres.

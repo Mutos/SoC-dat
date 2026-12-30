@@ -2,7 +2,7 @@
 <asset name="K'Talth">
  <pos>
   <x>-2588.379625</x>
-  <y>5062.74729</y>
+  <y>5062.747290</y>
  </pos>
  <GFX>
   <space>J07.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

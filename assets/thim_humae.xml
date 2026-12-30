@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>50.0</value>
+  <value>50.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>50450</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

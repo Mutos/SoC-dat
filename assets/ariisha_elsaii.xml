@@ -2,7 +2,7 @@
 <asset name="Ariisha Elsaii">
  <pos>
   <x>-3069.078698</x>
-  <y>628.60648</y>
+  <y>628.606480</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-007c-Mining-Facility.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Candidate Systems</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>M</class>
   <population>60</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>A small mining station founded by a Candidate Systems daneb-company.
 
 Its original crew was almost entirely killed by a rogue Pupeteer psychopath, who was then killed, but left after him a trail of corpses and a shattered asteroid.

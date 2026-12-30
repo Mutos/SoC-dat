@@ -2,7 +2,7 @@
 <asset name="T'Ker'T">
  <pos>
   <x>1810.386663</x>
-  <y>-1703.89333</y>
+  <y>-1703.893330</y>
  </pos>
  <GFX>
   <space>Station-SCV002.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Arythem Clan</faction>
-  <value>62.5</value>
+  <value>62.500000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>167000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

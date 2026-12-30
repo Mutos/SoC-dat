@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>150</value>
+  <value>150.000000</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>2153000</population>
-  <hide>1.0</hide>
+  <hide>1.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Skarae">
  <pos>
-  <x>5085.66932</x>
+  <x>5085.669320</x>
   <y>3967.295282</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Rithai Kemae</faction>
-  <value>150.0</value>
+  <value>150.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>2354286000</population>
-  <hide>1.0</hide>
+  <hide>1.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

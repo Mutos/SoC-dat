@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Ermel">
  <pos>
-  <x>-3239.87026</x>
+  <x>-3239.870260</x>
   <y>-1616.458467</y>
  </pos>
  <GFX>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>2.0</hide>
+  <hide>2.000000</hide>
   <services/>
  </general>
 </asset>

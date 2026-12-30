@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>37.5</value>
+  <value>37.500000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>125000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>This very young planet features indigenous silico-carbonated life, which is quite astonishing. Sophonts of the Six Species, however cannot breathe its atmosphere without a respirator, given its high contents in carbon oxyde and sulphurs. The domed habitats are home to Humans, who choose to retain neutrality when the Core League seceded from the Planetarist Alliance, altough the system itself belongs to the Core League.</description>
   <bar>Mostly human colonists and a few merchantbeings trading outworld commodities with them</bar>
  </general>

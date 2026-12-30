@@ -2,7 +2,7 @@
 <asset name="Banshee War Museum">
  <pos>
   <x>-3850.037025</x>
-  <y>1944.29844</y>
+  <y>1944.298440</y>
  </pos>
  <GFX>
   <space>Station-HQ-001-Grey.png</space>
@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>37.5</value>
+  <value>37.500000</value>
   <range>7</range>
  </presence>
  <general>
   <class>A</class>
   <population>2780</population>
-  <hide>0.1</hide>
+  <hide>0.100000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
   </services>
   <commodities/>
   <description>Here lay the remnants of the Banshee, the Fortress that stopped the Policorporate invasion fleet dead in its tracks during the Hoshi no Hekka Independance War, but was mercilessly nuked in the battle.

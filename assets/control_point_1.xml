@@ -10,22 +10,21 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>37.5</value>
+  <value>37.500000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>500</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

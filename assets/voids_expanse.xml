@@ -10,21 +10,20 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>95</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>This station is a link between the Core Pupeteer Sphere and the Svenia Sector.</description>
   <bar>Spacers, mostly Pupeteers, but also representatives of all species.</bar>
  </general>

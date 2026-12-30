@@ -10,22 +10,21 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>20000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Well known for its accroball team, Greenhill is a forested spacedom standing in a Lagrangian orbit of Wayne's World.</description>
   <bar>Supporters drinking beers while watching the last accroball match.</bar>
  </general>

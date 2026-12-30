@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Shadow Complex</faction>
-  <value>50.0</value>
+  <value>50.000000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>3750</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>This small asteroid base is a memorial to all the fallen soldiers of the Battle of FeuerRing, be they Cartelists or Planetarists. It orbits the gas giant around which the battle was fought. The cloud of debris of the planetarist flagship, the Warden of Sanctuary, still lies nearby along with the shattered hulls of several Cartelist corvettes.
 
 The battle of FeuerRing actually began in the Al-Wahid's Bluff system. There, Hassan Al-Wahid, the Admiral in command of the Planetarist 3rd Fringe Fleet, used the fact his 2 brand-new destroyers have never been sighted by Cartelist Navy to pose as more powerful than he actually was. His daring move urged the Cartelist fleet to make a lightning jump to the FeuerRing system. He knew his ennemies will emerge in the midst of a gas giant's rings.

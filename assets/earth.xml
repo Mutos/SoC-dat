@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Earth">
  <pos>
-  <x>-5010.87766</x>
+  <x>-5010.877660</x>
   <y>5649.122024</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>125.0</value>
+  <value>125.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>M</class>
   <population>1500500000</population>
-  <hide>1.0</hide>
+  <hide>1.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

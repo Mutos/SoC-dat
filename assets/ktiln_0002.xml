@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>100</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
-   <missions/>
    <refuel/>
+   <missions/>
   </services>
   <commodities/>
   <description>This unk'rinned station, as all of the K'Til'n class, is little more than a structure with a few docking stations, a fuel hold and a mission computer, served by a semi-AI.

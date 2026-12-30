@@ -10,24 +10,23 @@
  </GFX>
  <presence>
   <faction>Spacers</faction>
-  <value>25.0</value>
+  <value>25.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>20000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
    <blackmarket/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Around Ub'Ul, the second planet of Esshin, orbit space habitats Spacers danebs. Their inhabitants, specialized in recycling wreckages, are said to be skilled enough to build an Eresslih from scratch ! </description>
   <bar>Lean and round Sshaads spacers taking a break in zero-G, chatting about their lasts findings.</bar>
  </general>

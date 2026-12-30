@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Irmothem Clan</faction>
-  <value>37.5</value>
+  <value>37.500000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>725185000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

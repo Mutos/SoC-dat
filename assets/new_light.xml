@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Red Quadrant League</faction>
-  <value>92.5</value>
+  <value>92.500000</value>
   <range>6</range>
  </presence>
  <general>
   <class>A</class>
   <population>87935000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

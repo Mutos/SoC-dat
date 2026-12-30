@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>Spacers</faction>
-  <value>50.0</value>
+  <value>50.000000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>50</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
-   <bar/>
    <refuel/>
+   <bar/>
   </services>
   <commodities/>
   <description>(null)</description>

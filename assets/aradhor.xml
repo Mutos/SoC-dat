@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Aradhor">
  <pos>
-  <x>3127.62538</x>
+  <x>3127.625380</x>
   <y>-1802.621524</y>
  </pos>
  <GFX>
@@ -10,22 +10,21 @@
  </GFX>
  <presence>
   <faction>Free Traders</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

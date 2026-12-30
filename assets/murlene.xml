@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Murlene">
  <pos>
-  <x>4991.87499</x>
+  <x>4991.874990</x>
   <y>-3161.520827</y>
  </pos>
  <GFX>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Free Traders</faction>
-  <value>25.0</value>
+  <value>25.000000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>25000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

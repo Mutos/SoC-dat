@@ -2,7 +2,7 @@
 <asset name="Savitri I">
  <pos>
   <x>1898.054814</x>
-  <y>1501.50346</y>
+  <y>1501.503460</y>
  </pos>
  <GFX>
   <space>A02.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

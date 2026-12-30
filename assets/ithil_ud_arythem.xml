@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Arythem Clan</faction>
-  <value>62.5</value>
+  <value>62.500000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>25300</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Sshaad Food</commodity>

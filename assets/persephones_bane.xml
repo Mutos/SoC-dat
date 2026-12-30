@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>Ashioto Cluster</faction>
-  <value>62.5</value>
+  <value>62.500000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>100</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
-   <bar/>
    <refuel/>
+   <bar/>
   </services>
   <commodities/>
   <description>This recently discovered station has been identified as the probable location where the Persephone European Deep Space Explorer did land one century ago.

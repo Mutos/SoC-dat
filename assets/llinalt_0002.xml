@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>100</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
-   <missions/>
    <refuel/>
+   <missions/>
   </services>
   <commodities/>
   <description>This unk'rinned station is one of the L'Linal't outposts, built by sublight nanoships before k'rinnkind discovered the jump drive.

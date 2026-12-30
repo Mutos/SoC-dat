@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Marnia ud Deskae">
  <pos>
-  <x>-1511.29664</x>
+  <x>-1511.296640</x>
   <y>1420.657162</y>
  </pos>
  <GFX>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Rithai Kemae</faction>
-  <value>25.0</value>
+  <value>25.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>13000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Marnia ud Deskae is the main meeting place, the core where the Council of the Rithai Kemae gather to takes decisions.</description>
   <bar>None</bar>
  </general>

@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>62.5</value>
+  <value>62.500000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>2500000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Tshiaa'Han was the second planet of Esshin systems to be Tshiaa'rshformed. This complex process took longer than on Tshiaa'Shaan. Now, although still a little cold, this planet is perfectly liveable for Sshaads, and thanks to ist active geothermy, house millions of danebs. 
 Contrary to Tshiaa'rsh, the planet is still under Baartish's masters juridiction, leading to some social tension between the differenst worlds of Esshin.</description>
   <bar>Locals Sshaads relaxing in sulfurous thermal bathes, and sunbathing in the the blue sands of the planet.</bar>

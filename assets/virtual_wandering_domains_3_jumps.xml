@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Virtual Wandering Domains 3 jumps.">
-<virtual/>
+ <virtual/>
  <presence>
   <faction>Wandering Domains</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>3</range>
  </presence>
 </asset>

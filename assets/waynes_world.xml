@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>50.0</value>
+  <value>50.000000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>25000000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Wayne's World was an old discovered planet, but it was renamed in the honor of Mister Wayne, a brave explorer, for the service he has provided for the Alliance during the Cartelist war.
 
 This is now a flourishing world, welcoming a mixed population of Humans and K'Rinns. </description>

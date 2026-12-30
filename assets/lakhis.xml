@@ -10,24 +10,23 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>37.5</value>
+  <value>37.500000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>250000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
    <blackmarket/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description> Graviting in the Theta-2 system, Lakhis is pretty planet, famous for its biennal Fair on its Capital-port, Nukhas, where all the people of Theta sector gather together to do business.
 You can found all sort of thing the Lakhis Fair. And if you don't, try on its moon, Lithiane !</description>
   <bar>People of all origins and species bartering all sort of things in the streets of Nukhas.</bar>

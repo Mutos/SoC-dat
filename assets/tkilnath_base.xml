@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Pirate</faction>
-  <value>50.0</value>
+  <value>50.000000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>15000</population>
-  <hide>2.5</hide>
+  <hide>2.500000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

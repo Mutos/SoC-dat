@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Pupeteers' Second Earth">
  <pos>
-  <x>3165.51524</x>
+  <x>3165.515240</x>
   <y>-1077.450109</y>
  </pos>
  <GFX>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>100.0</value>
+  <value>100.000000</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>2500000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

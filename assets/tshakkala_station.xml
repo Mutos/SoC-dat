@@ -2,7 +2,7 @@
 <asset name="Tshak'kala Station">
  <pos>
   <x>4233.849529</x>
-  <y>-406.74537</y>
+  <y>-406.745370</y>
  </pos>
  <GFX>
   <space>Station-001-Comm-Hub.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Joint Peacekeepers Corps</faction>
-  <value>62.5</value>
+  <value>62.500000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>25000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

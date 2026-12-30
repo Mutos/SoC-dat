@@ -2,7 +2,7 @@
 <asset name="Biim Border Station">
  <pos>
   <x>8142.302762</x>
-  <y>-2285.16944</y>
+  <y>-2285.169440</y>
  </pos>
  <GFX>
   <space>Station-HQ-001-Blue.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>100.0</value>
+  <value>100.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>25000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Alliance</faction>
-  <value>50.0</value>
+  <value>50.000000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>20000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Nicophar is a world of deep waters and high cliffs. Carplanes and boats are the main way to go from a mountain-island to another or to "land" in the leaf-like structure that floats on the Global Ocean. Cetaceans are considered as citizens by the authorities of this water planet. </description>
   <bar>Tourists, merchants and locals are sipping some drinks at the bar, under the curious eyes of all sorts of cetaceans on the other side of the reverse aquarium windows. </bar>
  </general>

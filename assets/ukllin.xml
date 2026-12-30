@@ -2,7 +2,7 @@
 <asset name="Uk'Llin">
  <pos>
   <x>629.222761</x>
-  <y>-5198.94536</y>
+  <y>-5198.945360</y>
  </pos>
  <GFX>
   <space>station-sphere.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>75.0</value>
+  <value>75.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>250000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

@@ -2,7 +2,7 @@
 <asset name="World-10">
  <pos>
   <x>-3444.863379</x>
-  <y>-4703.56346</y>
+  <y>-4703.563460</y>
  </pos>
  <GFX>
   <space>M04.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>100.0</value>
+  <value>100.000000</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>87523000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

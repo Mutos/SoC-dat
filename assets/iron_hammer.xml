@@ -2,7 +2,7 @@
 <asset name="Iron Hammer">
  <pos>
   <x>-670.477655</x>
-  <y>-1724.64918</y>
+  <y>-1724.649180</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-002-Fighters-Base.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Purple Trail</faction>
-  <value>62.5</value>
+  <value>62.500000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>9500</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

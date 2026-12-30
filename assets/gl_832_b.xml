@@ -2,7 +2,7 @@
 <asset name="Gl 832 b">
  <pos>
   <x>5763.521422</x>
-  <y>-6690.98464</y>
+  <y>-6690.984640</y>
  </pos>
  <GFX>
   <space>C01.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

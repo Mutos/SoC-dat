@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Gueuze">
  <pos>
-  <x>-1170.93364</x>
-  <y>2156.98302</y>
+  <x>-1170.933640</x>
+  <y>2156.983020</y>
  </pos>
  <GFX>
   <space>moon-C00.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

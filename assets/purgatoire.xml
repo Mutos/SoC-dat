@@ -2,7 +2,7 @@
 <asset name="Purgatoire">
  <pos>
   <x>1686.452887</x>
-  <y>-1765.0781</y>
+  <y>-1765.078100</y>
  </pos>
  <GFX>
   <space>O02.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Ashioto Cluster</faction>
-  <value>75.0</value>
+  <value>75.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>1480000</population>
-  <hide>1.0</hide>
+  <hide>1.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>This planet was the cradleworld of the sentient species currently called Purgatorians. They seems to have disapeared some 5500 years before the first of the current major spacegoing species set up to space.
 
 When the Ashioto ("Footsteps") system was first explored by Humans, several Policorpos engaged in a very dirty war to get a hand on the powerful technological remnants lying on the planet. They used tactical atomics, heavy cyborgization, highly illegal hypnotics and endoctrination, and even dared to use recovered purgatorian technologies they did not fully understand, ending up with a number of local cataclysms. The name "Purgatoire" itself was coined by the suffering troops from all sides of that merciless war.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Mars">
  <pos>
-  <x>8166.50988</x>
+  <x>8166.509880</x>
   <y>-8619.619607</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>125.0</value>
+  <value>125.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>1687254000</population>
-  <hide>1.0</hide>
+  <hide>1.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

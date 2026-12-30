@@ -2,7 +2,7 @@
 <asset name="Melaneth Cache">
  <pos>
   <x>2839.822217</x>
-  <y>5812.7611</y>
+  <y>5812.761100</y>
  </pos>
  <GFX>
   <space>asteroid-D42.png</space>
@@ -10,21 +10,20 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>15</population>
-  <hide>5.0</hide>
+  <hide>5.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>This carved-out asteroid is a hidden smuggling cache. Everything can be bought and sold there, for those who know it.
   </description>
   <bar>A few captains and crewpeople, mainly Rithai with markings of many Clans and Tribes.</bar>

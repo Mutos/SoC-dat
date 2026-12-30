@@ -2,7 +2,7 @@
 <asset name="K'klet">
  <pos>
   <x>-2791.752309</x>
-  <y>-2292.56481</y>
+  <y>-2292.564810</y>
  </pos>
  <GFX>
   <space>Outpost-KTiln.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>1000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

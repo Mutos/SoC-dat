@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>200000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Sequana is an Ocean world, where genenginering experiments where conducted on Humans by Humans, giving birth to Amphibs people, Humans able to breath in air and water.</description>
   <bar>Sequanians and tourists.</bar>
  </general>

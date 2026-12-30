@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Free Traders</faction>
-  <value>85.0</value>
+  <value>85.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>2500</population>
-  <hide>10.0</hide>
+  <hide>10.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

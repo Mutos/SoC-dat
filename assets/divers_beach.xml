@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Red Quadrant League</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>45</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
   </services>
   <commodities/>
   <description>Roughly half-way from New Light to Furlong Depth, this small relay outpost is on the route from the core Red Quadrant to the Pupeteer Sphere's outer reaches and further to the Human and Rith Spheres.

@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>45</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
   </services>
   <commodities/>
   <description>A sister-station to Halisht, Thalinel was the second relay station to be built by the Irilia, when the Irilia-7 planet was discovered.

@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>75.0</value>
+  <value>75.000000</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>500000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Ares is the second planet colonized in the Tau Ceti System, as one of the first Human Colonies.</description>
   <bar>Olds Aresians in a Café, talking "youngsters" about the "Good old Times" that themself could have not knows...</bar>
  </general>

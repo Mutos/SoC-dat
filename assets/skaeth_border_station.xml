@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Skaeth Border Station">
  <pos>
-  <x>-3527.59166</x>
+  <x>-3527.591660</x>
   <y>1486.469442</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>62.5</value>
+  <value>62.500000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>54000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

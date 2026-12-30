@@ -2,7 +2,7 @@
 <asset name="Talshimaal Border Station">
  <pos>
   <x>5994.711349</x>
-  <y>-6125.02937</y>
+  <y>-6125.029370</y>
  </pos>
  <GFX>
   <space>Station-SR002.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Baartish Intersystems</faction>
-  <value>75.0</value>
+  <value>75.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>78000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

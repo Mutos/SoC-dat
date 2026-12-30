@@ -2,7 +2,7 @@
 <asset name="Aan-Inod">
  <pos>
   <x>-8612.158447</x>
-  <y>-7684.69523</y>
+  <y>-7684.695230</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-006-Split-Asteroid.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Pirate</faction>
-  <value>125.0</value>
+  <value>125.000000</value>
   <range>8</range>
  </presence>
  <general>
   <class>A</class>
   <population>87450</population>
-  <hide>2.5</hide>
+  <hide>2.500000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

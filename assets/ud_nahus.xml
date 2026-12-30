@@ -2,7 +2,7 @@
 <asset name="Ud Nahus">
  <pos>
   <x>3840.493805</x>
-  <y>3114.15893</y>
+  <y>3114.158930</y>
  </pos>
  <GFX>
   <space>asteroid-D00.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

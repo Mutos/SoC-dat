@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>25.0</value>
+  <value>25.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>2580</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
   </services>
   <commodities/>
   <description>A supply depot on a small asteroid, with a few underground holds and tanks, and a crude facility : a bar, some rooms to rent and a lobby with a few dust-covered mission terminals.

@@ -10,24 +10,23 @@
  </GFX>
  <presence>
   <faction>Free Traders</faction>
-  <value>37.5</value>
+  <value>37.500000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>62400</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
    <blackmarket/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Orbiting the Giant Planet Telian IV, Telian Zone is a somewhat vast habitat. Originaly a small trading post, its position in the middle of several jump roads make it a place to be, and it grew quite well with the time... 
   </description>
   <bar>Merchants, tourists and spacers, mostly Humans and méta-Humans, drinking all sorts of beverage, from cheap ale to complex and expensives cocktails.</bar>

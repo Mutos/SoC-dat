@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>75.0</value>
+  <value>75.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>100000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Orbiting around planet Mesmera, the station-city of Ys is a border settlement, in the lasts fringes of the Core League, just in the border of a jump road leadind to the Sshaad sphere. To the Candidates systems, but to teh dreade Aan sector, too... 
 The station itself was built in what it seems a derelict station of a long-lost civilization, probably the mysterious Geomasters. Hence the name of "Ys" after the legendary sunked city of an old Human myth.</description>
   <bar>Humans and Sshaad alike bartering and chatting in the strange bazaar of Ys City, wondering which monsters and marvels could have built such a non-euclidian achitecture...</bar>

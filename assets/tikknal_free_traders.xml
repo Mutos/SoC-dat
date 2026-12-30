@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Tikk'Nal Free Traders">
  <pos>
-  <x>2981.13177</x>
+  <x>2981.131770</x>
   <y>2914.884397</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Free Traders</faction>
-  <value>125.0</value>
+  <value>125.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>43800</population>
-  <hide>1.25</hide>
+  <hide>1.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

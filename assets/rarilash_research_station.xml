@@ -2,7 +2,7 @@
 <asset name="Rarilash Research Station">
  <pos>
   <x>1465.669962</x>
-  <y>807.17386</y>
+  <y>807.173860</y>
  </pos>
  <GFX>
   <space>Station-SSY004.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Shoden Clusters</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>19500</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

@@ -2,7 +2,7 @@
 <asset name="Carrouf">
  <pos>
   <x>918.358346</x>
-  <y>-2790.73944</y>
+  <y>-2790.739440</y>
  </pos>
  <GFX>
   <space>Station-SR001.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>100.0</value>
+  <value>100.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>118000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

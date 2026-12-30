@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Irmothem-7">
  <pos>
-  <x>-1690.63451</x>
-  <y>-3188.80449</y>
+  <x>-1690.634510</x>
+  <y>-3188.804490</y>
  </pos>
  <GFX>
   <space>M02.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Irmothem Clan</faction>
-  <value>87.5</value>
+  <value>87.500000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>1542000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Ore</commodity>

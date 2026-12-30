@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Cloudy Resort">
  <pos>
-  <x>-2085.49444</x>
-  <y>-4148.80277</y>
+  <x>-2085.494440</x>
+  <y>-4148.802770</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-001-Fighters-Base.png</space>
@@ -10,20 +10,20 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>87.5</value>
+  <value>87.500000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>259760</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
    <bar/>
    <missions/>
+   <commodity/>
    <outfits/>
    <shipyard/>
-   <commodity/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

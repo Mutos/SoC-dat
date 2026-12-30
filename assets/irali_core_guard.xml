@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Irali Core Guard">
  <pos>
-  <x>-8667.70537</x>
+  <x>-8667.705370</x>
   <y>-3939.614366</y>
  </pos>
  <GFX>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Rithai Kemae</faction>
-  <value>37.5</value>
+  <value>37.500000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>57600</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>In the border of the Iraliaash System, just in orbit of the jump point linked to Drom, the Irali Core Guard Station watch over the entrance of the Rith cradle-world, making sure that none of the inter-tribal conflicts spreads all the ways in this sanctuarized place.</description>
   <bar>Elite Rithguard claded with Core Guard blason, most of them natives from the nearly Irali capital-world.</bar>
  </general>

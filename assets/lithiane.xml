@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Lithiane">
  <pos>
-  <x>-2249.42515</x>
+  <x>-2249.425150</x>
   <y>2357.274301</y>
  </pos>
  <GFX>
@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Free Traders</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>25000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
    <blackmarket/>
   </services>
   <commodities/>

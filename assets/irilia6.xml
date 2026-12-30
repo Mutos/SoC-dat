@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Irilia-6">
  <pos>
-  <x>-1630.57645</x>
-  <y>-1104.16988</y>
+  <x>-1630.576450</x>
+  <y>-1104.169880</y>
  </pos>
  <GFX>
   <space>O00.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>87.5</value>
+  <value>87.500000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>235985000</population>
-  <hide>1.0</hide>
+  <hide>1.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

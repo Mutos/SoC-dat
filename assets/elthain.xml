@@ -2,7 +2,7 @@
 <asset name="Elthain">
  <pos>
   <x>2479.062562</x>
-  <y>-8003.35736</y>
+  <y>-8003.357360</y>
  </pos>
  <GFX>
   <space>000.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Free Adrimai</faction>
-  <value>50.0</value>
+  <value>50.000000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>257000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>This station is a Free Adrimai relay in the Irilia-18 system, serving as both a staging ground from exfiltration towards Child of the Eclipse, and a military base protecting the routes from the Gham Garri.
   </description>
   <bar>Rithai pilots, most of them with apparent dri'h markings.</bar>

@@ -2,7 +2,7 @@
 <asset name="Shoden Station">
  <pos>
   <x>-600.873841</x>
-  <y>-785.7581</y>
+  <y>-785.758100</y>
  </pos>
  <GFX>
   <space>station-battlestation.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Shoden Clusters</faction>
-  <value>62.5</value>
+  <value>62.500000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>387000</population>
-  <hide>1.0</hide>
+  <hide>1.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

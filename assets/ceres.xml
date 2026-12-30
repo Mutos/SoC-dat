@@ -10,24 +10,23 @@
  </GFX>
  <presence>
   <faction>Spacers</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>250000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
    <blackmarket/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>
 Ceres is the main and only dwarf planet in the main asteroid belt of Sol. Their inhabitants develloped soon a very independant spacer culture, and the Ceresites anarcho-communists communities were qualified at least "prompt to rebellion" in the Cartel-Sol Era.
 Rich in water, silicates and rares earth, and counting on the metal of the next large asteroid, Vesta, Ceres is a wealthy world with even agricultural and fishery farm, thanks to its larges pouches of salted water in its underground subsoil.</description>

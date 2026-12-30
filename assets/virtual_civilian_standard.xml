@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Virtual Civilian Standard">
-<virtual/>
+ <virtual/>
  <presence>
   <faction>Civilian</faction>
-  <value>87.5</value>
+  <value>87.500000</value>
   <range>0</range>
  </presence>
 </asset>

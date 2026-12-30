@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Arythem-5 EWS Buoy #3">
  <pos>
-  <x>1097.34912</x>
-  <y>-696.7296</y>
+  <x>1097.349120</x>
+  <y>-696.729600</y>
  </pos>
  <GFX>
   <space>jumpbuoy.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

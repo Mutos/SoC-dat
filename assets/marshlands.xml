@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Independent Stars</faction>
-  <value>87.5</value>
+  <value>87.500000</value>
   <range>8</range>
  </presence>
  <general>
   <class>A</class>
   <population>2654000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

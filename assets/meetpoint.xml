@@ -10,24 +10,23 @@
  </GFX>
  <presence>
   <faction>HnH</faction>
-  <value>75.0</value>
+  <value>75.000000</value>
   <range>4</range>
  </presence>
  <general>
   <class>A</class>
   <population>50000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
    <blackmarket/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

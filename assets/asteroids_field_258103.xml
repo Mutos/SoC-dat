@@ -2,7 +2,7 @@
 <asset name="Asteroids Field 258103">
  <pos>
   <x>6134.015988</x>
-  <y>10351.15198</y>
+  <y>10351.151980</y>
  </pos>
  <GFX>
   <space>asteroids-006.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

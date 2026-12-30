@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Irn Ortir">
  <pos>
-  <x>-661.27745</x>
+  <x>-661.277450</x>
   <y>1597.467997</y>
  </pos>
  <GFX>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>2.0</hide>
+  <hide>2.000000</hide>
   <services/>
  </general>
 </asset>

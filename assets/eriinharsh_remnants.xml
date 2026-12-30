@@ -2,7 +2,7 @@
 <asset name="Eriin-Harsh Remnants">
  <pos>
   <x>20867.922391</x>
-  <y>-18615.51172</y>
+  <y>-18615.511720</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-005-Trapped-Ship.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>1025</population>
-  <hide>2.25</hide>
+  <hide>2.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

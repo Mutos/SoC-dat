@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Shoden Clusters</faction>
-  <value>75.0</value>
+  <value>75.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>287000</population>
-  <hide>1.0</hide>
+  <hide>1.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Ore</commodity>

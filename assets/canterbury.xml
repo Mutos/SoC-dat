@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>1500</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>This is the scavenged hull of the Canterbury, the third Zheng-He-class Deep Space Explorer, commissionned in 2135 with its sistership the Tantra to investigate the presumed loss of the Persephone. The Canterbury suffered the same fate as the Persephone, but the outcome was different : the hull was transformed by its crew into a makeshift station.
 
 The Zheng He-class ships used high-energy warp engines, optimized for high acceleration over long runs and fast burns for evasive maneuvers in the face of unforeseen dangers. Ironically, this caused the demise of the Persephone and Canterbury, as this configuration was similar to that of a highly unstable slingshot stations. Used in the vicinity of a jump point, they made the spacetime around a maelstrom of gravitational and electromagnetic anomalies, then ultimately short-circuited the jump point with another remote one, acting like a seemingly random slingshot jump.

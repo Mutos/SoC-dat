@@ -10,18 +10,18 @@
  </GFX>
  <presence>
   <faction>Irilia Clan</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>M</class>
   <population>30</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <refuel/>
   </services>
   <commodities/>
   <description>This relay was built by explorers from Irilia-6, but the jump route they were mapping got nowhere, except on a few asteroids-rich systems.

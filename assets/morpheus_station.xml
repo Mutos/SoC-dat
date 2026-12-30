@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Morpheus Station">
  <pos>
-  <x>5508.44161</x>
-  <y>5536.1989</y>
+  <x>5508.441610</x>
+  <y>5536.198900</y>
  </pos>
  <GFX>
   <space>Asteroid-Base-002-Fighters-Base.png</space>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Proteous Resistance</faction>
-  <value>125.0</value>
+  <value>125.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>25650</population>
-  <hide>1.25</hide>
+  <hide>1.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Thirteen Planets League</faction>
-  <value>140.0</value>
+  <value>140.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>645823000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

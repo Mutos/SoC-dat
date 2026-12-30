@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Instrumentality Company</faction>
-  <value>100.0</value>
+  <value>100.000000</value>
   <range>0</range>
  </presence>
  <general>
   <class>A</class>
   <population>18705000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>A lush forest world, of the type favored by the Sshaads, orbiting a gas giant that can easily be exploited for cheap hydrogen. The only drawback is the low biocompatibility with Sshaad life, that forced the colonists to develop numerous bridge species. Notably, all eggs have to be injected on laying with bridge bacteria. Without this treatment, the young are unable to properly metabolize native preys and they die a slow and painful death of starvation.
 
 Pupeteers recently offered help to gengineer the colonists themselves for digesting the native biology, but for now, it has been turned down as the local people want to stay on autarcy whenever possible.

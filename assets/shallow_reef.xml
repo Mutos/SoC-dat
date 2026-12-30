@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Red Quadrant League</faction>
-  <value>50.0</value>
+  <value>50.000000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>250000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Shallow Reef is a watery planet, with no real continents. Nearly all its landmass seems to be the results of coral-lifeforms, who gives slowly form to reef-islands.  </description>
   <bar>Puppeteers running with their bearers on the tideland or swimming in the eerie lagoons of Shallow Reef.</bar>
  </general>

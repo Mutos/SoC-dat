@@ -2,7 +2,7 @@
 <asset name="Caragol">
  <pos>
   <x>3691.768882</x>
-  <y>8359.72665</y>
+  <y>8359.726650</y>
  </pos>
  <GFX>
   <space>D03.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>20000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <blackmarket/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

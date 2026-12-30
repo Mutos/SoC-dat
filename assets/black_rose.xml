@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>2500</population>
-  <hide>0.65</hide>
+  <hide>0.650000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
    <blackmarket/>
   </services>
   <commodities>

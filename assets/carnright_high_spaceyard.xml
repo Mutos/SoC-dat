@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Carnright High Spaceyard">
  <pos>
-  <x>-3258.79049</x>
+  <x>-3258.790490</x>
   <y>-2487.309563</y>
  </pos>
  <GFX>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Purple Trail</faction>
-  <value>75.0</value>
+  <value>75.000000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>25000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <shipyard/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>(null)</description>
   <bar>(null)</bar>
  </general>

@@ -2,7 +2,7 @@
 <asset name="Lithene">
  <pos>
   <x>-2582.463328</x>
-  <y>3327.91666</y>
+  <y>3327.916660</y>
  </pos>
  <GFX>
   <space>moon-P03.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

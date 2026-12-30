@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="New Hope">
  <pos>
-  <x>-3974.84236</x>
+  <x>-3974.842360</x>
   <y>-5564.779304</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Proteous Resistance</faction>
-  <value>75.0</value>
+  <value>75.000000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>258500</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

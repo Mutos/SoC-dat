@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Virtual DA Area 1">
-<virtual/>
+ <virtual/>
  <presence>
   <faction>Daneb Anarchs</faction>
-  <value>112.5</value>
+  <value>112.500000</value>
   <range>1</range>
  </presence>
 </asset>

@@ -2,7 +2,7 @@
 <asset name="HR 8799 b">
  <pos>
   <x>12875.043975</x>
-  <y>9935.82798</y>
+  <y>9935.827980</y>
  </pos>
  <GFX>
   <space>I00.png</space>
@@ -11,7 +11,7 @@
  <general>
   <class>A</class>
   <population>0</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services/>
  </general>
 </asset>

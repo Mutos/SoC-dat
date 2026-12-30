@@ -2,7 +2,7 @@
 <asset name="Rencard Station">
  <pos>
   <x>2216.253897</x>
-  <y>-4470.71563</y>
+  <y>-4470.715630</y>
  </pos>
  <GFX>
   <space>Station-SCV002.png</space>
@@ -10,23 +10,22 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>62.5</value>
+  <value>62.500000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>750</population>
-  <hide>2.0</hide>
+  <hide>2.000000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
    <outfits/>
-   <refuel/>
    <blackmarket/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>Rencard lives by its name : it's the place where Spacers meet...
 
 It has been built by an association of nomad spacers in the asteroids belt of a remote system, near the beginning of the Planetarist Wars. During the war, more jump points were discovered in the system, but the station was not a major concern for the Policorpos. In fact, it gave them a "grey zone" where smuggled items could be exchanged and secret negociations with their opponents could be conducted.

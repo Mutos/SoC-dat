@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Hope-3">
  <pos>
-  <x>5754.61148</x>
+  <x>5754.611480</x>
   <y>-3918.342677</y>
  </pos>
  <GFX>
@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>Core League</faction>
-  <value>87.5</value>
+  <value>87.500000</value>
   <range>5</range>
  </presence>
  <general>
   <class>A</class>
   <population>10000</population>
-  <hide>0.1</hide>
+  <hide>0.100000</hide>
   <services>
    <land/>
-   <bar/>
    <refuel/>
+   <bar/>
   </services>
   <commodities/>
   <description>Hope-3 is a gas giant with a number of floating extraction plants that provide fuel to spaceships. It has been exploited ever since the Hope ships colonized the planet, in the times even before Cartel Sol and the Corporate Wars.

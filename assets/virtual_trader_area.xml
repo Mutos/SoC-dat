@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Virtual Trader Area">
-<virtual/>
+ <virtual/>
  <presence>
   <faction>Trader</faction>
-  <value>137.5</value>
+  <value>137.500000</value>
   <range>3</range>
  </presence>
 </asset>

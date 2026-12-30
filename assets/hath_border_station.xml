@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Hath Border Station">
  <pos>
-  <x>-3941.93454</x>
+  <x>-3941.934540</x>
   <y>-1474.069871</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Arythem Clan</faction>
-  <value>75.0</value>
+  <value>75.000000</value>
   <range>3</range>
  </presence>
  <general>
   <class>A</class>
   <population>285720</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

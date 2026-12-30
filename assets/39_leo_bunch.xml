@@ -10,20 +10,19 @@
  </GFX>
  <presence>
   <faction>Spacers</faction>
-  <value>20</value>
+  <value>20.000000</value>
   <range>1</range>
  </presence>
  <general>
   <class>A</class>
   <population>50</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
    <bar/>
    <missions/>
   </services>
-  <commodities>
-  </commodities>
+  <commodities/>
   <description>A cluster of small asteroids-based habitats, populated by astroidian miners. </description>
   <bar>Spacers sharing true family cuisine with the rare passers-by in the system.</bar>
  </general>

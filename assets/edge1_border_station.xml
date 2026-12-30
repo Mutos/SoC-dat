@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Edge-1 Border Station">
  <pos>
-  <x>4919.99199</x>
+  <x>4919.991990</x>
   <y>-1789.087996</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>Shadow Complex</faction>
-  <value>137.5</value>
+  <value>137.500000</value>
   <range>7</range>
  </presence>
  <general>
   <class>A</class>
   <population>25110</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>

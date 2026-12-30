@@ -10,17 +10,17 @@
  </GFX>
  <presence>
   <faction>Independent</faction>
-  <value>37.5</value>
+  <value>37.500000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>1000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
-   <bar/>
    <refuel/>
+   <bar/>
   </services>
   <commodities/>
   <description>(null)</description>

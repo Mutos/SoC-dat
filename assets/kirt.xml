@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <asset name="Kirt">
  <pos>
-  <x>-5354.36834</x>
+  <x>-5354.368340</x>
   <y>2202.152147</y>
  </pos>
  <GFX>
@@ -10,21 +10,21 @@
  </GFX>
  <presence>
   <faction>K'Rinn Council</faction>
-  <value>125.0</value>
+  <value>125.000000</value>
   <range>2</range>
  </presence>
  <general>
   <class>A</class>
   <population>1850000</population>
-  <hide>0.25</hide>
+  <hide>0.250000</hide>
   <services>
    <land/>
+   <refuel/>
    <bar/>
    <missions/>
-   <outfits/>
-   <refuel/>
-   <shipyard/>
    <commodity/>
+   <outfits/>
+   <shipyard/>
   </services>
   <commodities>
    <commodity>Medicine</commodity>
