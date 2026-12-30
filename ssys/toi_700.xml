@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ssys name="PT 0018">
+<ssys name="TOI 700">
  <general>
   <radius>10000.000000</radius>
   <stars>400</stars>
@@ -10,7 +10,12 @@
   <x>-3036.968000</x>
   <y>-1405.544000</y>
  </pos>
- <assets/>
+ <assets>
+  <asset>Latone</asset>
+  <asset>TOI 700b</asset>
+  <asset>TOI 700c</asset>
+  <asset>TOI 700e</asset>
+ </assets>
  <jumps>
   <jump target="PT 0016">
    <autopos/>
